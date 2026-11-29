@@ -533,7 +533,7 @@
     },
     {
       "date": "2026-11-29",
-      "checked_at": "2026-11-29T03:24:00.614352+00:00",
+      "checked_at": "2026-11-29T04:35:43.596460+00:00",
       "status": "source_unchanged",
       "source_as_of": "20261019",
       "probabilities": {
@@ -2537,7 +2537,7 @@
     },
     {
       "date": "2026-11-29",
-      "checked_at": "2026-11-29T03:24:00.614352+00:00",
+      "checked_at": "2026-11-29T04:35:43.596460+00:00",
       "status": "data_check",
       "probabilities": null,
       "source_price_as_of": null,
