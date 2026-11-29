@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "sources": [
     {
       "name": "서울특별시/국토교통부 실거래가",
@@ -296,7 +296,7 @@
     "jeonse_score_change": 0.4,
     "method": "mean(KB buyer superiority, transaction activity) / 2",
     "source": "KB부동산 데이터허브",
-    "generated_at": "2026-11-28T04:24:18.645648+00:00"
+    "generated_at": "2026-11-29T03:23:30.103507+00:00"
   },
   "kb_value": {
     "status": "connected",
@@ -335,15 +335,15 @@
       "rows_compared": 47,
       "generated_at": "2026-09-29T17:15:55.829488+00:00"
     },
-    "generated_at": "2026-11-28T04:24:18.603560+00:00"
+    "generated_at": "2026-11-29T03:23:30.058021+00:00"
   },
   "matched_period": {
-    "as_of": "2026-11-28",
-    "cutoff_day": 28,
+    "as_of": "2026-11-29",
+    "cutoff_day": 29,
     "basis": "contract_date_equal_calendar_days",
     "current": {
       "period": "2026-11",
-      "range": "1~28일",
+      "range": "1~29일",
       "total": 0,
       "counts": {
         "<=9eok": 0,
@@ -366,23 +366,23 @@
     },
     "previous": {
       "period": "2026-10",
-      "range": "1~28일",
-      "total": 3402,
+      "range": "1~29일",
+      "total": 3543,
       "counts": {
-        "<=9eok": 1917,
-        "9-15eok": 1000,
-        "15-25eok": 391,
-        "25eok+": 94
+        "<=9eok": 2001,
+        "9-15eok": 1035,
+        "15-25eok": 411,
+        "25eok+": 96
       },
       "buckets3": {
-        "<=15eok": 2917,
-        "15-25eok": 391,
-        "25eok+": 94
+        "<=15eok": 3036,
+        "15-25eok": 411,
+        "25eok+": 96
       },
       "boundary_counts": {
-        "13-15eok": 235,
-        "15-17eok": 155,
-        "23-25eok": 31,
+        "13-15eok": 244,
+        "15-17eok": 166,
+        "23-25eok": 32,
         "25-27eok": 17
       },
       "under15_share": 85.7
@@ -433,7 +433,7 @@
       "change_pct": 0.11
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptPrcIndx",
-    "collected_at": "2026-11-28T04:23:58.991201+00:00",
+    "collected_at": "2026-11-29T03:23:11.461377+00:00",
     "history": [
       {
         "date": "20260810",
@@ -557,7 +557,7 @@
       "change_pct": 0.16
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptYrpayPrcIndx",
-    "collected_at": "2026-11-28T04:23:59.681499+00:00"
+    "collected_at": "2026-11-29T03:23:12.145265+00:00"
   },
   "base_rate_official": {
     "status": "connected",
@@ -698,10 +698,10 @@
         "item": "한국은행 기준금리"
       }
     ],
-    "collected_at": "2026-11-28T04:23:55.404881+00:00"
+    "collected_at": "2026-11-29T03:23:13.627508+00:00"
   },
   "refresh_run": {
-    "attempted_at": "2026-11-28T04:24:18.524812+00:00",
+    "attempted_at": "2026-11-29T03:23:29.968985+00:00",
     "sources": {
       "molit": "connected",
       "ecos": "connected",
@@ -733,7 +733,7 @@
     "note": "국토교통부 2026년 7월 주택통계 공표값"
   },
   "signal_matched_period": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "basis": "completed_month_after_statutory_reporting_window",
     "reporting_window_days": 30,
     "current": {
@@ -795,7 +795,7 @@
     "provisional": false,
     "basis": "statutory_reporting_window",
     "reporting_window_days": 30,
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "reason": "latest_full_month_reporting_window_elapsed",
     "signal_period": "2026-09",
     "previous_period": "2026-08",

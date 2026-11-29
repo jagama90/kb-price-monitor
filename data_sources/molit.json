@@ -1,6 +1,6 @@
 {
   "source": "MOLIT apartment trade OpenAPI",
-  "collected_at": "2026-11-28T13:23:58.526876+09:00",
+  "collected_at": "2026-11-29T12:23:18.211904+09:00",
   "refresh_meta": {
     "mode": "daily_current_month_only",
     "queried_pairs": 20,
@@ -8,7 +8,7 @@
     "reused_previous_matched_vintage": false,
     "retried_pairs": [],
     "cache_fallback_pairs": [],
-    "elapsed_sec": 5.1
+    "elapsed_sec": 4.9
   },
   "pair_cache": {
     "11215:202609": [
@@ -29913,12 +29913,12 @@
     ]
   },
   "matched_period": {
-    "as_of": "2026-11-28",
-    "cutoff_day": 28,
+    "as_of": "2026-11-29",
+    "cutoff_day": 29,
     "basis": "contract_date_equal_calendar_days",
     "current": {
       "period": "2026-11",
-      "range": "1~28일",
+      "range": "1~29일",
       "total": 0,
       "counts": {
         "<=9eok": 0,
@@ -29941,23 +29941,23 @@
     },
     "previous": {
       "period": "2026-10",
-      "range": "1~28일",
-      "total": 3402,
+      "range": "1~29일",
+      "total": 3543,
       "counts": {
-        "<=9eok": 1917,
-        "9-15eok": 1000,
-        "15-25eok": 391,
-        "25eok+": 94
+        "<=9eok": 2001,
+        "9-15eok": 1035,
+        "15-25eok": 411,
+        "25eok+": 96
       },
       "buckets3": {
-        "<=15eok": 2917,
-        "15-25eok": 391,
-        "25eok+": 94
+        "<=15eok": 3036,
+        "15-25eok": 411,
+        "25eok+": 96
       },
       "boundary_counts": {
-        "13-15eok": 235,
-        "15-17eok": 155,
-        "23-25eok": 31,
+        "13-15eok": 244,
+        "15-17eok": 166,
+        "23-25eok": 32,
         "25-27eok": 17
       },
       "under15_share": 85.7
@@ -29969,7 +29969,7 @@
     "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
   },
   "signal_matched_period": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "basis": "completed_month_after_statutory_reporting_window",
     "reporting_window_days": 30,
     "current": {
@@ -30031,7 +30031,7 @@
     "provisional": false,
     "basis": "statutory_reporting_window",
     "reporting_window_days": 30,
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "reason": "latest_full_month_reporting_window_elapsed",
     "signal_period": "2026-09",
     "previous_period": "2026-08",
