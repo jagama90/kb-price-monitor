@@ -4,8 +4,8 @@
   "production_formula_changed": false,
   "new_score_created": false,
   "current": {
-    "as_of": "2026-11-29",
-    "snapshot_id": "2026-11-29|KB20261123|R202609",
+    "as_of": "2026-11-30",
+    "snapshot_id": "2026-11-30|KB20261123|R202609",
     "flow": "상승 유지",
     "strength": "약함",
     "turn_sign": "둔화 쪽 조짐 있음",
@@ -30,7 +30,7 @@
       {
         "label": "금융·심리·거래",
         "value": "약화 쪽으로 모임",
-        "detail": "금융 -3.2 / 심리 -10.1 / 거래 -11.0"
+        "detail": "금융 -3.2 / 심리 -10.1 / 거래 -0.2"
       }
     ],
     "source_labels": {
@@ -69,5 +69,5 @@
     "certified_through": "202608",
     "note": "과거검증 참고값이며 실제 발생확률이 아님"
   },
-  "generated_at": "2026-11-29T07:42:39.666063+00:00"
+  "generated_at": "2026-11-30T03:51:42.681899+00:00"
 }

@@ -2,7 +2,7 @@
   "status": "research_only",
   "weights_are_not_calibrated_probabilities": true,
   "method": "unified market judgment engine; all live heads consume one common feature snapshot",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "latest_research_month": "202609",
   "latest_research_provisional": true,
   "latest_certified_backtest_month": "202609",
@@ -11,9 +11,9 @@
       "period": "2027H1",
       "label": "2027년 상반기",
       "weights": {
-        "consolidation": 36.0,
-        "reacceleration": 27.6,
-        "downturn": 36.4
+        "consolidation": 36.6,
+        "reacceleration": 28.0,
+        "downturn": 35.4
       },
       "base_case": "consolidation",
       "display": {
@@ -21,8 +21,8 @@
         "headline": "쉬어가기·하방 경계",
         "risk_range": "35~44%",
         "tone": "watch",
-        "downturn_weight": 36.4,
-        "reacceleration_weight": 27.6,
+        "downturn_weight": 35.4,
+        "reacceleration_weight": 28.0,
         "secondary": "하방 위험 주의",
         "easing_hysteresis_pp": 2.0
       }
@@ -31,9 +31,9 @@
       "period": "2027H2",
       "label": "2027년 하반기",
       "weights": {
-        "consolidation": 39.0,
-        "reacceleration": 30.4,
-        "downturn": 30.6
+        "consolidation": 39.5,
+        "reacceleration": 30.8,
+        "downturn": 29.7
       },
       "base_case": "consolidation",
       "display": {
@@ -41,8 +41,8 @@
         "headline": "혼조·방향 탐색",
         "risk_range": "30~34%",
         "tone": "mixed",
-        "downturn_weight": 30.6,
-        "reacceleration_weight": 30.4,
+        "downturn_weight": 29.7,
+        "reacceleration_weight": 30.8,
         "secondary": "방향성 확인 필요",
         "easing_hysteresis_pp": 2.0
       }
@@ -51,9 +51,9 @@
       "period": "2028H1",
       "label": "2028년 상반기",
       "weights": {
-        "consolidation": 37.4,
-        "reacceleration": 32.7,
-        "downturn": 29.9
+        "consolidation": 37.7,
+        "reacceleration": 33.0,
+        "downturn": 29.3
       },
       "base_case": "consolidation",
       "display": {
@@ -61,8 +61,8 @@
         "headline": "혼조·방향 탐색",
         "risk_range": "30~34%",
         "tone": "mixed",
-        "downturn_weight": 29.9,
-        "reacceleration_weight": 32.7,
+        "downturn_weight": 29.3,
+        "reacceleration_weight": 33.0,
         "secondary": "방향성 확인 필요",
         "easing_hysteresis_pp": 2.0
       }
@@ -128,20 +128,20 @@
     "current_check": {
       "finance": 35.5,
       "sentiment": 14.7,
-      "demand": 47.3,
-      "value": 30.7,
+      "demand": 58.1,
+      "value": 28.1,
       "supply": 48.2,
       "price_mom_pct": 1.08,
       "momentum_3m_pct": 5.07,
       "breadth": 38.9,
       "reaccel": 35.0,
       "turn": 45.5,
-      "market_strength": 39.3,
+      "market_strength": 40.6,
       "market_strength_label": "약함",
-      "trade_count_pct": -4.3,
+      "trade_count_pct": 25.6,
       "m2_yoy_pct": 5.52,
       "mortgage_rate_pct": 4.98,
-      "snapshot_id": "2026-11-29|KB20261123|R202609"
+      "snapshot_id": "2026-11-30|KB20261123|R202609"
     }
   },
   "price_momentum_overlay": {
@@ -163,7 +163,7 @@
     "status": "validated_features_attached",
     "source": "dist/engine_feature_research.json",
     "market_strength": {
-      "score_0_100": 39.3,
+      "score_0_100": 40.6,
       "label": "약함",
       "low_cut": 43.0,
       "high_cut": 48.4,
@@ -190,11 +190,11 @@
           "used_in_index": false
         },
         "demand": {
-          "value": 47.3,
+          "value": 58.1,
           "used_in_index": true
         },
         "value": {
-          "value": 30.7,
+          "value": 28.1,
           "used_in_index": true
         },
         "supply": {
@@ -236,14 +236,14 @@
         },
         "applied": true,
         "baseline_short_horizon": {
-          "consolidation": 39.6,
-          "reacceleration": 27.4,
-          "downturn": 33.0
+          "consolidation": 40.3,
+          "reacceleration": 27.6,
+          "downturn": 32.1
         },
         "applied_short_horizon": {
-          "consolidation": 36.0,
-          "reacceleration": 27.6,
-          "downturn": 36.4
+          "consolidation": 36.6,
+          "reacceleration": 28.0,
+          "downturn": 35.4
         }
       }
     },
@@ -283,6 +283,6 @@
     },
     "sample_is_small": true
   },
-  "unified_snapshot_id": "2026-11-29|KB20261123|R202609",
-  "generated_at": "2026-11-29T07:42:39.634816+00:00"
+  "unified_snapshot_id": "2026-11-30|KB20261123|R202609",
+  "generated_at": "2026-11-30T03:51:42.653053+00:00"
 }

@@ -3,13 +3,13 @@
   "version": "market_strength_index_v2",
   "production_formula_changed": true,
   "index_role": "current_state_quality_and_short_horizon_forecast_support",
-  "as_of": "2026-11-29",
-  "snapshot_id": "2026-11-29|KB20261123|R202609",
+  "as_of": "2026-11-30",
+  "snapshot_id": "2026-11-30|KB20261123|R202609",
   "current": {
-    "score_0_100": 39.3,
-    "display_score": 39,
+    "score_0_100": 40.6,
+    "display_score": 41,
     "label": "약함",
-    "historical_percentile": 12.8,
+    "historical_percentile": 14.9,
     "low_cut": 43.0,
     "high_cut": 48.4,
     "strongest": {
@@ -52,12 +52,12 @@
       },
       "demand": {
         "label": "거래",
-        "value": 47.3,
+        "value": 58.1,
         "used_in_index": true
       },
       "value": {
         "label": "가격·밸류",
-        "value": 30.7,
+        "value": 28.1,
         "used_in_index": true
       },
       "supply": {
@@ -137,17 +137,17 @@
       },
       "applied": true,
       "baseline_short_horizon": {
-        "consolidation": 39.6,
-        "reacceleration": 27.4,
-        "downturn": 33.0
+        "consolidation": 40.3,
+        "reacceleration": 27.6,
+        "downturn": 32.1
       },
       "applied_short_horizon": {
-        "consolidation": 36.0,
-        "reacceleration": 27.6,
-        "downturn": 36.4
+        "consolidation": 36.6,
+        "reacceleration": 28.0,
+        "downturn": 35.4
       }
     },
     "note": "과거 구간의 평균 관계이며 미래 수익률이나 확률을 보장하지 않음"
   },
-  "generated_at": "2026-11-29T07:42:39.719680+00:00"
+  "generated_at": "2026-11-30T03:51:42.732386+00:00"
 }
