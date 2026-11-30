@@ -4769,6 +4769,87 @@
         },
         "under15_share": null
       }
+    },
+    {
+      "as_of": "2026-11-30",
+      "matched_period": {
+        "as_of": "2026-11-30",
+        "cutoff_day": 30,
+        "basis": "contract_date_equal_calendar_days",
+        "current": {
+          "period": "2026-11",
+          "range": "1~30일",
+          "total": 1929,
+          "counts": {
+            "<=9eok": 950,
+            "9-15eok": 586,
+            "15-25eok": 285,
+            "25eok+": 108
+          },
+          "buckets3": {
+            "<=15eok": 1536,
+            "15-25eok": 285,
+            "25eok+": 108
+          },
+          "boundary_counts": {
+            "13-15eok": 144,
+            "15-17eok": 97,
+            "23-25eok": 36,
+            "25-27eok": 11
+          },
+          "under15_share": 79.6
+        },
+        "previous": {
+          "period": "2026-10",
+          "range": "1~30일",
+          "total": 4247,
+          "counts": {
+            "<=9eok": 2143,
+            "9-15eok": 1183,
+            "15-25eok": 634,
+            "25eok+": 287
+          },
+          "buckets3": {
+            "<=15eok": 3326,
+            "15-25eok": 634,
+            "25eok+": 287
+          },
+          "boundary_counts": {
+            "13-15eok": 305,
+            "15-17eok": 220,
+            "23-25eok": 68,
+            "25-27eok": 45
+          },
+          "under15_share": 78.3
+        },
+        "changes": {
+          "trade_count_pct": -54.6,
+          "under15_share_pp": 1.3
+        },
+        "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
+      },
+      "current_month": {
+        "period": "2026-11",
+        "total": 1929,
+        "counts": {
+          "<=9eok": 950,
+          "9-15eok": 586,
+          "15-25eok": 285,
+          "25eok+": 108
+        },
+        "buckets3": {
+          "<=15eok": 1536,
+          "15-25eok": 285,
+          "25eok+": 108
+        },
+        "boundary_counts": {
+          "13-15eok": 144,
+          "15-17eok": 97,
+          "23-25eok": 36,
+          "25-27eok": 11
+        },
+        "under15_share": 79.6
+      }
     }
   ]
 }

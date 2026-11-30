@@ -449,15 +449,21 @@
         "pir": 9.957873,
         "house_price_manwon": 83750.0,
         "annual_income_manwon": 8410.0
+      },
+      {
+        "period": "202609",
+        "pir": 10.717242,
+        "house_price_manwon": 89000.0,
+        "annual_income_manwon": 8304.0
       }
     ],
     "latest": {
-      "period": "202606",
-      "pir": 9.957873,
-      "house_price_manwon": 83750.0,
-      "annual_income_manwon": 8410.0
+      "period": "202609",
+      "pir": 10.717242,
+      "house_price_manwon": 89000.0,
+      "annual_income_manwon": 8304.0
     },
-    "updated_at": "20260615",
+    "updated_at": "20260914",
     "definition": "KB 담보대출 아파트 주택가격 중위값 / 대출자 연소득 중위값",
     "endpoint": "https://data-api.kbland.kr/bfmstat/weekMnthlyHuseTrnd/husScurlnPir"
   },
@@ -2681,15 +2687,19 @@
       {
         "period": "202610",
         "avg_sale_price_manwon": 163546.14512538
+      },
+      {
+        "period": "202611",
+        "avg_sale_price_manwon": 164198.49600158
       }
     ],
     "latest": {
-      "period": "202610",
-      "avg_sale_price_manwon": 163546.14512538
+      "period": "202611",
+      "avg_sale_price_manwon": 164198.49600158
     },
-    "updated_at": "20261012",
+    "updated_at": "20261116",
     "definition": "KB 서울 아파트 평균 매매가격",
     "endpoint": "https://data-api.kbland.kr/bfmstat/weekMnthlyHuseTrnd/avgPrc"
   },
-  "collected_at": "2026-11-29T03:23:19.336436+00:00"
+  "collected_at": "2026-11-30T03:51:04.134357+00:00"
 }

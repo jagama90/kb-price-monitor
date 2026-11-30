@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "sources": [
     {
       "name": "서울특별시/국토교통부 실거래가",
@@ -43,7 +43,7 @@
     ],
     [
       "2026-11",
-      0,
+      1929,
       true
     ]
   ],
@@ -194,25 +194,25 @@
       },
       {
         "period": "2026-11",
-        "total": 0,
+        "total": 1929,
         "counts": {
-          "<=9eok": 0,
-          "9-15eok": 0,
-          "15-25eok": 0,
-          "25eok+": 0
+          "<=9eok": 950,
+          "9-15eok": 586,
+          "15-25eok": 285,
+          "25eok+": 108
         },
         "buckets3": {
-          "<=15eok": 0,
-          "15-25eok": 0,
-          "25eok+": 0
+          "<=15eok": 1536,
+          "15-25eok": 285,
+          "25eok+": 108
         },
         "boundary_counts": {
-          "13-15eok": 0,
-          "15-17eok": 0,
-          "23-25eok": 0,
-          "25-27eok": 0
+          "13-15eok": 144,
+          "15-17eok": 97,
+          "23-25eok": 36,
+          "25-27eok": 11
         },
-        "under15_share": null
+        "under15_share": 79.6
       }
     ]
   },
@@ -296,13 +296,13 @@
     "jeonse_score_change": 0.4,
     "method": "mean(KB buyer superiority, transaction activity) / 2",
     "source": "KB부동산 데이터허브",
-    "generated_at": "2026-11-29T03:23:30.103507+00:00"
+    "generated_at": "2026-11-30T03:51:18.448869+00:00"
   },
   "kb_value": {
     "status": "connected",
     "model": "kb_seoul_composite_value_v1",
-    "score_0_100": 30.7,
-    "period": "202610",
+    "score_0_100": 28.1,
+    "period": "202611",
     "source": "KB 서울: 아파트담보대출 PIR + 아파트 전세가율 + 아파트 평균매매가격",
     "method": "40% inverse PIR historical percentile + 30% rent-to-sale historical percentile + 30% inverse 60m log-trend-gap historical percentile; expanding-window, no future observations; composite capped 15..85",
     "weights": {
@@ -312,84 +312,84 @@
     },
     "components": {
       "pir": {
-        "value": 9.958,
-        "period": "202606",
-        "score_0_100": 41.2
+        "value": 10.717,
+        "period": "202609",
+        "score_0_100": 31.3
       },
       "rent_ratio": {
-        "value_pct": 50.29,
-        "period": "202610",
-        "score_0_100": 29.7
+        "value_pct": 50.36,
+        "period": "202611",
+        "score_0_100": 30.5
       },
       "trend_gap": {
-        "value_pct": 9.38,
-        "avg_sale_price_manwon": 163546.1,
-        "period": "202610",
-        "score_0_100": 17.6,
+        "value_pct": 8.46,
+        "avg_sale_price_manwon": 164198.5,
+        "period": "202611",
+        "score_0_100": 21.3,
         "window_months": 60
       }
     },
-    "observations": 156,
+    "observations": 157,
     "validation": {
       "apply_recommended": true,
       "rows_compared": 47,
       "generated_at": "2026-09-29T17:15:55.829488+00:00"
     },
-    "generated_at": "2026-11-29T03:23:30.058021+00:00"
+    "generated_at": "2026-11-30T03:51:18.395706+00:00"
   },
   "matched_period": {
-    "as_of": "2026-11-29",
-    "cutoff_day": 29,
+    "as_of": "2026-11-30",
+    "cutoff_day": 30,
     "basis": "contract_date_equal_calendar_days",
     "current": {
       "period": "2026-11",
-      "range": "1~29일",
-      "total": 0,
+      "range": "1~30일",
+      "total": 1929,
       "counts": {
-        "<=9eok": 0,
-        "9-15eok": 0,
-        "15-25eok": 0,
-        "25eok+": 0
+        "<=9eok": 950,
+        "9-15eok": 586,
+        "15-25eok": 285,
+        "25eok+": 108
       },
       "buckets3": {
-        "<=15eok": 0,
-        "15-25eok": 0,
-        "25eok+": 0
+        "<=15eok": 1536,
+        "15-25eok": 285,
+        "25eok+": 108
       },
       "boundary_counts": {
-        "13-15eok": 0,
-        "15-17eok": 0,
-        "23-25eok": 0,
-        "25-27eok": 0
+        "13-15eok": 144,
+        "15-17eok": 97,
+        "23-25eok": 36,
+        "25-27eok": 11
       },
-      "under15_share": null
+      "under15_share": 79.6
     },
     "previous": {
       "period": "2026-10",
-      "range": "1~29일",
-      "total": 3543,
+      "range": "1~30일",
+      "total": 4247,
       "counts": {
-        "<=9eok": 2001,
-        "9-15eok": 1035,
-        "15-25eok": 411,
-        "25eok+": 96
+        "<=9eok": 2143,
+        "9-15eok": 1183,
+        "15-25eok": 634,
+        "25eok+": 287
       },
       "buckets3": {
-        "<=15eok": 3036,
-        "15-25eok": 411,
-        "25eok+": 96
+        "<=15eok": 3326,
+        "15-25eok": 634,
+        "25eok+": 287
       },
       "boundary_counts": {
-        "13-15eok": 244,
-        "15-17eok": 166,
-        "23-25eok": 32,
-        "25-27eok": 17
+        "13-15eok": 305,
+        "15-17eok": 220,
+        "23-25eok": 68,
+        "25-27eok": 45
       },
-      "under15_share": 85.7
+      "under15_share": 78.3
     },
     "changes": {
-      "trade_count_pct": -100.0,
-      "under15_share_pp": null
+      "trade_count_pct": -54.6,
+      "under15_share_pp": 1.3
     },
     "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
   },
@@ -433,14 +433,8 @@
       "change_pct": 0.11
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptPrcIndx",
-    "collected_at": "2026-11-29T03:23:11.461377+00:00",
+    "collected_at": "2026-11-30T03:50:56.327644+00:00",
     "history": [
-      {
-        "date": "20260810",
-        "value": 108.1337214513,
-        "display_value": "108.1",
-        "change_pct": 0.25
-      },
       {
         "date": "20260817",
         "value": 108.3763656274,
@@ -557,7 +551,7 @@
       "change_pct": 0.16
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptYrpayPrcIndx",
-    "collected_at": "2026-11-29T03:23:12.145265+00:00"
+    "collected_at": "2026-11-30T03:50:56.844367+00:00"
   },
   "base_rate_official": {
     "status": "connected",
@@ -566,11 +560,11 @@
     "item_code": "0101000",
     "frequency": "daily",
     "latest": {
-      "date": "20261126",
+      "date": "20261127",
       "rate_pct": 3.25,
       "item": "한국은행 기준금리"
     },
-    "latest_observation_date": "20261126",
+    "latest_observation_date": "20261127",
     "series": [
       {
         "date": "20160101",
@@ -698,10 +692,10 @@
         "item": "한국은행 기준금리"
       }
     ],
-    "collected_at": "2026-11-29T03:23:13.627508+00:00"
+    "collected_at": "2026-11-30T03:50:59.497418+00:00"
   },
   "refresh_run": {
-    "attempted_at": "2026-11-29T03:23:29.968985+00:00",
+    "attempted_at": "2026-11-30T03:51:18.276862+00:00",
     "sources": {
       "molit": "connected",
       "ecos": "connected",
@@ -733,10 +727,34 @@
     "note": "국토교통부 2026년 7월 주택통계 공표값"
   },
   "signal_matched_period": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "basis": "completed_month_after_statutory_reporting_window",
     "reporting_window_days": 30,
     "current": {
+      "period": "2026-10",
+      "total": 4449,
+      "counts": {
+        "<=9eok": 2230,
+        "9-15eok": 1246,
+        "15-25eok": 664,
+        "25eok+": 309
+      },
+      "buckets3": {
+        "<=15eok": 3476,
+        "15-25eok": 664,
+        "25eok+": 309
+      },
+      "boundary_counts": {
+        "13-15eok": 325,
+        "15-17eok": 232,
+        "23-25eok": 71,
+        "25-27eok": 46
+      },
+      "under15_share": 78.1,
+      "range": "full month",
+      "reporting_window_elapsed_on": "2026-11-30"
+    },
+    "previous": {
       "period": "2026-09",
       "total": 3543,
       "counts": {
@@ -757,35 +775,11 @@
         "25-27eok": 34
       },
       "under15_share": 78.7,
-      "range": "full month",
-      "reporting_window_elapsed_on": "2026-10-30"
-    },
-    "previous": {
-      "period": "2026-08",
-      "total": 3704,
-      "counts": {
-        "<=9eok": 1944,
-        "9-15eok": 1002,
-        "15-25eok": 551,
-        "25eok+": 207
-      },
-      "buckets3": {
-        "<=15eok": 2946,
-        "15-25eok": 551,
-        "25eok+": 207
-      },
-      "boundary_counts": {
-        "13-15eok": 253,
-        "15-17eok": 196,
-        "23-25eok": 57,
-        "25-27eok": 30
-      },
-      "under15_share": 79.5,
       "range": "full month"
     },
     "changes": {
-      "trade_count_pct": -4.3,
-      "under15_share_pp": -0.8
+      "trade_count_pct": 25.6,
+      "under15_share_pp": -0.6
     },
     "warning": "당월·직전월 조기신고는 진단용이며 엔진 거래 신호는 신고기한이 경과한 최근 완성 월을 사용"
   },
@@ -795,11 +789,11 @@
     "provisional": false,
     "basis": "statutory_reporting_window",
     "reporting_window_days": 30,
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "reason": "latest_full_month_reporting_window_elapsed",
-    "signal_period": "2026-09",
-    "previous_period": "2026-08",
-    "reporting_window_elapsed_on": "2026-10-30"
+    "signal_period": "2026-10",
+    "previous_period": "2026-09",
+    "reporting_window_elapsed_on": "2026-11-30"
   },
   "scope": {
     "market_scope_id": "seoul_city",
@@ -977,7 +971,7 @@
     ],
     [
       "2026-11",
-      0,
+      1929,
       true
     ]
   ],

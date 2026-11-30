@@ -20,8 +20,8 @@
       "molit_apt_name": "가락금호아파트",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -38,8 +38,8 @@
       "molit_apt_name": "가락금호아파트",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -56,8 +56,8 @@
       "molit_apt_name": "가락금호아파트",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -74,8 +74,8 @@
       "molit_apt_name": "올림픽훼밀리타운",
       "matched_exclusive_m2": 84.751,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -92,8 +92,8 @@
       "molit_apt_name": "올림픽훼밀리타운",
       "matched_exclusive_m2": 84.751,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -110,8 +110,8 @@
       "molit_apt_name": "건영1",
       "matched_exclusive_m2": 77.68,
       "name_similarity": 0.92,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -218,8 +218,8 @@
       "molit_apt_name": "송파파인타운2단지",
       "matched_exclusive_m2": 84.95,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -236,8 +236,8 @@
       "molit_apt_name": "송파파인타운2단지",
       "matched_exclusive_m2": 84.95,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -250,12 +250,12 @@
       "exclusive_m2": 84.93,
       "type_label": "31T1",
       "recent_trade_manwon": 183000,
-      "recent_trade_date": "20261031",
+      "recent_trade_date": "20261110",
       "molit_apt_name": "송파파인타운3단지",
       "matched_exclusive_m2": 84.94,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -268,12 +268,12 @@
       "exclusive_m2": 84.94,
       "type_label": "31A",
       "recent_trade_manwon": 183000,
-      "recent_trade_date": "20261031",
+      "recent_trade_date": "20261110",
       "molit_apt_name": "송파파인타운3단지",
       "matched_exclusive_m2": 84.94,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -286,12 +286,12 @@
       "exclusive_m2": 84.98,
       "type_label": "31T2",
       "recent_trade_manwon": 183000,
-      "recent_trade_date": "20261031",
+      "recent_trade_date": "20261110",
       "molit_apt_name": "송파파인타운3단지",
       "matched_exclusive_m2": 84.94,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -362,8 +362,8 @@
       "molit_apt_name": "송파파인타운8단지",
       "matched_exclusive_m2": 59.97,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -380,8 +380,8 @@
       "molit_apt_name": "송파파인타운8단지",
       "matched_exclusive_m2": 59.97,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -452,8 +452,8 @@
       "molit_apt_name": "송파파인타운10단지",
       "matched_exclusive_m2": 59.96,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -470,8 +470,8 @@
       "molit_apt_name": "송파파인타운10단지",
       "matched_exclusive_m2": 59.96,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -488,8 +488,8 @@
       "molit_apt_name": "힐스테이트e편한세상문정",
       "matched_exclusive_m2": 59.87,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -506,8 +506,8 @@
       "molit_apt_name": "힐스테이트e편한세상문정",
       "matched_exclusive_m2": 59.87,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -524,8 +524,8 @@
       "molit_apt_name": "삼환",
       "matched_exclusive_m2": 72.7,
       "name_similarity": 0.92,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -542,8 +542,8 @@
       "molit_apt_name": "삼환",
       "matched_exclusive_m2": 72.7,
       "name_similarity": 0.92,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -578,8 +578,8 @@
       "molit_apt_name": "가락미륭아파트",
       "matched_exclusive_m2": 60.72,
       "name_similarity": 0.92,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -632,8 +632,8 @@
       "molit_apt_name": "가락(1차)쌍용아파트",
       "matched_exclusive_m2": 59.92,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -686,8 +686,8 @@
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -704,8 +704,8 @@
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -722,8 +722,8 @@
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -740,8 +740,8 @@
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -758,8 +758,8 @@
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -776,8 +776,8 @@
       "molit_apt_name": "위례24단지(꿈에그린)",
       "matched_exclusive_m2": 59.66,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -794,8 +794,8 @@
       "molit_apt_name": "위례24단지(꿈에그린)",
       "matched_exclusive_m2": 59.66,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -812,8 +812,8 @@
       "molit_apt_name": "위례24단지(꿈에그린)",
       "matched_exclusive_m2": 59.66,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -830,8 +830,8 @@
       "molit_apt_name": "위례24단지(꿈에그린)",
       "matched_exclusive_m2": 59.66,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -848,8 +848,8 @@
       "molit_apt_name": "위례24단지(꿈에그린)",
       "matched_exclusive_m2": 59.66,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -866,8 +866,8 @@
       "molit_apt_name": "송파시그니처롯데캐슬",
       "matched_exclusive_m2": 59.98,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -884,8 +884,8 @@
       "molit_apt_name": "송파시그니처롯데캐슬",
       "matched_exclusive_m2": 59.98,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -902,8 +902,8 @@
       "molit_apt_name": "송파시그니처롯데캐슬",
       "matched_exclusive_m2": 59.98,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -920,8 +920,8 @@
       "molit_apt_name": "e편한세상송파파크센트럴",
       "matched_exclusive_m2": 59.96,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -951,13 +951,13 @@
       "dong": "풍납동",
       "exclusive_m2": 59.97,
       "type_label": "24A",
-      "recent_trade_manwon": 164000,
-      "recent_trade_date": "20260710",
-      "molit_apt_name": "극동",
-      "matched_exclusive_m2": 59.975,
-      "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "recent_trade_manwon": 162500,
+      "recent_trade_date": "20261031",
+      "molit_apt_name": "한강극동",
+      "matched_exclusive_m2": 59.26,
+      "name_similarity": 0.92,
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -992,8 +992,8 @@
       "molit_apt_name": "포레나송파",
       "matched_exclusive_m2": 70.65,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1010,8 +1010,8 @@
       "molit_apt_name": "포레나송파",
       "matched_exclusive_m2": 70.65,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1028,8 +1028,8 @@
       "molit_apt_name": "포레나송파",
       "matched_exclusive_m2": 70.65,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1046,8 +1046,8 @@
       "molit_apt_name": "포레나송파",
       "matched_exclusive_m2": 70.65,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1064,8 +1064,8 @@
       "molit_apt_name": "포레나송파",
       "matched_exclusive_m2": 75.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1082,8 +1082,8 @@
       "molit_apt_name": "포레나송파",
       "matched_exclusive_m2": 75.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1298,8 +1298,8 @@
       "molit_apt_name": "현대프라임",
       "matched_exclusive_m2": 84.99,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1388,8 +1388,8 @@
       "molit_apt_name": "행당한진타운",
       "matched_exclusive_m2": 59.96,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1442,8 +1442,8 @@
       "molit_apt_name": "왕십리금호어울림",
       "matched_exclusive_m2": 84.97,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1568,8 +1568,8 @@
       "molit_apt_name": "서울숲 한신 더 휴",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1586,8 +1586,8 @@
       "molit_apt_name": "서울숲 한신 더 휴",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1604,8 +1604,8 @@
       "molit_apt_name": "서울숲리버그린동아아파트",
       "matched_exclusive_m2": 59.98,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1622,8 +1622,8 @@
       "molit_apt_name": "남산타운",
       "matched_exclusive_m2": 59.94,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1640,8 +1640,8 @@
       "molit_apt_name": "강남자곡아이파크",
       "matched_exclusive_m2": 59.96,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     }
   ],
@@ -1665,7 +1665,9 @@
       "area_id": 94730,
       "name": "금호타운아파트 (마천역)",
       "exclusive_m2": 84.92,
-      "candidate_names": []
+      "candidate_names": [
+        "솔렌시아"
+      ]
     },
     {
       "complex_id": 1868,
@@ -1693,7 +1695,11 @@
       "area_id": 50958,
       "name": "행당대림",
       "exclusive_m2": 59.96,
-      "candidate_names": []
+      "candidate_names": [
+        "대림e-편한세상",
+        "신동아",
+        "행당한진타운"
+      ]
     },
     {
       "complex_id": 12530,
@@ -1714,11 +1720,13 @@
       "area_id": 13270,
       "name": "금호동한신휴플러스",
       "exclusive_m2": 59.99,
-      "candidate_names": []
+      "candidate_names": [
+        "금호1차푸르지오"
+      ]
     }
   ],
   "fetch_errors": [],
   "matched_count": 91,
   "target_area_count": 101,
-  "collected_at": "2026-11-29T03:23:13.254889+00:00"
+  "collected_at": "2026-11-30T03:50:50.205136+00:00"
 }
