@@ -1,6 +1,6 @@
 {
   "source": "MOLIT apartment trade OpenAPI",
-  "collected_at": "2026-12-01T20:21:03.522576+09:00",
+  "collected_at": "2026-12-02T01:16:57.437445+09:00",
   "refresh_meta": {
     "mode": "daily_current_month_only",
     "queried_pairs": 20,
@@ -8,7 +8,7 @@
     "reused_previous_matched_vintage": false,
     "retried_pairs": [],
     "cache_fallback_pairs": [],
-    "elapsed_sec": 3.2
+    "elapsed_sec": 4.5
   },
   "pair_cache": {
     "11680:202610": [
@@ -25994,12 +25994,12 @@
     ]
   },
   "matched_period": {
-    "as_of": "2026-12-01",
-    "cutoff_day": 1,
+    "as_of": "2026-12-02",
+    "cutoff_day": 2,
     "basis": "contract_date_equal_calendar_days",
     "current": {
       "period": "2026-12",
-      "range": "1~1일",
+      "range": "1~2일",
       "total": 0,
       "counts": {
         "<=9eok": 0,
@@ -26022,26 +26022,26 @@
     },
     "previous": {
       "period": "2026-11",
-      "range": "1~1일",
-      "total": 46,
+      "range": "1~2일",
+      "total": 198,
       "counts": {
-        "<=9eok": 14,
-        "9-15eok": 23,
-        "15-25eok": 7,
-        "25eok+": 2
+        "<=9eok": 95,
+        "9-15eok": 61,
+        "15-25eok": 32,
+        "25eok+": 10
       },
       "buckets3": {
-        "<=15eok": 37,
-        "15-25eok": 7,
-        "25eok+": 2
+        "<=15eok": 156,
+        "15-25eok": 32,
+        "25eok+": 10
       },
       "boundary_counts": {
-        "13-15eok": 8,
-        "15-17eok": 3,
-        "23-25eok": 0,
-        "25-27eok": 0
+        "13-15eok": 21,
+        "15-17eok": 11,
+        "23-25eok": 5,
+        "25-27eok": 1
       },
-      "under15_share": 80.4
+      "under15_share": 78.8
     },
     "changes": {
       "trade_count_pct": -100.0,
@@ -26050,7 +26050,7 @@
     "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
   },
   "signal_matched_period": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "basis": "completed_month_after_statutory_reporting_window",
     "reporting_window_days": 30,
     "current": {
@@ -26112,7 +26112,7 @@
     "provisional": false,
     "basis": "statutory_reporting_window",
     "reporting_window_days": 30,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "reason": "latest_full_month_reporting_window_elapsed",
     "signal_period": "2026-10",
     "previous_period": "2026-09",
