@@ -123,8 +123,12 @@ def live_inputs(market,judgment,engine):
     raw_previous=(raw.get('previous') or {})
     raw_as_of=raw.get('as_of')
     raw_period=raw_current.get('period')
+    # Every state, including a data check, is stamped with the snapshot it was
+    # evaluated for so the daily completion guard can tell "checked today" apart
+    # from "never regenerated" without pretending a value exists.
+    snap=judgment.get('as_of')
     if raw_trade is None or raw_under is None or not raw_as_of or not raw_period:
-        return {'status':'data_check','reason':'daily MOLIT matched-period signal unavailable'}
+        return {'status':'data_check','reason':'daily MOLIT matched-period signal unavailable','as_of':snap}
     # Reuse the already-established demand score formula, but feed it the
     # actually observed same-calendar-day MOLIT snapshot. This is deliberately
     # provisional: 신고 추가 can revise the raw month, so it stays shadow-only.
@@ -132,16 +136,16 @@ def live_inputs(market,judgment,engine):
     live_components=dict(comps)
     live_components['demand']=daily_demand
     v=vector(live_components)
-    if v is None:return {'status':'data_check','reason':'finance/sentiment/daily-trade feature unavailable'}
+    if v is None:return {'status':'data_check','reason':'finance/sentiment/daily-trade feature unavailable','as_of':snap}
     sentiment_date=((kb.get('latest') or {}).get('매수우위') or {}).get('date')
     mortgage_period=(market.get('mortgage_rate_official') or {}).get('period')
     base_day=((market.get('base_rate_official') or {}).get('latest') or {}).get('date')
     if kb.get('status')!='connected' or not sentiment_date or not mortgage_period or not tradeperiod:
-        return {'status':'data_check','reason':'required source observation date unavailable'}
+        return {'status':'data_check','reason':'required source observation date unavailable','as_of':snap}
     trade_state=rr.get('molit') or 'unknown'
     if trade_state!='connected':
-        return {'status':'data_check','reason':'daily MOLIT trade source is not freshly connected'}
-    if base_day is None:return {'status':'data_check','reason':'finance base-rate date unavailable'}
+        return {'status':'data_check','reason':'daily MOLIT trade source is not freshly connected','as_of':snap}
+    if base_day is None:return {'status':'data_check','reason':'finance base-rate date unavailable','as_of':snap}
     return {'status':'ok','values':v,'components':{k:round(v[j],2) for j,k in enumerate(NAMES)},
             'vintages':{'finance_mortgage_month':mortgage_period,'finance_base_rate_day':base_day,
                         'sentiment_week':sentiment_date,'trade_completed_month':tradeperiod,
@@ -195,8 +199,9 @@ def main():
     live=live_inputs(market,judgment,certified)
     current=certified.get('current') or {}
     basep=base.finite((current.get('probabilities') or {}).get('up'))
+    snap=judgment.get('as_of')
     if basep is None or current.get('status')!='ok' or not 0<=basep<=100:
-        live={'status':'data_check','reason':'certified probability is unavailable'}
+        live={'status':'data_check','reason':'certified probability is unavailable','as_of':snap}
     elif live['status']=='ok' and estimated:
         p0={k:v/100 for k,v in current['probabilities'].items()}
         v=live['values']
@@ -210,9 +215,9 @@ def main():
             live['log_odds_contributions']={k:round(val,4) for k,val in contributions.items()}
             live['meaning']='research-only probability candidate; not certified observed event frequency'
             live['source_price_as_of']=current.get('as_of')
-        else:live={'status':'data_check','reason':'certified class probabilities invalid'}
+        else:live={'status':'data_check','reason':'certified class probabilities invalid','as_of':snap}
     else:
-        live={'status':'data_check','reason':live.get('reason') or 'candidate training unavailable'}
+        live={'status':'data_check','reason':live.get('reason') or 'candidate training unavailable','as_of':live.get('as_of') or snap}
     payload={'status':'research_only_not_certified','version':'daily_multisignal_research_v2',
              'production_applied':False,
              'scope':certified.get('scope'),
