@@ -69,6 +69,27 @@ def main():
  if not trade:
   (R/'data_sources/reb_trade_debug.json').write_text(json.dumps({'probe':trade_probe,'full_request':trade_raw,'seoul_candidates':trade_candidates},ensure_ascii=False,indent=2))
  catalog=get('SttsApiTbl.do',{'KEY':key,'Type':'json','pIndex':1,'pSize':1000})
+ # A run that fetched nothing (revoked key, API change, outage) must never replace
+ # the committed history with an empty series, and a partial fetch must never drop
+ # an already published month. Merge over the existing file and fail closed.
+ prev={}
+ if OUT.exists():
+  try: prev=json.loads(OUT.read_text())
+  except Exception: prev={}
+ def merge(key,new):
+  by={x['ym']:x for x in ((prev.get('series') or {}).get(key) or []) if x.get('ym')}
+  added=0
+  for x in new:
+   if not x.get('ym'): continue
+   if x['ym'] not in by: added+=1
+   by[x['ym']]=x
+  return [by[k] for k in sorted(by)],added
+ price,price_added=merge('price',price) if price else (prev.get('series',{}).get('price') or [],0)
+ trade,trade_added=merge('trade',trade) if trade else (prev.get('series',{}).get('trade') or [],0)
+ if not price or not trade:
+  print(json.dumps({'status':'collection_failed','price_rows':len(price),'trade_rows':len(trade),
+                    'kept_existing':bool(prev),'blockers':['R-ONE returned no usable rows; existing history kept']},ensure_ascii=False))
+  raise SystemExit(1)
  out={'status':'full' if key!='sample' else 'sample_limited','source':'한국부동산원 R-ONE',
       'target_start':'2006-01','price_contract':{'statbl_id':'A_2024_00045','cls_id':'500008','itm_id':'100001'},
       'trade_contract':{'statbl_id':'A_2024_00549','cls_id':'500002','itm_id':'100001','itm_name':'동(호)수'},
@@ -77,7 +98,7 @@ def main():
       'blockers':([] if key!='sample' else ['RONE_API_KEY required for full history']),
       'collected_at':datetime.datetime.now(datetime.timezone.utc).isoformat()}
  OUT.write_text(json.dumps(out,ensure_ascii=False,indent=2))
- print(json.dumps({'status':out['status'],'price_rows':len(price),'trade_rows':len(trade),'blockers':out['blockers']},ensure_ascii=False))
+ print(json.dumps({'status':out['status'],'price_rows':len(price),'trade_rows':len(trade),'price_months_added':price_added,'trade_months_added':trade_added,'blockers':out['blockers']},ensure_ascii=False))
 if __name__=='__main__':main()
 
 

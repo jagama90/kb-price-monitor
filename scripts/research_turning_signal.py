@@ -19,20 +19,30 @@ def mean_fwd(rows,key,idxs):
  return round(sum(vals)/len(vals),2) if vals else None
 def main():
  d=json.loads(SRC.read_text()); rows=d['rows']; outrows=[]
+ # A provisional tail month can legitimately lack a component (the 20% value leg
+ # only fills once the monthly valuation source catches up). Resolve each month
+ # with the last available observation carried forward - the same policy the live
+ # engine uses - instead of aborting the whole research run on a None component.
+ def comp(idx,key):
+  v=(rows[idx].get('components') or {}).get(key)
+  if v is not None: return float(v)
+  for j in range(idx-1,-1,-1):
+   pv=(rows[j].get('components') or {}).get(key)
+   if pv is not None: return float(pv)
+  return 50.0
  # Turning signal deliberately separates distress/cheapness from evidence that deterioration is ending.
  # All normalisation is expanding-window only, so no future observations leak into a historical score.
  for i,r in enumerate(rows):
   c=r['components']; hist=rows[:i+1]
-  cheap=c['value']
-  distress=clamp(100-c['sentiment'])
+  cheap=comp(i,'value')
+  distress=clamp(100-comp(i,'sentiment'))
   # Improvements use 1m and 3m deltas. Positive demand/sentiment/finance changes indicate marginal turn.
   def delta(k,n):
-   return c[k]-rows[i-n]['components'][k] if i>=n else 0
+   return comp(i,k)-comp(i-n,k) if i>=n else 0
   turn_raw=.30*delta('demand',1)+.20*delta('sentiment',1)+.15*delta('finance',1)+.15*delta('demand',3)+.10*delta('sentiment',3)+.10*delta('finance',3)
   rawhist=[]
   for j in range(i+1):
-   cj=rows[j]['components']
-   def dj(k,n): return cj[k]-rows[j-n]['components'][k] if j>=n else 0
+   def dj(k,n): return comp(j,k)-comp(j-n,k) if j>=n else 0
    rawhist.append(.30*dj('demand',1)+.20*dj('sentiment',1)+.15*dj('finance',1)+.15*dj('demand',3)+.10*dj('sentiment',3)+.10*dj('finance',3))
   turn=pct_rank(rawhist,turn_raw)
   # Require evidence that the price decline itself is exhausting. A demand bounce alone is not a bottom.
@@ -45,7 +55,7 @@ def main():
   elif mom < 0 and accel <= 0: price_turn=min(price_turn,35)
   elif mom >= 0: price_turn=max(price_turn,65)
   # Early-turn evidence: repeated sentiment improvement plus demand recovery can precede flat prices.
-  sent1=delta('sentiment',1); sent2=(rows[i-1]['components']['sentiment']-rows[i-2]['components']['sentiment']) if i>=2 else 0
+  sent1=delta('sentiment',1); sent2=(comp(i-1,'sentiment')-comp(i-2,'sentiment')) if i>=2 else 0
   dem3=delta('demand',3)
   early=clamp(50 + 8*sent1 + 5*sent2 + 1.2*dem3 + 6*accel)
   # During a still-severe monthly price fall, cap optimism; once deceleration and breadth agree, allow an earlier signal.
@@ -56,7 +66,7 @@ def main():
   opportunity=round((setup*turn)/100,1)
   # Regime split: bottom-turn opportunity vs momentum/reacceleration. Do not force both into one score.
   mom3=((p/p3)-1)*100 if p and p3 else 0
-  breadth=clamp(.40*c['demand']+.35*c['sentiment']+.25*c['finance'])
+  breadth=clamp(.40*comp(i,'demand')+.35*comp(i,'sentiment')+.25*comp(i,'finance'))
   reaccel=clamp(50 + 6*mom + 3*mom3 + 1.5*delta('demand',1) + 1.2*delta('sentiment',1))
   if mom3 <= 0: reaccel=min(reaccel,35)
   bottom_zone = setup>=65 and turn>=35
@@ -74,7 +84,7 @@ def main():
  # Component dispersion/correlation helps diagnose cancellation in the production weighted sum.
  comps=['finance','sentiment','demand','value','supply']; dispersion={}
  for k in comps:
-  v=[x['components'][k] for x in rows]; dispersion[k]={'min':round(min(v),1),'max':round(max(v),1),'stdev':round(statistics.pstdev(v),1),'corr_fwd_6m':corr(v,[x.get('fwd_6m_pct') for x in rows])}
+  v=[comp(i,k) for i in range(len(rows))]; dispersion[k]={'min':round(min(v),1),'max':round(max(v),1),'stdev':round(statistics.pstdev(v),1),'corr_fwd_6m':corr(v,[x.get('fwd_6m_pct') for x in rows])}
  # Mortgage-rate overlay is diagnostic only. Current source starts in 2024, so it is not yet eligible for production weighting.
  mort=[]
  if MORT.exists():
