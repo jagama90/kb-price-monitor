@@ -184,19 +184,19 @@
         "positive_pct": 76.7
       },
       "low": {
-        "n": 55,
-        "mean": 1.218,
-        "median": 2.346,
-        "positive_pct": 74.5
+        "n": 57,
+        "mean": 1.386,
+        "median": 2.407,
+        "positive_pct": 75.4
       }
     },
     "breadth_vs_seoul_6m": {
       "cut_from_train": 36.4,
       "high": {
-        "n": 65,
-        "mean": 2.729,
-        "median": 2.769,
-        "positive_pct": 89.2
+        "n": 67,
+        "mean": 2.827,
+        "median": 2.778,
+        "positive_pct": 89.6
       },
       "low": {
         "n": 33,
@@ -255,10 +255,10 @@
     "breadth_threshold_stress": {
       "25": {
         "high_6m": {
-          "n": 74,
-          "mean": 2.318,
-          "median": 2.517,
-          "positive_pct": 82.4
+          "n": 76,
+          "mean": 2.415,
+          "median": 2.627,
+          "positive_pct": 82.9
         },
         "low_6m": {
           "n": 24,
@@ -269,10 +269,10 @@
       },
       "35": {
         "high_6m": {
-          "n": 65,
-          "mean": 2.729,
-          "median": 2.769,
-          "positive_pct": 89.2
+          "n": 67,
+          "mean": 2.827,
+          "median": 2.778,
+          "positive_pct": 89.6
         },
         "low_6m": {
           "n": 33,
@@ -283,10 +283,10 @@
       },
       "50": {
         "high_6m": {
-          "n": 64,
-          "mean": 2.762,
-          "median": 2.773,
-          "positive_pct": 89.1
+          "n": 66,
+          "mean": 2.861,
+          "median": 2.833,
+          "positive_pct": 89.4
         },
         "low_6m": {
           "n": 34,
@@ -297,10 +297,10 @@
       },
       "65": {
         "high_6m": {
-          "n": 56,
-          "mean": 2.856,
-          "median": 2.773,
-          "positive_pct": 91.1
+          "n": 58,
+          "mean": 2.965,
+          "median": 3.007,
+          "positive_pct": 91.4
         },
         "low_6m": {
           "n": 42,
@@ -365,9 +365,9 @@
       },
       "2024_2026": {
         "breadth_high_6m": {
-          "n": 19,
-          "mean": 4.297,
-          "median": 4.775,
+          "n": 21,
+          "mean": 4.46,
+          "median": 5.069,
           "positive_pct": 100.0
         },
         "breadth_low_6m": {
@@ -383,9 +383,9 @@
           "positive_pct": 100.0
         },
         "afford_worsening_6m": {
-          "n": 12,
-          "mean": 4.14,
-          "median": 4.619,
+          "n": 14,
+          "mean": 4.408,
+          "median": 4.891,
           "positive_pct": 100.0
         }
       }
@@ -5071,7 +5071,7 @@
       "songpa_fwd_12m": 22.414,
       "fwd_3m": 3.141653979041692,
       "fwd_6m": 5.376233678916176,
-      "fwd_12m": null,
+      "fwd_12m": 11.720961408427621,
       "baseline_turn": false,
       "afford_ok": false,
       "breadth_ok": true,
@@ -5091,7 +5091,7 @@
       "songpa_fwd_12m": 18.151,
       "fwd_3m": 2.7754126562469006,
       "fwd_6m": 4.456536439521619,
-      "fwd_12m": null,
+      "fwd_12m": 10.735135031371911,
       "baseline_turn": false,
       "afford_ok": false,
       "breadth_ok": true,
@@ -5190,7 +5190,7 @@
       "songpa_fwd_6m": 4.545,
       "songpa_fwd_12m": null,
       "fwd_3m": 2.8413683036130344,
-      "fwd_6m": null,
+      "fwd_6m": 6.021023439539497,
       "fwd_12m": null,
       "baseline_turn": false,
       "afford_ok": false,
@@ -5210,7 +5210,7 @@
       "songpa_fwd_6m": 3.217,
       "songpa_fwd_12m": null,
       "fwd_3m": 3.5782707079673237,
-      "fwd_6m": null,
+      "fwd_6m": 6.0107282950985885,
       "fwd_12m": null,
       "baseline_turn": false,
       "afford_ok": false,
@@ -5249,7 +5249,7 @@
       "songpa_fwd_3m": 1.515,
       "songpa_fwd_6m": null,
       "songpa_fwd_12m": null,
-      "fwd_3m": null,
+      "fwd_3m": 3.091805552936,
       "fwd_6m": null,
       "fwd_12m": null,
       "baseline_turn": false,
@@ -5269,7 +5269,7 @@
       "songpa_fwd_3m": 1.583,
       "songpa_fwd_6m": null,
       "songpa_fwd_12m": null,
-      "fwd_3m": null,
+      "fwd_3m": 2.3484245976546747,
       "fwd_6m": null,
       "fwd_12m": null,
       "baseline_turn": false,
@@ -5296,7 +5296,47 @@
       "afford_ok": false,
       "breadth_ok": true,
       "enhanced_both": false
+    },
+    {
+      "ym": "202609",
+      "m1": 0.7434266592673211,
+      "m3": 3.091805552936,
+      "afford_impulse": -5.875,
+      "payment_pressure": 6.242,
+      "breadth": 68.6,
+      "songpa_breadth": 66.7,
+      "songpa_gap": -1.577,
+      "songpa_fwd_3m": null,
+      "songpa_fwd_6m": null,
+      "songpa_fwd_12m": null,
+      "fwd_3m": null,
+      "fwd_6m": null,
+      "fwd_12m": null,
+      "baseline_turn": false,
+      "afford_ok": false,
+      "breadth_ok": true,
+      "enhanced_both": false
+    },
+    {
+      "ym": "202610",
+      "m1": 0.5356223156829598,
+      "m3": 2.3484245976546747,
+      "afford_impulse": -5.62,
+      "payment_pressure": 5.955,
+      "breadth": 68.6,
+      "songpa_breadth": 76.2,
+      "songpa_gap": -0.765,
+      "songpa_fwd_3m": null,
+      "songpa_fwd_6m": null,
+      "songpa_fwd_12m": null,
+      "fwd_3m": null,
+      "fwd_6m": null,
+      "fwd_12m": null,
+      "baseline_turn": false,
+      "afford_ok": false,
+      "breadth_ok": true,
+      "enhanced_both": false
     }
   ],
-  "generated_at": "2026-11-27T21:16:14.506272+00:00"
+  "generated_at": "2026-12-01T23:26:53.160084+00:00"
 }
