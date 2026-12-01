@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "sources": [
     {
       "name": "서울특별시/국토교통부 실거래가",
@@ -11,11 +11,6 @@
     }
   ],
   "seoul_apt_trade_count": [
-    [
-      "2026-05",
-      9263,
-      false
-    ],
     [
       "2026-06",
       5467,
@@ -44,6 +39,11 @@
     [
       "2026-11",
       1929,
+      false
+    ],
+    [
+      "2026-12",
+      0,
       true
     ]
   ],
@@ -72,24 +72,6 @@
   "price_bands": {
     "status": "connected",
     "months": [
-      {
-        "period": "2026-05",
-        "total": 9263,
-        "counts": {
-          "<=9eok": 4131,
-          "9-15eok": 2560,
-          "15-25eok": 1642,
-          "25eok+": 930
-        },
-        "buckets3": null,
-        "boundary_counts": {
-          "13-15eok": 640,
-          "15-17eok": 574,
-          "23-25eok": 174,
-          "25-27eok": 147
-        },
-        "under15_share": 72.2
-      },
       {
         "period": "2026-06",
         "total": 5467,
@@ -213,6 +195,28 @@
           "25-27eok": 11
         },
         "under15_share": 79.6
+      },
+      {
+        "period": "2026-12",
+        "total": 0,
+        "counts": {
+          "<=9eok": 0,
+          "9-15eok": 0,
+          "15-25eok": 0,
+          "25eok+": 0
+        },
+        "buckets3": {
+          "<=15eok": 0,
+          "15-25eok": 0,
+          "25eok+": 0
+        },
+        "boundary_counts": {
+          "13-15eok": 0,
+          "15-17eok": 0,
+          "23-25eok": 0,
+          "25-27eok": 0
+        },
+        "under15_share": null
       }
     ]
   },
@@ -296,7 +300,7 @@
     "jeonse_score_change": 0.4,
     "method": "mean(KB buyer superiority, transaction activity) / 2",
     "source": "KB부동산 데이터허브",
-    "generated_at": "2026-11-30T03:51:18.448869+00:00"
+    "generated_at": "2026-12-01T11:21:29.607390+00:00"
   },
   "kb_value": {
     "status": "connected",
@@ -335,61 +339,61 @@
       "rows_compared": 47,
       "generated_at": "2026-09-29T17:15:55.829488+00:00"
     },
-    "generated_at": "2026-11-30T03:51:18.395706+00:00"
+    "generated_at": "2026-12-01T11:21:29.567966+00:00"
   },
   "matched_period": {
-    "as_of": "2026-11-30",
-    "cutoff_day": 30,
+    "as_of": "2026-12-01",
+    "cutoff_day": 1,
     "basis": "contract_date_equal_calendar_days",
     "current": {
-      "period": "2026-11",
-      "range": "1~30일",
-      "total": 1929,
+      "period": "2026-12",
+      "range": "1~1일",
+      "total": 0,
       "counts": {
-        "<=9eok": 950,
-        "9-15eok": 586,
-        "15-25eok": 285,
-        "25eok+": 108
+        "<=9eok": 0,
+        "9-15eok": 0,
+        "15-25eok": 0,
+        "25eok+": 0
       },
       "buckets3": {
-        "<=15eok": 1536,
-        "15-25eok": 285,
-        "25eok+": 108
+        "<=15eok": 0,
+        "15-25eok": 0,
+        "25eok+": 0
       },
       "boundary_counts": {
-        "13-15eok": 144,
-        "15-17eok": 97,
-        "23-25eok": 36,
-        "25-27eok": 11
+        "13-15eok": 0,
+        "15-17eok": 0,
+        "23-25eok": 0,
+        "25-27eok": 0
       },
-      "under15_share": 79.6
+      "under15_share": null
     },
     "previous": {
-      "period": "2026-10",
-      "range": "1~30일",
-      "total": 4247,
+      "period": "2026-11",
+      "range": "1~1일",
+      "total": 46,
       "counts": {
-        "<=9eok": 2143,
-        "9-15eok": 1183,
-        "15-25eok": 634,
-        "25eok+": 287
+        "<=9eok": 14,
+        "9-15eok": 23,
+        "15-25eok": 7,
+        "25eok+": 2
       },
       "buckets3": {
-        "<=15eok": 3326,
-        "15-25eok": 634,
-        "25eok+": 287
+        "<=15eok": 37,
+        "15-25eok": 7,
+        "25eok+": 2
       },
       "boundary_counts": {
-        "13-15eok": 305,
-        "15-17eok": 220,
-        "23-25eok": 68,
-        "25-27eok": 45
+        "13-15eok": 8,
+        "15-17eok": 3,
+        "23-25eok": 0,
+        "25-27eok": 0
       },
-      "under15_share": 78.3
+      "under15_share": 80.4
     },
     "changes": {
-      "trade_count_pct": -54.6,
-      "under15_share_pp": 1.3
+      "trade_count_pct": -100.0,
+      "under15_share_pp": null
     },
     "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
   },
@@ -433,7 +437,7 @@
       "change_pct": 0.11
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptPrcIndx",
-    "collected_at": "2026-11-30T03:50:56.327644+00:00",
+    "collected_at": "2026-12-01T11:21:01.203577+00:00",
     "history": [
       {
         "date": "20260817",
@@ -551,7 +555,7 @@
       "change_pct": 0.16
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptYrpayPrcIndx",
-    "collected_at": "2026-11-30T03:50:56.844367+00:00"
+    "collected_at": "2026-12-01T11:21:01.861418+00:00"
   },
   "base_rate_official": {
     "status": "connected",
@@ -560,11 +564,11 @@
     "item_code": "0101000",
     "frequency": "daily",
     "latest": {
-      "date": "20261127",
+      "date": "20261129",
       "rate_pct": 3.25,
       "item": "한국은행 기준금리"
     },
-    "latest_observation_date": "20261127",
+    "latest_observation_date": "20261129",
     "series": [
       {
         "date": "20160101",
@@ -692,10 +696,10 @@
         "item": "한국은행 기준금리"
       }
     ],
-    "collected_at": "2026-11-30T03:50:59.497418+00:00"
+    "collected_at": "2026-12-01T11:21:09.881835+00:00"
   },
   "refresh_run": {
-    "attempted_at": "2026-11-30T03:51:18.276862+00:00",
+    "attempted_at": "2026-12-01T11:21:29.121081+00:00",
     "sources": {
       "molit": "connected",
       "ecos": "connected",
@@ -727,7 +731,7 @@
     "note": "국토교통부 2026년 7월 주택통계 공표값"
   },
   "signal_matched_period": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "basis": "completed_month_after_statutory_reporting_window",
     "reporting_window_days": 30,
     "current": {
@@ -789,7 +793,7 @@
     "provisional": false,
     "basis": "statutory_reporting_window",
     "reporting_window_days": 30,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "reason": "latest_full_month_reporting_window_elapsed",
     "signal_period": "2026-10",
     "previous_period": "2026-09",
@@ -940,11 +944,6 @@
   },
   "apt_trade_count": [
     [
-      "2026-05",
-      9263,
-      false
-    ],
-    [
       "2026-06",
       5467,
       false
@@ -972,6 +971,11 @@
     [
       "2026-11",
       1929,
+      false
+    ],
+    [
+      "2026-12",
+      0,
       true
     ]
   ],
