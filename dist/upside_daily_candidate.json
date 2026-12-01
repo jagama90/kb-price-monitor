@@ -71,7 +71,7 @@
     "model": "ridge logistic correction over unchanged certified KNN prior",
     "ridge_lambda": 10.0,
     "selection_n": 28,
-    "holdout_n": 18,
+    "holdout_n": 20,
     "historical_vintage_confirmed": false,
     "minimum_certification_selection_n": 36,
     "minimum_certification_holdout_n": 24
@@ -93,16 +93,16 @@
     },
     "holdout": {
       "baseline": {
-        "n": 18,
-        "multiclass_brier": 0.1796,
+        "n": 20,
+        "multiclass_brier": 0.1652,
         "up_auc": null,
-        "up_ece": 0.2737
+        "up_ece": 0.2617
       },
       "candidate": {
-        "n": 18,
-        "multiclass_brier": 0.1753,
+        "n": 20,
+        "multiclass_brier": 0.1612,
         "up_auc": null,
-        "up_ece": 0.2683
+        "up_ece": 0.2565
       }
     }
   },
@@ -130,7 +130,7 @@
     "status": "data_check",
     "reason": "daily MOLIT matched-period signal unavailable"
   },
-  "generated_at": "2026-12-01T16:17:21.614602+00:00",
+  "generated_at": "2026-12-01T23:26:01.730925+00:00",
   "lineage": {
     "certified_model": "dist/upside_probability_engine.json",
     "monthly_history": "dist/long_cycle_master.json",

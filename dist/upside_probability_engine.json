@@ -136,15 +136,15 @@
         ]
       },
       "holdout": {
-        "n": 102,
-        "multiclass_brier": 0.263,
-        "base_brier": 0.571,
-        "up_auc": 0.958,
+        "n": 104,
+        "multiclass_brier": 0.259,
+        "base_brier": 0.565,
+        "up_auc": 0.959,
         "up_ece": 0.152,
         "class_rates": {
-          "up": 0.578,
-          "flat": 0.265,
-          "down": 0.157
+          "up": 0.587,
+          "flat": 0.26,
+          "down": 0.154
         },
         "calibration_bins": [
           {
@@ -168,7 +168,7 @@
             "observed": 0.912
           },
           {
-            "n": 19,
+            "n": 21,
             "predicted": 0.846,
             "observed": 1.0
           }
@@ -218,15 +218,15 @@
         ]
       },
       "holdout": {
-        "n": 100,
-        "multiclass_brier": 0.381,
-        "base_brier": 0.542,
-        "up_auc": 0.869,
-        "up_ece": 0.072,
+        "n": 102,
+        "multiclass_brier": 0.374,
+        "base_brier": 0.535,
+        "up_auc": 0.873,
+        "up_ece": 0.073,
         "class_rates": {
-          "up": 0.62,
-          "flat": 0.22,
-          "down": 0.16
+          "up": 0.627,
+          "flat": 0.216,
+          "down": 0.157
         },
         "calibration_bins": [
           {
@@ -250,8 +250,8 @@
             "observed": 0.733
           },
           {
-            "n": 17,
-            "predicted": 0.853,
+            "n": 19,
+            "predicted": 0.855,
             "observed": 1.0
           }
         ]
@@ -300,15 +300,15 @@
         ]
       },
       "holdout": {
-        "n": 97,
-        "multiclass_brier": 0.458,
-        "base_brier": 0.496,
-        "up_auc": 0.723,
-        "up_ece": 0.124,
+        "n": 99,
+        "multiclass_brier": 0.451,
+        "base_brier": 0.49,
+        "up_auc": 0.726,
+        "up_ece": 0.126,
         "class_rates": {
-          "up": 0.67,
-          "flat": 0.175,
-          "down": 0.155
+          "up": 0.677,
+          "flat": 0.172,
+          "down": 0.152
         },
         "calibration_bins": [
           {
@@ -327,9 +327,9 @@
             "observed": 0.909
           },
           {
-            "n": 42,
-            "predicted": 0.719,
-            "observed": 0.81
+            "n": 44,
+            "predicted": 0.722,
+            "observed": 0.818
           },
           {
             "n": 14,
@@ -382,15 +382,15 @@
         ]
       },
       "holdout": {
-        "n": 91,
-        "multiclass_brier": 0.487,
-        "base_brier": 0.473,
-        "up_auc": 0.627,
-        "up_ece": 0.091,
+        "n": 93,
+        "multiclass_brier": 0.479,
+        "base_brier": 0.466,
+        "up_auc": 0.631,
+        "up_ece": 0.095,
         "class_rates": {
-          "up": 0.692,
-          "flat": 0.143,
-          "down": 0.165
+          "up": 0.699,
+          "flat": 0.14,
+          "down": 0.161
         },
         "calibration_bins": [
           {
@@ -409,14 +409,14 @@
             "observed": 0.556
           },
           {
-            "n": 39,
-            "predicted": 0.719,
-            "observed": 0.744
+            "n": 40,
+            "predicted": 0.716,
+            "observed": 0.75
           },
           {
-            "n": 18,
-            "predicted": 0.851,
-            "observed": 0.889
+            "n": 19,
+            "predicted": 0.85,
+            "observed": 0.895
           }
         ]
       }
@@ -426,87 +426,87 @@
     "1": {
       "price_plus_trade": {
         "selected_k": 15,
-        "holdout_brier": 0.325,
-        "holdout_up_auc": 0.918,
+        "holdout_brier": 0.319,
+        "holdout_up_auc": 0.921,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_plus_m2": {
         "selected_k": 15,
-        "holdout_brier": 0.356,
-        "holdout_up_auc": 0.899,
+        "holdout_brier": 0.35,
+        "holdout_up_auc": 0.902,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_trade_m2": {
         "selected_k": 20,
-        "holdout_brier": 0.382,
-        "holdout_up_auc": 0.886,
+        "holdout_brier": 0.375,
+        "holdout_up_auc": 0.89,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_momentum": {
         "selected_k": 10,
-        "holdout_brier": 0.263,
-        "holdout_up_auc": 0.958,
+        "holdout_brier": 0.259,
+        "holdout_up_auc": 0.959,
         "decision": "selected"
       }
     },
     "3": {
       "price_plus_trade": {
         "selected_k": 25,
-        "holdout_brier": 0.415,
-        "holdout_up_auc": 0.818,
+        "holdout_brier": 0.408,
+        "holdout_up_auc": 0.823,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_plus_m2": {
         "selected_k": 25,
-        "holdout_brier": 0.449,
-        "holdout_up_auc": 0.796,
+        "holdout_brier": 0.44,
+        "holdout_up_auc": 0.802,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_trade_m2": {
         "selected_k": 15,
-        "holdout_brier": 0.492,
-        "holdout_up_auc": 0.727,
+        "holdout_brier": 0.483,
+        "holdout_up_auc": 0.735,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_momentum": {
         "selected_k": 25,
-        "holdout_brier": 0.381,
-        "holdout_up_auc": 0.869,
+        "holdout_brier": 0.374,
+        "holdout_up_auc": 0.873,
         "decision": "selected"
       }
     },
     "6": {
       "price_plus_trade": {
         "selected_k": 15,
-        "holdout_brier": 0.461,
-        "holdout_up_auc": 0.709,
+        "holdout_brier": 0.455,
+        "holdout_up_auc": 0.712,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_plus_m2": {
         "selected_k": 25,
-        "holdout_brier": 0.51,
-        "holdout_up_auc": 0.7,
+        "holdout_brier": 0.5,
+        "holdout_up_auc": 0.708,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_trade_m2": {
         "selected_k": 10,
-        "holdout_brier": 0.537,
-        "holdout_up_auc": 0.612,
+        "holdout_brier": 0.527,
+        "holdout_up_auc": 0.62,
         "decision": "rejected",
         "reason": "did not beat price-momentum model on frozen validation protocol"
       },
       "price_momentum": {
         "selected_k": 25,
-        "holdout_brier": 0.458,
-        "holdout_up_auc": 0.723,
+        "holdout_brier": 0.451,
+        "holdout_up_auc": 0.726,
         "decision": "selected"
       }
     }
@@ -532,7 +532,7 @@
       "flat": 23.1,
       "down": 7.7
     },
-    "training_observations": 243,
+    "training_observations": 245,
     "k": 10,
     "nearest_analogs": [
       "202001",
@@ -605,7 +605,7 @@
         "price_momentum_4w_pct": 0.5,
         "price_momentum_13w_pct": 2.45
       },
-      "training_observations": 243
+      "training_observations": 245
     }
   ],
   "comparison_1m": {
@@ -631,7 +631,7 @@
         "flat": 25.0,
         "down": 7.1
       },
-      "training_observations": 241,
+      "training_observations": 243,
       "k": 25,
       "nearest_analogs": [
         "202001",
@@ -649,7 +649,7 @@
         "flat": 17.9,
         "down": 7.1
       },
-      "training_observations": 238,
+      "training_observations": 240,
       "k": 25,
       "nearest_analogs": [
         "202001",
@@ -670,5 +670,5 @@
     "long_history": "dist/long_cycle_master.json",
     "current_market": "dist/market_indicators.json"
   },
-  "generated_at": "2026-12-01T16:17:20.692247+00:00"
+  "generated_at": "2026-12-01T23:26:01.151153+00:00"
 }

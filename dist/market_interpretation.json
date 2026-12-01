@@ -4,8 +4,8 @@
   "production_formula_changed": false,
   "new_score_created": false,
   "current": {
-    "as_of": "2026-12-01",
-    "snapshot_id": "2026-12-01|KB20261123|R202609",
+    "as_of": "2026-12-02",
+    "snapshot_id": "2026-12-02|KB20261123|R202610",
     "flow": "상승 유지",
     "strength": "약함",
     "turn_sign": "둔화 쪽 조짐 있음",
@@ -15,12 +15,12 @@
       {
         "label": "가격",
         "value": "상승",
-        "detail": "1개월 +1.08% · 3개월 +5.07%"
+        "detail": "1개월 +1.04% · 3개월 +4.85%"
       },
       {
         "label": "시장 확산",
         "value": "부족",
-        "detail": "breadth 38.9"
+        "detail": "breadth 41.9"
       },
       {
         "label": "재가속",
@@ -49,9 +49,9 @@
         "positive_pct": 91.7
       },
       "fwd_6m": {
-        "n": 11,
-        "mean_pct": 14.47,
-        "positive_pct": 100.0
+        "n": 12,
+        "mean_pct": 13.27,
+        "positive_pct": 91.7
       }
     },
     "weak_uptrend": {
@@ -66,8 +66,8 @@
         "positive_pct": 94.1
       }
     },
-    "certified_through": "202608",
+    "certified_through": "202609",
     "note": "과거검증 참고값이며 실제 발생확률이 아님"
   },
-  "generated_at": "2026-12-01T16:17:10.291559+00:00"
+  "generated_at": "2026-12-01T23:25:54.621203+00:00"
 }

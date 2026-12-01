@@ -1,12 +1,12 @@
 {
   "status": "connected",
   "engine_version": "unified_market_judgment_v1",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "architecture": "Common Feature Layer -> Current State / Buy Condition / Forward Scenario",
   "feature_layer": {
-    "snapshot_id": "2026-12-01|KB20261123|R202609",
-    "as_of": "2026-12-01",
-    "research_month": "202609",
+    "snapshot_id": "2026-12-02|KB20261123|R202610",
+    "as_of": "2026-12-02",
+    "research_month": "202610",
     "research_provisional": true,
     "components": {
       "finance": 35.5,
@@ -30,53 +30,53 @@
       "supply": 15
     },
     "price_momentum": {
-      "m1_pct": 1.08,
-      "m3_pct": 5.07,
+      "m1_pct": 1.04,
+      "m3_pct": 4.85,
       "overlay": {
         "applied": true,
         "source": "KB Seoul weekly sale index, scale-aligned to legacy research momentum",
         "kb_as_of": "20261123",
         "kb_4w_pct": 0.44,
         "kb_13w_pct": 2.06,
-        "mapped_m1_pct": 1.08,
-        "mapped_m3_pct": 5.07,
+        "mapped_m1_pct": 1.04,
+        "mapped_m3_pct": 4.85,
         "research_m1_pct": 0.0,
         "research_m3_pct": 0.0,
-        "m1_fit_r2": 0.465,
-        "m3_fit_r2": 0.681,
+        "m1_fit_r2": 0.458,
+        "m3_fit_r2": 0.657,
         "validation_apply_recommended": true,
-        "validation_generated_at": "2026-10-07T01:25:17.917213+00:00"
+        "validation_generated_at": "2026-12-01T23:22:40.637090+00:00"
       }
     },
     "signals": {
-      "setup": 52.2,
-      "turn": 45.5,
-      "opportunity": 23.7,
+      "setup": 53.2,
+      "turn": 39.0,
+      "opportunity": 20.7,
       "cheapness": 30.4,
-      "distress": 78.8,
+      "distress": 81.0,
       "price_turn": 65.0,
       "price_accel_pp": 0.0,
-      "early_turn": 24.8,
-      "breadth": 38.9,
+      "early_turn": 8.6,
+      "breadth": 41.9,
       "reaccel": 35.0,
       "bottom_zone": false,
       "momentum_zone": false
     },
     "signal_policy": {
       "mode": "certified_research_carry_forward",
-      "research_month": "202609",
+      "research_month": "202610",
       "reason": "live recomputation is diagnostic only until it passes forecast discrimination validation",
       "live_recomputed_candidate": {
         "setup": 53.8,
-        "turn": 41.3,
-        "opportunity": 22.2,
+        "turn": 41.0,
+        "opportunity": 22.1,
         "cheapness": 28.1,
         "distress": 85.3,
-        "price_turn": 71.6,
-        "price_accel_pp": 1.08,
+        "price_turn": 70.8,
+        "price_accel_pp": 1.04,
         "early_turn": 0.0,
         "breadth": 43.7,
-        "reaccel": 79.8,
+        "reaccel": 78.9,
         "bottom_zone": false,
         "momentum_zone": false,
         "turn_rank": 54.0,
@@ -99,22 +99,22 @@
       "liquidity_support_0_100": 45.5,
       "trade_pressure_0_100": 0.0,
       "rate_pressure_0_100": 55.4,
-      "recent_peak_3m_momentum_pct": 17.1,
-      "cooling_score_0_100": 90.0,
+      "recent_peak_3m_momentum_pct": 8.36,
+      "cooling_score_0_100": 36.6,
       "trade_signal_status": "mature_completed_month",
-      "trade_signal_as_of": "2026-12-01",
+      "trade_signal_as_of": "2026-12-02",
       "trade_signal_confidence": {
         "level": "high",
         "provisional": false,
         "basis": "statutory_reporting_window",
         "reporting_window_days": 30,
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "reason": "latest_full_month_reporting_window_elapsed",
         "signal_period": "2026-10",
         "previous_period": "2026-09",
         "reporting_window_elapsed_on": "2026-11-30"
       },
-      "raw_matched_as_of": "2026-12-01",
+      "raw_matched_as_of": "2026-12-02",
       "finance_model": "finance_v2_credit_cost",
       "finance_v1_score_0_100": 61.5,
       "finance_v2_gate_passed": true,
@@ -183,18 +183,18 @@
       "status": "validated_features_attached",
       "source": "dist/engine_feature_research.json",
       "market_strength": {
-        "score_0_100": 40.6,
+        "score_0_100": 41.1,
         "label": "약함",
         "low_cut": 43.0,
         "high_cut": 48.4,
-        "momentum_percentile": 71.4,
+        "momentum_percentile": 68.0,
         "components": {
           "price_momentum": {
-            "value": 71.4,
+            "value": 68.0,
             "used_in_index": false
           },
           "breadth": {
-            "value": 38.9,
+            "value": 41.9,
             "used_in_index": true
           },
           "reaccel": {
@@ -224,7 +224,7 @@
         },
         "strongest": {
           "key": "price_momentum",
-          "value": 71.4
+          "value": 68.0
         },
         "weakest": {
           "key": "sentiment",
@@ -236,34 +236,34 @@
           "scope": "short_horizon_only",
           "validation": {
             "baseline": {
-              "n": 46,
-              "down_auc": 0.938,
-              "down_corr_negative_fwd3": 0.502,
-              "reaccel_auc_positive": 0.705,
-              "reaccel_corr_fwd3": 0.551
+              "n": 47,
+              "down_auc": 0.939,
+              "down_corr_negative_fwd3": 0.493,
+              "reaccel_auc_positive": 0.683,
+              "reaccel_corr_fwd3": 0.541
             },
             "selected": {
               "weight": 0.25,
               "metrics": {
-                "n": 46,
-                "down_auc": 0.945,
-                "down_corr_negative_fwd3": 0.46,
-                "reaccel_auc_positive": 0.731,
-                "reaccel_corr_fwd3": 0.544
+                "n": 47,
+                "down_auc": 0.946,
+                "down_corr_negative_fwd3": 0.458,
+                "reaccel_auc_positive": 0.72,
+                "reaccel_corr_fwd3": 0.539
               },
               "passed": true
             }
           },
           "applied": true,
           "baseline_short_horizon": {
-            "consolidation": 40.3,
-            "reacceleration": 27.6,
-            "downturn": 32.1
+            "consolidation": 40.5,
+            "reacceleration": 27.7,
+            "downturn": 31.8
           },
           "applied_short_horizon": {
-            "consolidation": 36.6,
-            "reacceleration": 28.0,
-            "downturn": 35.4
+            "consolidation": 36.8,
+            "reacceleration": 28.2,
+            "downturn": 35.0
           }
         }
       },
@@ -286,7 +286,7 @@
       "was_rising": false,
       "next_gate": "시장 확산 45 이상 · 재가속 50 이상",
       "market_strength": {
-        "score_0_100": 40.6,
+        "score_0_100": 41.1,
         "label": "약함",
         "role": "current_state_quality"
       },
@@ -299,12 +299,12 @@
         "validation": "current_state_revalidation"
       },
       "evidence": {
-        "m1_pct": 1.08,
-        "m3_pct": 5.07,
-        "breadth": 38.9,
+        "m1_pct": 1.04,
+        "m3_pct": 4.85,
+        "breadth": 41.9,
         "reaccel": 35.0,
-        "market_strength": 40.6,
-        "turn": 45.5,
+        "market_strength": 41.1,
+        "turn": 39.0,
         "bottom_zone": false,
         "momentum_zone": false
       }
@@ -399,9 +399,9 @@
           "period": "2027H1",
           "label": "2027년 상반기",
           "weights": {
-            "consolidation": 36.6,
-            "reacceleration": 28.0,
-            "downturn": 35.4
+            "consolidation": 36.8,
+            "reacceleration": 28.2,
+            "downturn": 35.0
           },
           "base_case": "consolidation",
           "display": {
@@ -409,8 +409,8 @@
             "headline": "쉬어가기·하방 경계",
             "risk_range": "35~44%",
             "tone": "watch",
-            "downturn_weight": 35.4,
-            "reacceleration_weight": 28.0,
+            "downturn_weight": 35.0,
+            "reacceleration_weight": 28.2,
             "secondary": "하방 위험 주의",
             "easing_hysteresis_pp": 2.0
           }
@@ -419,9 +419,9 @@
           "period": "2027H2",
           "label": "2027년 하반기",
           "weights": {
-            "consolidation": 39.5,
-            "reacceleration": 30.8,
-            "downturn": 29.7
+            "consolidation": 42.1,
+            "reacceleration": 29.6,
+            "downturn": 28.3
           },
           "base_case": "consolidation",
           "display": {
@@ -429,8 +429,8 @@
             "headline": "혼조·방향 탐색",
             "risk_range": "30~34%",
             "tone": "mixed",
-            "downturn_weight": 29.7,
-            "reacceleration_weight": 30.8,
+            "downturn_weight": 28.3,
+            "reacceleration_weight": 29.6,
             "secondary": "방향성 확인 필요",
             "easing_hysteresis_pp": 2.0
           }
@@ -440,8 +440,8 @@
           "label": "2028년 상반기",
           "weights": {
             "consolidation": 37.7,
-            "reacceleration": 33.0,
-            "downturn": 29.3
+            "reacceleration": 33.1,
+            "downturn": 29.2
           },
           "base_case": "consolidation",
           "display": {
@@ -449,8 +449,8 @@
             "headline": "혼조·방향 탐색",
             "risk_range": "30~34%",
             "tone": "mixed",
-            "downturn_weight": 29.3,
-            "reacceleration_weight": 33.0,
+            "downturn_weight": 29.2,
+            "reacceleration_weight": 33.1,
             "secondary": "방향성 확인 필요",
             "easing_hysteresis_pp": 2.0
           }
@@ -459,7 +459,7 @@
       "headline": "쉬어가기·하방 경계 → 혼조·방향 탐색 → 혼조·방향 탐색",
       "risk_path": [
         35,
-        30,
+        28,
         29
       ],
       "validated_feature_overlay": {
@@ -468,34 +468,34 @@
         "scope": "short_horizon_only",
         "validation": {
           "baseline": {
-            "n": 46,
-            "down_auc": 0.938,
-            "down_corr_negative_fwd3": 0.502,
-            "reaccel_auc_positive": 0.705,
-            "reaccel_corr_fwd3": 0.551
+            "n": 47,
+            "down_auc": 0.939,
+            "down_corr_negative_fwd3": 0.493,
+            "reaccel_auc_positive": 0.683,
+            "reaccel_corr_fwd3": 0.541
           },
           "selected": {
             "weight": 0.25,
             "metrics": {
-              "n": 46,
-              "down_auc": 0.945,
-              "down_corr_negative_fwd3": 0.46,
-              "reaccel_auc_positive": 0.731,
-              "reaccel_corr_fwd3": 0.544
+              "n": 47,
+              "down_auc": 0.946,
+              "down_corr_negative_fwd3": 0.458,
+              "reaccel_auc_positive": 0.72,
+              "reaccel_corr_fwd3": 0.539
             },
             "passed": true
           }
         },
         "applied": true,
         "baseline_short_horizon": {
-          "consolidation": 40.3,
-          "reacceleration": 27.6,
-          "downturn": 32.1
+          "consolidation": 40.5,
+          "reacceleration": 27.7,
+          "downturn": 31.8
         },
         "applied_short_horizon": {
-          "consolidation": 36.6,
-          "reacceleration": 28.0,
-          "downturn": 35.4
+          "consolidation": 36.8,
+          "reacceleration": 28.2,
+          "downturn": 35.0
         }
       },
       "weights_are_not_calibrated_probabilities": true,
@@ -538,5 +538,5 @@
       }
     }
   },
-  "generated_at": "2026-12-01T16:17:10.261182+00:00"
+  "generated_at": "2026-12-01T23:25:54.601790+00:00"
 }
