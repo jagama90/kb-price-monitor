@@ -528,97 +528,97 @@
   "current": {
     "status": "ok",
     "probabilities": {
-      "up": 69.2,
-      "flat": 23.1,
-      "down": 7.7
+      "up": 30.8,
+      "flat": 53.8,
+      "down": 15.4
     },
     "training_observations": 245,
     "k": 10,
     "nearest_analogs": [
-      "202001",
-      "202410",
-      "202111",
-      "202509",
-      "201804",
-      "201708"
+      "201612",
+      "201805",
+      "202411",
+      "202112",
+      "200809",
+      "202002"
     ],
-    "as_of": "20261019",
+    "as_of": "20261123",
     "horizon_months": 1,
     "source": "REB weekly sale index",
     "inputs": {
-      "price_momentum_4w_pct": 0.5,
-      "price_momentum_13w_pct": 2.45
+      "price_momentum_4w_pct": 0.18,
+      "price_momentum_13w_pct": 1.49
     }
   },
   "history": [
     {
-      "ym": "202510",
-      "probabilities": {
-        "up": 84.6,
-        "flat": 7.7,
-        "down": 7.7
-      },
-      "inputs": {
-        "price_momentum_1m_pct": 1.43,
-        "price_momentum_3m_pct": 2.52
-      },
-      "training_observations": 234,
-      "label": "1년 전"
-    },
-    {
-      "ym": "202604",
+      "ym": "202511",
       "probabilities": {
         "up": 76.9,
         "flat": 15.4,
         "down": 7.7
       },
       "inputs": {
-        "price_momentum_1m_pct": 0.55,
-        "price_momentum_3m_pct": 1.64
+        "price_momentum_1m_pct": 0.81,
+        "price_momentum_3m_pct": 2.85
       },
-      "training_observations": 240,
-      "label": "6개월 전"
+      "training_observations": 235,
+      "label": "1년 전"
     },
     {
-      "ym": "202607",
+      "ym": "202605",
       "probabilities": {
         "up": 84.6,
         "flat": 7.7,
         "down": 7.7
       },
       "inputs": {
-        "price_momentum_1m_pct": 1.27,
-        "price_momentum_3m_pct": 3.58
+        "price_momentum_1m_pct": 1.06,
+        "price_momentum_3m_pct": 1.96
       },
-      "training_observations": 243,
+      "training_observations": 241,
+      "label": "6개월 전"
+    },
+    {
+      "ym": "202608",
+      "probabilities": {
+        "up": 84.6,
+        "flat": 7.7,
+        "down": 7.7
+      },
+      "inputs": {
+        "price_momentum_1m_pct": 1.05,
+        "price_momentum_3m_pct": 3.57
+      },
+      "training_observations": 244,
       "label": "3개월 전"
     },
     {
       "label": "현재",
-      "ym": "202610",
+      "ym": "202611",
       "probabilities": {
-        "up": 69.2,
-        "flat": 23.1,
-        "down": 7.7
+        "up": 30.8,
+        "flat": 53.8,
+        "down": 15.4
       },
       "inputs": {
-        "price_momentum_4w_pct": 0.5,
-        "price_momentum_13w_pct": 2.45
+        "price_momentum_4w_pct": 0.18,
+        "price_momentum_13w_pct": 1.49
       },
       "training_observations": 245
     }
   ],
   "comparison_1m": {
     "status": "reconstructed_from_weekly_history",
-    "as_of": "20260914",
+    "as_of": "20261019",
     "probabilities": {
-      "up": 84.6,
-      "flat": 7.7,
+      "up": 69.2,
+      "flat": 23.1,
       "down": 7.7
     },
     "inputs": {
-      "price_momentum_4w_pct": 0.87,
-      "price_momentum_13w_pct": 3.29
+      "price_momentum_4w_pct": 0.5,
+      "price_momentum_13w_pct": 2.45
     },
     "method": "same certified KNN method, retrospective weekly index values",
     "historical_vintage_confirmed": false
@@ -627,37 +627,37 @@
     "3": {
       "status": "validated",
       "probabilities": {
-        "up": 67.9,
-        "flat": 25.0,
+        "up": 57.1,
+        "flat": 35.7,
         "down": 7.1
       },
       "training_observations": 243,
       "k": 25,
       "nearest_analogs": [
-        "202001",
-        "202410",
-        "202111",
-        "202509",
-        "201804",
-        "201708"
+        "201612",
+        "201805",
+        "202411",
+        "202112",
+        "200809",
+        "202002"
       ]
     },
     "6": {
       "status": "validated",
       "probabilities": {
-        "up": 75.0,
-        "flat": 17.9,
+        "up": 67.9,
+        "flat": 25.0,
         "down": 7.1
       },
       "training_observations": 240,
       "k": 25,
       "nearest_analogs": [
-        "202001",
-        "202410",
-        "202111",
-        "202509",
-        "201804",
-        "201708"
+        "201612",
+        "201805",
+        "202411",
+        "202112",
+        "200809",
+        "202002"
       ]
     },
     "12": {
@@ -670,5 +670,5 @@
     "long_history": "dist/long_cycle_master.json",
     "current_market": "dist/market_indicators.json"
   },
-  "generated_at": "2026-12-01T23:26:01.151153+00:00"
+  "generated_at": "2026-12-01T23:30:08.119942+00:00"
 }
