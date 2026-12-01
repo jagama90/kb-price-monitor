@@ -15,7 +15,7 @@
   },
   "trade_discovery": {
     "statbl_id": "A_2024_00549",
-    "probe_month": "202609",
+    "probe_month": "202611",
     "seoul_candidates": []
   },
   "series": {
@@ -2493,6 +2493,26 @@
       {
         "ym": "202608",
         "value": 102.331049252088,
+        "statbl_id": "A_2024_00045",
+        "cls_id": 500008,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      {
+        "ym": "202609",
+        "value": 103.091805552936,
+        "statbl_id": "A_2024_00045",
+        "cls_id": 500008,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      {
+        "ym": "202610",
+        "value": 103.643988269118,
         "statbl_id": "A_2024_00045",
         "cls_id": 500008,
         "cls_name": "서울",
@@ -4981,6 +5001,26 @@
         "itm_id": 100001,
         "itm_name": "동(호)수",
         "unit": "동(호)수"
+      },
+      {
+        "ym": "202609",
+        "value": 7395.0,
+        "statbl_id": "A_2024_00549",
+        "cls_id": 500002,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "동(호)수",
+        "unit": "동(호)수"
+      },
+      {
+        "ym": "202610",
+        "value": 7966.0,
+        "statbl_id": "A_2024_00549",
+        "cls_id": 500002,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "동(호)수",
+        "unit": "동(호)수"
       }
     ]
   },
@@ -4989,7 +5029,7 @@
       {
         "head": [
           {
-            "list_total_count": 738
+            "list_total_count": 770
           },
           {
             "RESULT": {
@@ -5014,7 +5054,7 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 토지통계부(053-663-8547,545)",
             "V_ORDER": 304001,
-            "RPSTUI_NM": "기준시점 : 2026.01.=100.0"
+            "RPSTUI_NM": "기준시점 : 2026.06.=100.0"
           },
           {
             "STATBL_ID": "T253233138851223",
@@ -5029,7 +5069,7 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 토지통계부(053-663-8547,545)",
             "V_ORDER": 304002,
-            "RPSTUI_NM": "기준시점 : 2026.01.=100.0 "
+            "RPSTUI_NM": "기준시점 : 2026.06.=100.0 "
           },
           {
             "STATBL_ID": "T251683138861068",
@@ -5044,7 +5084,7 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 토지통계부(053-663-8547,545)\r\n",
             "V_ORDER": 304003,
-            "RPSTUI_NM": "기준시점 : 2026.01.=100.0 "
+            "RPSTUI_NM": "기준시점 : 2026.06.=100.0 "
           },
           {
             "STATBL_ID": "A_2024_00901",
@@ -6487,6 +6527,36 @@
             "RPSTUI_NM": "기준월 : 2012.06.=100"
           },
           {
+            "STATBL_ID": "A_2024_00206",
+            "STATBL_NM": "국적별 외국인주택소유현황_공동주택",
+            "DTACYCLE_CD": "HY",
+            "DTACYCLE_NM": "반기",
+            "STAT_ID": "S237120287",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2023",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "◈영/프/독 : 영국, 프랑스, 독일\r\n◈기타아시아 : 중국, 일본, 베트남, 대만을 제외한 동남아시아, 동북아시아, 서남아시아태평양, 중앙아시아, 중동지역\r\n◈기타유럽 : 영국, 프랑스, 독일을 제외한 유럽 및 러시아\r\n◈기타국가 : 아프리카, 중남미 등\r\n◈국적미상 : 국적이 결측이거나 국적 미상으로 확인 불가\r\n◈지분반영주택수의 경우 소수점 반올림으로 인한 합계 차이가 발생할 수 있음\r\n◈국적별 주택수 합계는 전체 주택수와 상이할 수 있음\r\n  (예시: 1채의 주택을 중국인 1명과 일본인 1명이 공동소유하고 있는 경우, 중국인 소유 주택수 1채, 일본인 소유 주택수 1채로 집계되지만 전체 주택수는 1채임)\r\n\r\n\r\n※조사ㆍ통계문의 : 부동산분석처 거래분석부(053-663-8526)",
+            "V_ORDER": 400055,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00207",
+            "STATBL_NM": "국적별 외국인주택소유현황_단독주택",
+            "DTACYCLE_CD": "HY",
+            "DTACYCLE_NM": "반기",
+            "STAT_ID": "S237120287",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2023",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "◈영/프/독 : 영국, 프랑스, 독일\r\n◈기타아시아 : 중국, 일본, 베트남, 대만을 제외한 동남아시아, 동북아시아, 서남아시아태평양, 중앙아시아, 중동지역\r\n◈기타유럽 : 영국, 프랑스, 독일을 제외한 유럽 및 러시아\r\n◈기타국가 : 아프리카, 중남미 등\r\n◈국적미상 : 국적이 결측이거나 국적 미상으로 확인 불가\r\n◈지분반영주택수의 경우 소수점 반올림으로 인한 합계 차이가 발생할 수 있음\r\n◈국적별 주택수 합계는 전체 주택수와 상이할 수 있음\r\n  (예시: 1채의 주택을 중국인 1명과 일본인 1명이 공동소유하고 있는 경우, 중국인 소유 주택수 1채, 일본인 소유 주택수 1채로 집계되지만 전체 주택수는 1채임)\r\n\r\n※조사ㆍ통계문의 : 부동산분석처 거래분석부(053-663-8526)",
+            "V_ORDER": 400056,
+            "RPSTUI_NM": null
+          },
+          {
             "STATBL_ID": "A_2024_00009",
             "STATBL_NM": "고속철도 역세권 지가지수",
             "DTACYCLE_CD": "MM",
@@ -6515,66 +6585,6 @@
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 토지통계부(053-663-8547,545)",
             "V_ORDER": 407002,
             "RPSTUI_NM": "기준시점 : 2026.06.=100.0"
-          },
-          {
-            "STATBL_ID": "A_2024_00445",
-            "STATBL_NM": "시도별/업종별 상가권리금(2022년~)",
-            "DTACYCLE_CD": "YY",
-            "DTACYCLE_NM": "매년",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
-            "V_ORDER": 452001,
-            "RPSTUI_NM": " 기준 : 2022.6."
-          },
-          {
-            "STATBL_ID": "A_2024_00444",
-            "STATBL_NM": "시도별/업종별 상가권리금(2021년)",
-            "DTACYCLE_CD": "YY",
-            "DTACYCLE_NM": "매년",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
-            "V_ORDER": 452002,
-            "RPSTUI_NM": "기준 : 2021.6."
-          },
-          {
-            "STATBL_ID": "A_2024_00443",
-            "STATBL_NM": "시도별/업종별 상가권리금(2020년)",
-            "DTACYCLE_CD": "YY",
-            "DTACYCLE_NM": "매년",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
-            "V_ORDER": 452003,
-            "RPSTUI_NM": "기준 : 2020.9."
-          },
-          {
-            "STATBL_ID": "A_2024_00442",
-            "STATBL_NM": "시도별/업종별 상가권리금(2015년~2019년)",
-            "DTACYCLE_CD": "YY",
-            "DTACYCLE_NM": "매년",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2015",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
-            "V_ORDER": 452004,
-            "RPSTUI_NM": "기준 : 2015.9."
           },
           {
             "STATBL_ID": "A_2024_00615",
@@ -8482,36 +8492,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00206",
-            "STATBL_NM": "국적별 외국인주택소유현황_공동주택",
-            "DTACYCLE_CD": "HY",
-            "DTACYCLE_NM": "반기",
-            "STAT_ID": "S237120287",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2023",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "◈영/프/독 : 영국, 프랑스, 독일\r\n◈기타아시아 : 중국, 일본, 베트남, 대만을 제외한 동남아시아, 동북아시아, 서남아시아태평양, 중앙아시아, 중동지역\r\n◈기타유럽 : 영국, 프랑스, 독일을 제외한 유럽 및 러시아\r\n◈기타국가 : 아프리카, 중남미 등\r\n◈기타 : 국적이 결측이거나 국적 미상으로 확인 불가\r\n◈지분반영주택수의 경우 소수점 반올림으로 인한 합계 차이가 발생할 수 있음\r\n◈국적별 주택수 합계는 전체 주택수와 상이할 수 있음\r\n  (예시: 1채의 주택을 중국인 1명과 일본인 1명이 공동소유하고 있는 경우, 중국인 소유 주택수 1채, 일본인 소유 주택수 1채로 집계되지만 전체 주택수는 1채임)\r\n\r\n\r\n※조사ㆍ통계문의 : 부동산분석처 거래분석부(053-663-8526)",
-            "V_ORDER": 473055,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00207",
-            "STATBL_NM": "국적별 외국인주택소유현황_단독주택",
-            "DTACYCLE_CD": "HY",
-            "DTACYCLE_NM": "반기",
-            "STAT_ID": "S237120287",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2023",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "◈영/프/독 : 영국, 프랑스, 독일\r\n◈기타아시아 : 중국, 일본, 베트남, 대만을 제외한 동남아시아, 동북아시아, 서남아시아태평양, 중앙아시아, 중동지역\r\n◈기타유럽 : 영국, 프랑스, 독일을 제외한 유럽 및 러시아\r\n◈기타국가 : 아프리카, 중남미 등\r\n◈기타 : 국적이 결측이거나 국적 미상으로 확인 불가\r\n◈지분반영주택수의 경우 소수점 반올림으로 인한 합계 차이가 발생할 수 있음\r\n◈국적별 주택수 합계는 전체 주택수와 상이할 수 있음\r\n  (예시: 1채의 주택을 중국인 1명과 일본인 1명이 공동소유하고 있는 경우, 중국인 소유 주택수 1채, 일본인 소유 주택수 1채로 집계되지만 전체 주택수는 1채임)\r\n\r\n※조사ㆍ통계문의 : 부동산분석처 거래분석부(053-663-8526)",
-            "V_ORDER": 473056,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00904",
             "STATBL_NM": "건물에너지사용량통계 주용도별_전체",
             "DTACYCLE_CD": "YY",
@@ -9307,21 +9287,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "TT244963134453269",
-            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2013",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 480002,
-            "RPSTUI_NM": "기준시점 : 2024.2Q=100"
-          },
-          {
             "STATBL_ID": "T232363130028250",
             "STATBL_NM": "토지시장 소비심리지수",
             "DTACYCLE_CD": "MM",
@@ -9335,66 +9300,6 @@
             "STATBL_CMMT": "국토연구원, 「부동산시장소비자심리조사」, 토지시장 소비심리지수",
             "V_ORDER": 480003,
             "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "TT248473134635539",
-            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2013",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 480004,
-            "RPSTUI_NM": "기준시점 : 2024.2Q=100"
-          },
-          {
-            "STATBL_ID": "TT246323134644307",
-            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2015",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 480006,
-            "RPSTUI_NM": "기준시점 : 2024.2Q=100"
-          },
-          {
-            "STATBL_ID": "TT247193134654396",
-            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2014",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 480008,
-            "RPSTUI_NM": "기준시점 : 2024.2Q=100"
-          },
-          {
-            "STATBL_ID": "TT249683134828248",
-            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_통합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8536, 8538, 8535)",
-            "V_ORDER": 480010,
-            "RPSTUI_NM": "기준시점 : 2024.2Q=100"
           },
           {
             "STATBL_ID": "A_2024_00045",
@@ -10057,66 +9962,6 @@
             "RPSTUI_NM": "기준시점 : 2026.06.=100.0"
           },
           {
-            "STATBL_ID": "T245883135037859",
-            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 526016,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "T242083134887473",
-            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 526017,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "T246253134913401",
-            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 526018,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "T246393134978815",
-            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 526019,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00025",
             "STATBL_NM": "(월) 평균매매가격_주택종합",
             "DTACYCLE_CD": "MM",
@@ -10174,66 +10019,6 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 주택통계부(053-663-8505, 8515)\r\n※ 평균(중위)가격 이용시 유의사항\r\n· 주택가격동향조사의 보조지표인 평균가격은 표본의 가격분포에 민감하게 반응하므로 지수의 변동률과 다를 수 있으며, 정기표본보정, 표본확대(‘15.1월, ’15.7월, ‘16.9월, ’19.1월, ‘20.1월, '23.1월, '24.1월, '25.4월) 및 표본 전면 재설계(’17.2월, ‘21.7월)에 의한 표본구성 및 재고량 변화에 따른 가중치 조정, 평균·중위가격 상위단위 산정 방식 변경 등으로 변동이 발생되어 시계열 해석 시 유의하여야 함\r\n· 그러므로 평균가격은 지역 내 가격 변동률을 산정하는데 활용하는 것은 적절하지 않으며, 당월의 지역 간 가격 수준 비교를 위해 활용하는 것이 적절함\r\n-(표본 구성 변화로 변동하는 경우) 해당지역에 고가(저가) 신규주택 증가로 인한 표본 선정으로 전월 평균가격과 불연속이 나타나는 경우 ex) 경기 하남 미사지구 표본증가로 기존 평균가격 보다 높게 산정\r\n-(가중치 변경으로 변동하는 경우(’21년6월까지 적용)) 지역 내 대규모 주택 멸실 혹은 신축으로 인해 가중치가 과도하게 변경되어 불연속이 나타나는 경우 ex) 서울 동남권 재건축에 따른 멸실 증가로 가중치 비율 감소하며 서울 전체 평균가격에 영향\r\n-(평균·중위가격 상위단위 선정 방식 변경(‘21년7월부터 적용)) 상위 단위 내 표본을 기준으로 시군구 재고량 가중 없이 산정 ex) 서울 내 시군구(하위단위) 평균·중위가격에 재고량 가중을 하여 서울(상위단위)을 생산하는 것이 아닌, 서울 내 표본을 기준으로 재고량 가중 없이 단순 서울 평균·중위가격 생산",
             "V_ORDER": 527013,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00366",
-            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 527022,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00367",
-            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 527023,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00368",
-            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 527024,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00369",
-            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 527025,
             "RPSTUI_NM": null
           },
           {
@@ -10297,66 +10082,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00362",
-            "STATBL_NM": "임대동향 수익률(분기)(2021년)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 528026,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00363",
-            "STATBL_NM": "임대동향 수익률(분기)(2021년)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 528027,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00364",
-            "STATBL_NM": "임대동향 수익률(분기)(2021년)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 528028,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00365",
-            "STATBL_NM": "임대동향 수익률(분기)(2021년)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 528029,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00033",
             "STATBL_NM": "(월) 평균월세보증금_주택종합",
             "DTACYCLE_CD": "MM",
@@ -10417,66 +10142,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00358",
-            "STATBL_NM": "임대동향 수익률(분기)(2020년)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 529030,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00359",
-            "STATBL_NM": "임대동향 수익률(분기)(2020년)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 529031,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00360",
-            "STATBL_NM": "임대동향 수익률(분기)(2020년)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 529032,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00361",
-            "STATBL_NM": "임대동향 수익률(분기)(2020년)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 529033,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00037",
             "STATBL_NM": "(월) 평균 매매가격 대비 전세가격_주택종합",
             "DTACYCLE_CD": "MM",
@@ -10507,66 +10172,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00354",
-            "STATBL_NM": "임대동향 수익률(분기)(2019년)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 530034,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00355",
-            "STATBL_NM": "임대동향 수익률(분기)(2019년)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 530035,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00356",
-            "STATBL_NM": "임대동향 수익률(분기)(2019년)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 530036,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00357",
-            "STATBL_NM": "임대동향 수익률(분기)(2019년)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 530037,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00039",
             "STATBL_NM": "(월) 평균 전세가격 대비 보증금_주택종합",
             "DTACYCLE_CD": "MM",
@@ -10594,66 +10199,6 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 주택통계부(053-663-8505,515)",
             "V_ORDER": 531025,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00350",
-            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 531038,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00351",
-            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 531039,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00352",
-            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 531040,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00353",
-            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 531041,
             "RPSTUI_NM": null
           },
           {
@@ -10849,66 +10394,6 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 주택통계부(053-663-8505,515)",
             "V_ORDER": 537074,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00346",
-            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_오피스",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2013",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 538042,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00347",
-            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_중대형 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2013",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 538043,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00348",
-            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_소규모 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2015",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 538044,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00349",
-            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_집합 상가",
-            "DTACYCLE_CD": "YY,QY",
-            "DTACYCLE_NM": "매년,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2014",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 538045,
             "RPSTUI_NM": null
           },
           {
@@ -11287,96 +10772,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00682",
-            "STATBL_NM": "임대동향 투자수익률(분기/연간)(2002년~2012년)_오피스",
-            "DTACYCLE_CD": "YY,HY,QY",
-            "DTACYCLE_NM": "매년,반기,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2002",
-            "DATA_END_YY": "2012",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 545046,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00683",
-            "STATBL_NM": "임대동향 투자수익률(분기/연간)(2002년~2012년)_중대형 상가",
-            "DTACYCLE_CD": "YY,HY,QY",
-            "DTACYCLE_NM": "매년,반기,분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2002",
-            "DATA_END_YY": "2012",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 545047,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "TT242303134253883",
-            "STATBL_NM": "임대동향 순영업소득(2024년~)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 546048,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "T248383134665433",
-            "STATBL_NM": "임대동향 순영업소득(2024년~)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 546049,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "T248663134928155",
-            "STATBL_NM": "임대동향 순영업소득(2024년~)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 546050,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "T243693134953154",
-            "STATBL_NM": "임대동향 순영업소득(2024년~)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2024",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 546051,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00114",
             "STATBL_NM": "(월) 매매가격지수_단독주택",
             "DTACYCLE_CD": "MM",
@@ -11437,66 +10832,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00438",
-            "STATBL_NM": "임대동향 순영업소득(2022년~)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 547052,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00439",
-            "STATBL_NM": "임대동향 순영업소득(2022년~)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 547053,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00440",
-            "STATBL_NM": "임대동향 순영업소득(2022년~)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 547054,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00441",
-            "STATBL_NM": "임대동향 순영업소득(2022년~)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2022",
-            "DATA_END_YY": "2024",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 547055,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00118",
             "STATBL_NM": "(월) 전월세통합지수_단독주택",
             "DTACYCLE_CD": "MM",
@@ -11510,66 +10845,6 @@
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 주택통계부(053-663-8505,515)",
             "V_ORDER": 547104,
             "RPSTUI_NM": "기준시점 : 2026.06.=100.0"
-          },
-          {
-            "STATBL_ID": "A_2024_00434",
-            "STATBL_NM": "임대동향 순영업소득(2021년)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 548056,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00435",
-            "STATBL_NM": "임대동향 순영업소득(2021년)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 548057,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00436",
-            "STATBL_NM": "임대동향 순영업소득(2021년)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 548058,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00437",
-            "STATBL_NM": "임대동향 순영업소득(2021년)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2021",
-            "DATA_END_YY": "2021",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 548059,
-            "RPSTUI_NM": null
           },
           {
             "STATBL_ID": "A_2024_00119",
@@ -11629,66 +10904,6 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 주택통계부(053-663-8505,515)",
             "V_ORDER": 548108,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00430",
-            "STATBL_NM": "임대동향 순영업소득(2020년)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 549060,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00431",
-            "STATBL_NM": "임대동향 순영업소득(2020년)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 549061,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00432",
-            "STATBL_NM": "임대동향 순영업소득(2020년)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 549062,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00433",
-            "STATBL_NM": "임대동향 순영업소득(2020년)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2020",
-            "DATA_END_YY": "2020",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 549063,
             "RPSTUI_NM": null
           },
           {
@@ -11767,63 +10982,18 @@
             "RPSTUI_NM": "기준시점 : 2026.06.=100.0"
           },
           {
-            "STATBL_ID": "A_2024_00426",
-            "STATBL_NM": "임대동향 순영업소득(2019년)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
+            "STATBL_ID": "T263173144427553",
+            "STATBL_NM": "국적별·지역별 외국인주택소유현황",
+            "DTACYCLE_CD": "HY",
+            "DTACYCLE_NM": "반기",
+            "STAT_ID": "S237120287",
             "TOP_ORG_NM": "한국부동산원",
             "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
             "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 550064,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00427",
-            "STATBL_NM": "임대동향 순영업소득(2019년)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 550065,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00428",
-            "STATBL_NM": "임대동향 순영업소득(2019년)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 550066,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00429",
-            "STATBL_NM": "임대동향 순영업소득(2019년)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2019",
-            "DATA_END_YY": "2019",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 550067,
+            "STATBL_CMMT": "◈기타아시아: 중국, 대만을 제외한 동남아시아, 동북아시아, 서남아시아태평양, 중앙아시아, 중동지역(일본, 베트남 포함)\r\n◈기타유럽: 유럽 및 러시아(영국, 프랑스, 독일 포함)\r\n◈기타국가: 아프리카, 중남미, 뉴질랜드 등\r\n◈국적미상: 국적이 결측이거나 국적 미상으로 확인 불가\r\n◈소유자수 5미만 시군구는 공란으로 표기함\r\n◈지분반영주택수의 경우 소수점 반올림으로 인한 합계 차이가 발생할 수 있음\r\n◈지역별 소유자수 합계는 전체 소유자수와 상이할 수 있음\r\n(예시: 다주택자 1명이 서울과 경기에 각각 1채의 주택을 소유중인 경우, 서울 소유자수 1명, 경기 소유자수 1명으로 집계되지만 전체 소유자수는 1명임)\r\n◈국적별 주택수 합계는 전체 주택수와 상이할 수 있음\r\n(예시: 1채의 주택을 중국인 1명과 일본인 1명이 공동소유하고 있는 경우, 중국인 소유 주택수 1채, 일본인 소유 주택수 1채로 집계되지만 전체 주택수는 1채임)\r\n\r\n※조사ㆍ통계문의 : 부동산분석처 거래분석부(053-663-8526)",
+            "V_ORDER": 550051,
             "RPSTUI_NM": null
           },
           {
@@ -11887,66 +11057,6 @@
             "RPSTUI_NM": null
           },
           {
-            "STATBL_ID": "A_2024_00422",
-            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 551068,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00423",
-            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 551069,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00424",
-            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 551070,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00425",
-            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2017",
-            "DATA_END_YY": "2018",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 551071,
-            "RPSTUI_NM": null
-          },
-          {
             "STATBL_ID": "A_2024_00132",
             "STATBL_NM": "(월) 평균전세가격_단독주택",
             "DTACYCLE_CD": "MM",
@@ -12005,6 +11115,66 @@
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 주택통계부(053-663-8505, 8515)\r\n※ 평균(중위)가격 이용시 유의사항\r\n· 주택가격동향조사의 보조지표인 평균가격은 표본의 가격분포에 민감하게 반응하므로 지수의 변동률과 다를 수 있으며, 정기표본보정, 표본확대(‘15.1월, ’15.7월, ‘16.9월, ’19.1월, ‘20.1월, '23.1월, '24.1월, '25.4월) 및 표본 전면 재설계(’17.2월, ‘21.7월)에 의한 표본구성 및 재고량 변화에 따른 가중치 조정, 평균·중위가격 상위단위 산정 방식 변경 등으로 변동이 발생되어 시계열 해석 시 유의하여야 함\r\n· 그러므로 평균가격은 지역 내 가격 변동률을 산정하는데 활용하는 것은 적절하지 않으며, 당월의 지역 간 가격 수준 비교를 위해 활용하는 것이 적절함\r\n-(표본 구성 변화로 변동하는 경우) 해당지역에 고가(저가) 신규주택 증가로 인한 표본 선정으로 전월 평균가격과 불연속이 나타나는 경우 ex) 경기 하남 미사지구 표본증가로 기존 평균가격 보다 높게 산정\r\n-(가중치 변경으로 변동하는 경우(’21년6월까지 적용)) 지역 내 대규모 주택 멸실 혹은 신축으로 인해 가중치가 과도하게 변경되어 불연속이 나타나는 경우 ex) 서울 동남권 재건축에 따른 멸실 증가로 가중치 비율 감소하며 서울 전체 평균가격에 영향\r\n-(평균·중위가격 상위단위 선정 방식 변경(‘21년7월부터 적용)) 상위 단위 내 표본을 기준으로 시군구 재고량 가중 없이 산정 ex) 서울 내 시군구(하위단위) 평균·중위가격에 재고량 가중을 하여 서울(상위단위)을 생산하는 것이 아닌, 서울 내 표본을 기준으로 재고량 가중 없이 단순 서울 평균·중위가격 생산",
             "V_ORDER": 551121,
             "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00445",
+            "STATBL_NM": "시도별/업종별 상가권리금(2022년~)",
+            "DTACYCLE_CD": "YY",
+            "DTACYCLE_NM": "매년",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
+            "V_ORDER": 552001,
+            "RPSTUI_NM": " 기준 : 2022.6."
+          },
+          {
+            "STATBL_ID": "A_2024_00444",
+            "STATBL_NM": "시도별/업종별 상가권리금(2021년)",
+            "DTACYCLE_CD": "YY",
+            "DTACYCLE_NM": "매년",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
+            "V_ORDER": 552002,
+            "RPSTUI_NM": "기준 : 2021.6."
+          },
+          {
+            "STATBL_ID": "A_2024_00443",
+            "STATBL_NM": "시도별/업종별 상가권리금(2020년)",
+            "DTACYCLE_CD": "YY",
+            "DTACYCLE_NM": "매년",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
+            "V_ORDER": 552003,
+            "RPSTUI_NM": "기준 : 2020.9."
+          },
+          {
+            "STATBL_ID": "A_2024_00442",
+            "STATBL_NM": "시도별/업종별 상가권리금(2015년~2019년)",
+            "DTACYCLE_CD": "YY",
+            "DTACYCLE_NM": "매년",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2015",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8534,8535)\r\n※상가권리금은 현재 국가데이터처의 공식 승인통계가 아닌 \"수량적 정보\"로 시계열적 통계 작성이 아닌 현황 확인을 목적으로 하며, 정책 판단 또는 제도 설계의 근거로 활용하기엔 한계가 있으므로 참고 용도로만 활용하여 주시기 바랍니다.",
+            "V_ORDER": 552004,
+            "RPSTUI_NM": "기준 : 2015.9."
           },
           {
             "STATBL_ID": "A_2024_00136",
@@ -12094,66 +11264,6 @@
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "<매매가격 대비 전세가격 이용시 유의사항>\r\n- 평균 매매가격 대비 전세가격 : 각 표본별 전세가격/매매가격 값을 구한 뒤, 지역별로 평균 산출\r\n- 중위 매매가격 대비 전세가격 : 각 표본별 전세가격/매매가격 값을 구한 뒤, 지역별로 중위값 산출\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 주택통계부(053-663-8505,515)",
             "V_ORDER": 553127,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00418",
-            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_오피스",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2013",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 553204,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00419",
-            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_중대형 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2013",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 553205,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00420",
-            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_소규모 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2015",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 553206,
-            "RPSTUI_NM": null
-          },
-          {
-            "STATBL_ID": "A_2024_00421",
-            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_집합 상가",
-            "DTACYCLE_CD": "QY",
-            "DTACYCLE_NM": "분기",
-            "STAT_ID": "S237220284",
-            "TOP_ORG_NM": "한국부동산원",
-            "OPEN_STATE": "Y",
-            "DATA_START_YY": "2014",
-            "DATA_END_YY": "2016",
-            "STATBL_IDTFR": null,
-            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 553207,
             "RPSTUI_NM": null
           },
           {
@@ -13072,6 +12182,1146 @@
             "RPSTUI_NM": "기준월 : 2012.06.=100"
           },
           {
+            "STATBL_ID": "TT244963134453269",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2013",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 580002,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "TT248473134635539",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2013",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 580004,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "TT246323134644307",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2015",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 580006,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "TT247193134654396",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2014",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 580008,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "TT249683134828248",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(시계열)_통합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8536, 8538, 8535)",
+            "V_ORDER": 580010,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "T266013143663322",
+            "STATBL_NM": "임대동향 수익률(분기)(2026년3분기~)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 625016,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T263423143761263",
+            "STATBL_NM": "임대동향 수익률(분기)(2026년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 625017,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T263433143798468",
+            "STATBL_NM": "임대동향 수익률(분기)(2026년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 625018,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T265693143819594",
+            "STATBL_NM": "임대동향 수익률(분기)(2026년3분기~)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 625019,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T245883135037859",
+            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 626016,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T242083134887473",
+            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 626017,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T246253134913401",
+            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 626018,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T246393134978815",
+            "STATBL_NM": "임대동향 수익률(분기)(2024년3분기~)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 626019,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00366",
+            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 627022,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00367",
+            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 627023,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00368",
+            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 627024,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00369",
+            "STATBL_NM": "임대동향 수익률(분기)(2022년~)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 627025,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00362",
+            "STATBL_NM": "임대동향 수익률(분기)(2021년)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 628026,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00363",
+            "STATBL_NM": "임대동향 수익률(분기)(2021년)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 628027,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00364",
+            "STATBL_NM": "임대동향 수익률(분기)(2021년)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 628028,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00365",
+            "STATBL_NM": "임대동향 수익률(분기)(2021년)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 628029,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00358",
+            "STATBL_NM": "임대동향 수익률(분기)(2020년)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 629030,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00359",
+            "STATBL_NM": "임대동향 수익률(분기)(2020년)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 629031,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00360",
+            "STATBL_NM": "임대동향 수익률(분기)(2020년)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 629032,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00361",
+            "STATBL_NM": "임대동향 수익률(분기)(2020년)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 629033,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00354",
+            "STATBL_NM": "임대동향 수익률(분기)(2019년)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 630034,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00355",
+            "STATBL_NM": "임대동향 수익률(분기)(2019년)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 630035,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00356",
+            "STATBL_NM": "임대동향 수익률(분기)(2019년)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 630036,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00357",
+            "STATBL_NM": "임대동향 수익률(분기)(2019년)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 630037,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00350",
+            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 631038,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00351",
+            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 631039,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00352",
+            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 631040,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00353",
+            "STATBL_NM": "임대동향 수익률(분기)(2017년~2018년)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 631041,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00346",
+            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_오피스",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2013",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 638042,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00347",
+            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_중대형 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2013",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 638043,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00348",
+            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_소규모 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2015",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 638044,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00349",
+            "STATBL_NM": "임대동향 수익률(분기)(2013년~2016년)_집합 상가",
+            "DTACYCLE_CD": "YY,QY",
+            "DTACYCLE_NM": "매년,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2014",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 638045,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00682",
+            "STATBL_NM": "임대동향 투자수익률(분기/연간)(2002년~2012년)_오피스",
+            "DTACYCLE_CD": "YY,HY,QY",
+            "DTACYCLE_NM": "매년,반기,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2002",
+            "DATA_END_YY": "2012",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 645046,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00683",
+            "STATBL_NM": "임대동향 투자수익률(분기/연간)(2002년~2012년)_중대형 상가",
+            "DTACYCLE_CD": "YY,HY,QY",
+            "DTACYCLE_NM": "매년,반기,분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2002",
+            "DATA_END_YY": "2012",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 645047,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T262393143926565",
+            "STATBL_NM": "임대동향 순영업소득(2026년~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 645048,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T264213143905843",
+            "STATBL_NM": "임대동향 순영업소득(2026년~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 645049,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T265533143899583",
+            "STATBL_NM": "임대동향 순영업소득(2026년~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 645050,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T266733143915198",
+            "STATBL_NM": "임대동향 순영업소득(2026년~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 645051,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "TT242303134253883",
+            "STATBL_NM": "임대동향 순영업소득(2024년~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 646048,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T248383134665433",
+            "STATBL_NM": "임대동향 순영업소득(2024년~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 646049,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T248663134928155",
+            "STATBL_NM": "임대동향 순영업소득(2024년~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 646050,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T243693134953154",
+            "STATBL_NM": "임대동향 순영업소득(2024년~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2024",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 646051,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00438",
+            "STATBL_NM": "임대동향 순영업소득(2022년~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 647052,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00439",
+            "STATBL_NM": "임대동향 순영업소득(2022년~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 647053,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00440",
+            "STATBL_NM": "임대동향 순영업소득(2022년~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 647054,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00441",
+            "STATBL_NM": "임대동향 순영업소득(2022년~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2022",
+            "DATA_END_YY": "2024",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 647055,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00434",
+            "STATBL_NM": "임대동향 순영업소득(2021년)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 648056,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00435",
+            "STATBL_NM": "임대동향 순영업소득(2021년)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 648057,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00436",
+            "STATBL_NM": "임대동향 순영업소득(2021년)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 648058,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00437",
+            "STATBL_NM": "임대동향 순영업소득(2021년)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2021",
+            "DATA_END_YY": "2021",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 648059,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00430",
+            "STATBL_NM": "임대동향 순영업소득(2020년)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 649060,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00431",
+            "STATBL_NM": "임대동향 순영업소득(2020년)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 649061,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00432",
+            "STATBL_NM": "임대동향 순영업소득(2020년)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 649062,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00433",
+            "STATBL_NM": "임대동향 순영업소득(2020년)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2020",
+            "DATA_END_YY": "2020",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 649063,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00426",
+            "STATBL_NM": "임대동향 순영업소득(2019년)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 650064,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00427",
+            "STATBL_NM": "임대동향 순영업소득(2019년)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 650065,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00428",
+            "STATBL_NM": "임대동향 순영업소득(2019년)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 650066,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00429",
+            "STATBL_NM": "임대동향 순영업소득(2019년)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2019",
+            "DATA_END_YY": "2019",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 650067,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00422",
+            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 651068,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00423",
+            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 651069,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00424",
+            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 651070,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00425",
+            "STATBL_NM": "임대동향 순영업소득(2017년~2018년)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2017",
+            "DATA_END_YY": "2018",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 651071,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00418",
+            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2013",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 653204,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00419",
+            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2013",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 653205,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00420",
+            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2015",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 653206,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "A_2024_00421",
+            "STATBL_NM": "임대동향 순영업소득(2013년~2016년)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": "2014",
+            "DATA_END_YY": "2016",
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 653207,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T261343143863762",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(2026년3분기~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 681001,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "T261873143732011",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(2026년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 681002,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "T266483143672471",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(2026년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 681003,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "T263223143803944",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(2026년3분기~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 681004,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
+            "STATBL_ID": "T267403143836164",
+            "STATBL_NM": "임대동향 지역별 임대가격지수(2026년3분기~)_통합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8536, 8538, 8535)",
+            "V_ORDER": 681005,
+            "RPSTUI_NM": "기준시점 : 2026.2분기=100"
+          },
+          {
             "STATBL_ID": "TT244233134228593",
             "STATBL_NM": "임대동향 지역별 임대가격지수(2024년3분기~)_오피스",
             "DTACYCLE_CD": "QY",
@@ -13083,7 +13333,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 582001,
+            "V_ORDER": 682001,
             "RPSTUI_NM": "기준시점 : 2024.2Q=100"
           },
           {
@@ -13098,7 +13348,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 582002,
+            "V_ORDER": 682002,
             "RPSTUI_NM": "기준시점 : 2024.2Q=100"
           },
           {
@@ -13113,7 +13363,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 582003,
+            "V_ORDER": 682003,
             "RPSTUI_NM": "기준시점 : 2024.2Q=100"
           },
           {
@@ -13128,7 +13378,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 582004,
+            "V_ORDER": 682004,
             "RPSTUI_NM": "기준시점 : 2024.2Q=100"
           },
           {
@@ -13143,7 +13393,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8536, 8538, 8535)",
-            "V_ORDER": 582005,
+            "V_ORDER": 682005,
             "RPSTUI_NM": "기준시점 : 2024.2Q=100"
           },
           {
@@ -13158,7 +13408,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 583006,
+            "V_ORDER": 683006,
             "RPSTUI_NM": "기준시점 : 2021.4Q=100"
           },
           {
@@ -13173,7 +13423,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 583007,
+            "V_ORDER": 683007,
             "RPSTUI_NM": "기준시점 : 2021.4Q=100"
           },
           {
@@ -13188,7 +13438,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 583008,
+            "V_ORDER": 683008,
             "RPSTUI_NM": "기준시점 : 2021.4Q=100"
           },
           {
@@ -13203,7 +13453,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 583009,
+            "V_ORDER": 683009,
             "RPSTUI_NM": "기준시점 : 2021.4Q=100"
           },
           {
@@ -13218,7 +13468,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 583010,
+            "V_ORDER": 683010,
             "RPSTUI_NM": "기준시점 : 2021.4Q=100"
           },
           {
@@ -13233,7 +13483,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 584011,
+            "V_ORDER": 684011,
             "RPSTUI_NM": "기준시점 : 2020.4Q=100"
           },
           {
@@ -13248,7 +13498,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 584012,
+            "V_ORDER": 684012,
             "RPSTUI_NM": "기준시점 : 2020.4Q=100"
           },
           {
@@ -13263,7 +13513,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 584013,
+            "V_ORDER": 684013,
             "RPSTUI_NM": "기준시점 : 2020.4Q=100"
           },
           {
@@ -13278,7 +13528,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 584014,
+            "V_ORDER": 684014,
             "RPSTUI_NM": "기준시점 : 2020.4Q=100"
           },
           {
@@ -13293,7 +13543,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 585015,
+            "V_ORDER": 685015,
             "RPSTUI_NM": "기준시점 : 2019.4Q=100"
           },
           {
@@ -13308,7 +13558,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 585016,
+            "V_ORDER": 685016,
             "RPSTUI_NM": "기준시점 : 2019.4Q=100"
           },
           {
@@ -13323,7 +13573,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 585017,
+            "V_ORDER": 685017,
             "RPSTUI_NM": "기준시점 : 2019.4Q=100"
           },
           {
@@ -13338,7 +13588,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 585018,
+            "V_ORDER": 685018,
             "RPSTUI_NM": "기준시점 : 2019.4Q=100"
           },
           {
@@ -13353,7 +13603,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 586019,
+            "V_ORDER": 686019,
             "RPSTUI_NM": "기준시점 : 2018.4Q=100"
           },
           {
@@ -13368,7 +13618,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 586020,
+            "V_ORDER": 686020,
             "RPSTUI_NM": "기준시점 : 2018.4Q=100"
           },
           {
@@ -13383,7 +13633,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 586021,
+            "V_ORDER": 686021,
             "RPSTUI_NM": "기준시점 : 2018.4Q=100"
           },
           {
@@ -13398,7 +13648,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 586022,
+            "V_ORDER": 686022,
             "RPSTUI_NM": "기준시점 : 2018.4Q=100"
           },
           {
@@ -13413,7 +13663,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 587023,
+            "V_ORDER": 687023,
             "RPSTUI_NM": "기준시점 : 2017.4Q=100"
           },
           {
@@ -13428,7 +13678,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 587024,
+            "V_ORDER": 687024,
             "RPSTUI_NM": "기준시점 : 2017.4Q=100"
           },
           {
@@ -13443,7 +13693,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 587025,
+            "V_ORDER": 687025,
             "RPSTUI_NM": "기준시점 : 2017.4Q=100"
           },
           {
@@ -13458,8 +13708,98 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 587026,
+            "V_ORDER": 687026,
             "RPSTUI_NM": "기준시점 : 2017.4Q=100"
+          },
+          {
+            "STATBL_ID": "T266043143871521",
+            "STATBL_NM": "임대동향 지역별 공실률(2026년3분기~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 690037,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T261533143711078",
+            "STATBL_NM": "임대동향 지역별 공실률(2026년3분기~)_일반 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 690038,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T263283143729355",
+            "STATBL_NM": "임대동향 지역별 공실률(2026년3분기~)_일반 상가(1층)",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 690039,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T267693143622612",
+            "STATBL_NM": "임대동향 지역별 공실률(2026년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 690040,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T262053143683833",
+            "STATBL_NM": "임대동향 지역별 공실률(2026년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 690041,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T267763143643502",
+            "STATBL_NM": "임대동향 지역별 공실률(2026년3분기~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 690042,
+            "RPSTUI_NM": null
           },
           {
             "STATBL_ID": "TT244763134428698",
@@ -13473,7 +13813,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 591037,
+            "V_ORDER": 691037,
             "RPSTUI_NM": null
           },
           {
@@ -13488,7 +13828,7 @@
             "DATA_END_YY": null,
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 591038,
+            "V_ORDER": 691038,
             "RPSTUI_NM": null
           },
           {
@@ -13503,7 +13843,7 @@
             "DATA_END_YY": null,
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 591039,
+            "V_ORDER": 691039,
             "RPSTUI_NM": null
           },
           {
@@ -13518,7 +13858,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('24년2분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 591040,
+            "V_ORDER": 691040,
             "RPSTUI_NM": null
           },
           {
@@ -13533,7 +13873,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 591041,
+            "V_ORDER": 691041,
             "RPSTUI_NM": null
           },
           {
@@ -13548,7 +13888,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 591042,
+            "V_ORDER": 691042,
             "RPSTUI_NM": null
           },
           {
@@ -13563,7 +13903,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('22년1분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 592043,
+            "V_ORDER": 692043,
             "RPSTUI_NM": null
           },
           {
@@ -13578,7 +13918,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('22년1분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 592046,
+            "V_ORDER": 692046,
             "RPSTUI_NM": null
           },
           {
@@ -13593,7 +13933,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('22년1분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 592047,
+            "V_ORDER": 692047,
             "RPSTUI_NM": null
           },
           {
@@ -13608,7 +13948,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률 및 임대료 통계는 상권 재구획 및 상권추가, 표본재설계('22년1분기)에 의한 표본 확대 및 표본 교체로 표본구성 변화 등에 따라 변동이 발생하여 통계의 시계열적인 해석시 유의가 필요 하오니, 활용시 참고하시기 바랍니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 592048,
+            "V_ORDER": 692048,
             "RPSTUI_NM": null
           },
           {
@@ -13623,7 +13963,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률은 조사모집단(50%이상 임대가능 건물)기준 선정 조사표본의 공실 현황이며, 표본재설계를 통해 표본 구성의 변화가 반영된 수치입니다. 따라서 표본개편에 의한 표본 확대, 교체로 표본구성이 변경되는 경우 통계의 시계열적 해석에 유의할 필요가 있습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 593049,
+            "V_ORDER": 693049,
             "RPSTUI_NM": null
           },
           {
@@ -13638,7 +13978,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률은 조사모집단(50%이상 임대가능 건물)기준 선정 조사표본의 공실 현황이며, 표본재설계를 통해 표본 구성의 변화가 반영된 수치입니다. 따라서 표본개편에 의한 표본 확대, 교체로 표본구성이 변경되는 경우 통계의 시계열적 해석에 유의할 필요가 있습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 593050,
+            "V_ORDER": 693050,
             "RPSTUI_NM": null
           },
           {
@@ -13653,7 +13993,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률은 조사모집단(50%이상 임대가능 건물)기준 선정 조사표본의 공실 현황이며, 표본재설계를 통해 표본 구성의 변화가 반영된 수치입니다. 따라서 표본개편에 의한 표본 확대, 교체로 표본구성이 변경되는 경우 통계의 시계열적 해석에 유의할 필요가 있습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 593051,
+            "V_ORDER": 693051,
             "RPSTUI_NM": null
           },
           {
@@ -13668,7 +14008,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률은 조사모집단(50%이상 임대가능 건물)기준 선정 조사표본의 공실 현황이며, 신표본(2020년~)'19.4Q 공실률은 표본개편('20년)을 통해 확대 개편된 신표본 구성의 변화가 반영된 연초 추정치입니다. 따라서 표본 개편에 의한 표본확대, 교체로 표본구성이 변경되는 경우 통계의 시계열적 해석에 유의할 필요가 있습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 594052,
+            "V_ORDER": 694052,
             "RPSTUI_NM": null
           },
           {
@@ -13683,7 +14023,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률은 조사모집단(50%이상 임대가능 건물)기준 선정 조사표본의 공실 현황이며, 신표본(2020년~)'19.4Q 공실률은 표본개편('20년)을 통해 확대 개편된 신표본 구성의 변화가 반영된 연초 추정치입니다. 따라서 표본 개편에 의한 표본확대, 교체로 표본구성이 변경되는 경우 통계의 시계열적 해석에 유의할 필요가 있습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 594053,
+            "V_ORDER": 694053,
             "RPSTUI_NM": null
           },
           {
@@ -13698,7 +14038,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈공실률은 조사모집단(50%이상 임대가능 건물)기준 선정 조사표본의 공실 현황이며, 신표본(2020년~)'19.4Q 공실률은 표본개편('20년)을 통해 확대 개편된 신표본 구성의 변화가 반영된 연초 추정치입니다. 따라서 표본 개편에 의한 표본확대, 교체로 표본구성이 변경되는 경우 통계의 시계열적 해석에 유의할 필요가 있습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 594054,
+            "V_ORDER": 694054,
             "RPSTUI_NM": null
           },
           {
@@ -13713,7 +14053,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 595055,
+            "V_ORDER": 695055,
             "RPSTUI_NM": null
           },
           {
@@ -13728,7 +14068,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 595056,
+            "V_ORDER": 695056,
             "RPSTUI_NM": null
           },
           {
@@ -13743,7 +14083,67 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 595057,
+            "V_ORDER": 695057,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T264053143882231",
+            "STATBL_NM": "임대동향 지역별 임대료(2026년3분기~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 698070,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T269343143745470",
+            "STATBL_NM": "임대동향 지역별 임대료(2026년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 698071,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T269273143698159",
+            "STATBL_NM": "임대동향 지역별 임대료(2026년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 698072,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T265403143656863",
+            "STATBL_NM": "임대동향 지역별 임대료(2026년3분기~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 698073,
             "RPSTUI_NM": null
           },
           {
@@ -13758,7 +14158,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 599070,
+            "V_ORDER": 699070,
             "RPSTUI_NM": null
           },
           {
@@ -13773,7 +14173,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 599071,
+            "V_ORDER": 699071,
             "RPSTUI_NM": null
           },
           {
@@ -13788,7 +14188,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 599072,
+            "V_ORDER": 699072,
             "RPSTUI_NM": null
           },
           {
@@ -13803,7 +14203,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 599073,
+            "V_ORDER": 699073,
             "RPSTUI_NM": null
           },
           {
@@ -13818,7 +14218,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 600074,
+            "V_ORDER": 700074,
             "RPSTUI_NM": null
           },
           {
@@ -13833,7 +14233,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 600075,
+            "V_ORDER": 700075,
             "RPSTUI_NM": null
           },
           {
@@ -13848,7 +14248,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 600076,
+            "V_ORDER": 700076,
             "RPSTUI_NM": null
           },
           {
@@ -13863,7 +14263,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 600077,
+            "V_ORDER": 700077,
             "RPSTUI_NM": null
           },
           {
@@ -13878,7 +14278,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 601078,
+            "V_ORDER": 701078,
             "RPSTUI_NM": null
           },
           {
@@ -13893,7 +14293,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 601079,
+            "V_ORDER": 701079,
             "RPSTUI_NM": null
           },
           {
@@ -13908,7 +14308,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 601080,
+            "V_ORDER": 701080,
             "RPSTUI_NM": null
           },
           {
@@ -13923,7 +14323,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 601081,
+            "V_ORDER": 701081,
             "RPSTUI_NM": null
           },
           {
@@ -13938,7 +14338,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈'20.1분기부터 상권의 임대료 추세를 관찰하기 위하여 해당시점에서의 거래 가능한 임대료를 기준으로 통계산정을 변경하였습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 602082,
+            "V_ORDER": 702082,
             "RPSTUI_NM": null
           },
           {
@@ -13953,7 +14353,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈'20.1분기부터 상권의 임대료 추세를 관찰하기 위하여 해당시점에서의 거래 가능한 임대료를 기준으로 통계산정을 변경하였습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 602083,
+            "V_ORDER": 702083,
             "RPSTUI_NM": null
           },
           {
@@ -13968,7 +14368,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈'20.1분기부터 상권의 임대료 추세를 관찰하기 위하여 해당시점에서의 거래 가능한 임대료를 기준으로 통계산정을 변경하였습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 602084,
+            "V_ORDER": 702084,
             "RPSTUI_NM": null
           },
           {
@@ -13983,7 +14383,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "◈'20.1분기부터 상권의 임대료 추세를 관찰하기 위하여 해당시점에서의 거래 가능한 임대료를 기준으로 통계산정을 변경하였습니다.\r\n\r\n※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 602085,
+            "V_ORDER": 702085,
             "RPSTUI_NM": null
           },
           {
@@ -13998,7 +14398,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 603086,
+            "V_ORDER": 703086,
             "RPSTUI_NM": null
           },
           {
@@ -14013,7 +14413,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 603087,
+            "V_ORDER": 703087,
             "RPSTUI_NM": null
           },
           {
@@ -14028,7 +14428,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 603088,
+            "V_ORDER": 703088,
             "RPSTUI_NM": null
           },
           {
@@ -14043,7 +14443,67 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 603089,
+            "V_ORDER": 703089,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T264253143848552",
+            "STATBL_NM": "임대동향 층별임대료 및 층별효용비율(2026년3분기~)_오피스_전체",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 705100,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T261943143757415",
+            "STATBL_NM": "임대동향 층별임대료 및 층별효용비율(2026년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 705103,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T265443143777773",
+            "STATBL_NM": "임대동향 층별임대료 및 층별효용비율(2026년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 705104,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T265223143706844",
+            "STATBL_NM": "임대동향 층별임대료 및 층별효용비율(2026년3분기~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 705105,
             "RPSTUI_NM": null
           },
           {
@@ -14058,7 +14518,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 606100,
+            "V_ORDER": 706100,
             "RPSTUI_NM": null
           },
           {
@@ -14073,7 +14533,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 606103,
+            "V_ORDER": 706103,
             "RPSTUI_NM": null
           },
           {
@@ -14088,7 +14548,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 606104,
+            "V_ORDER": 706104,
             "RPSTUI_NM": null
           },
           {
@@ -14103,7 +14563,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 606105,
+            "V_ORDER": 706105,
             "RPSTUI_NM": null
           },
           {
@@ -14118,7 +14578,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 607106,
+            "V_ORDER": 707106,
             "RPSTUI_NM": null
           },
           {
@@ -14133,7 +14593,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 607109,
+            "V_ORDER": 707109,
             "RPSTUI_NM": null
           },
           {
@@ -14148,7 +14608,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 607110,
+            "V_ORDER": 707110,
             "RPSTUI_NM": null
           },
           {
@@ -14163,7 +14623,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 607111,
+            "V_ORDER": 707111,
             "RPSTUI_NM": null
           },
           {
@@ -14178,7 +14638,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 608112,
+            "V_ORDER": 708112,
             "RPSTUI_NM": null
           },
           {
@@ -14193,7 +14653,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 608115,
+            "V_ORDER": 708115,
             "RPSTUI_NM": null
           },
           {
@@ -14208,7 +14668,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 608116,
+            "V_ORDER": 708116,
             "RPSTUI_NM": null
           },
           {
@@ -14223,7 +14683,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 608117,
+            "V_ORDER": 708117,
             "RPSTUI_NM": null
           },
           {
@@ -14238,7 +14698,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 609118,
+            "V_ORDER": 709118,
             "RPSTUI_NM": null
           },
           {
@@ -14253,7 +14713,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 609121,
+            "V_ORDER": 709121,
             "RPSTUI_NM": null
           },
           {
@@ -14268,7 +14728,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 609122,
+            "V_ORDER": 709122,
             "RPSTUI_NM": null
           },
           {
@@ -14283,7 +14743,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 609123,
+            "V_ORDER": 709123,
             "RPSTUI_NM": null
           },
           {
@@ -14298,7 +14758,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 610124,
+            "V_ORDER": 710124,
             "RPSTUI_NM": null
           },
           {
@@ -14313,7 +14773,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 610127,
+            "V_ORDER": 710127,
             "RPSTUI_NM": null
           },
           {
@@ -14328,7 +14788,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 610128,
+            "V_ORDER": 710128,
             "RPSTUI_NM": null
           },
           {
@@ -14343,7 +14803,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 610129,
+            "V_ORDER": 710129,
             "RPSTUI_NM": null
           },
           {
@@ -14358,7 +14818,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 611130,
+            "V_ORDER": 711130,
             "RPSTUI_NM": null
           },
           {
@@ -14373,7 +14833,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 611133,
+            "V_ORDER": 711133,
             "RPSTUI_NM": null
           },
           {
@@ -14388,7 +14848,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 611134,
+            "V_ORDER": 711134,
             "RPSTUI_NM": null
           },
           {
@@ -14403,7 +14863,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 611135,
+            "V_ORDER": 711135,
             "RPSTUI_NM": null
           },
           {
@@ -14418,7 +14878,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 612136,
+            "V_ORDER": 712136,
             "RPSTUI_NM": null
           },
           {
@@ -14433,7 +14893,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 612139,
+            "V_ORDER": 712139,
             "RPSTUI_NM": null
           },
           {
@@ -14448,7 +14908,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 612140,
+            "V_ORDER": 712140,
             "RPSTUI_NM": null
           },
           {
@@ -14463,7 +14923,67 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 612141,
+            "V_ORDER": 712141,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T269683143851903",
+            "STATBL_NM": "임대동향 지역별 전환율(2026년3분기~)_오피스",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 714145,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T269993143631935",
+            "STATBL_NM": "임대동향 지역별 전환율(2026년3분기~)_중대형 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 714146,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T265023143785924",
+            "STATBL_NM": "임대동향 지역별 전환율(2026년3분기~)_소규모 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 714147,
+            "RPSTUI_NM": null
+          },
+          {
+            "STATBL_ID": "T269083143829036",
+            "STATBL_NM": "임대동향 지역별 전환율(2026년3분기~)_집합 상가",
+            "DTACYCLE_CD": "QY",
+            "DTACYCLE_NM": "분기",
+            "STAT_ID": "S237220284",
+            "TOP_ORG_NM": "한국부동산원",
+            "OPEN_STATE": "Y",
+            "DATA_START_YY": null,
+            "DATA_END_YY": null,
+            "STATBL_IDTFR": null,
+            "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
+            "V_ORDER": 714148,
             "RPSTUI_NM": null
           },
           {
@@ -14478,7 +14998,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 615145,
+            "V_ORDER": 715145,
             "RPSTUI_NM": null
           },
           {
@@ -14493,7 +15013,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 615146,
+            "V_ORDER": 715146,
             "RPSTUI_NM": null
           },
           {
@@ -14508,7 +15028,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 615147,
+            "V_ORDER": 715147,
             "RPSTUI_NM": null
           },
           {
@@ -14523,7 +15043,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 615148,
+            "V_ORDER": 715148,
             "RPSTUI_NM": null
           },
           {
@@ -14538,7 +15058,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 616149,
+            "V_ORDER": 716149,
             "RPSTUI_NM": null
           },
           {
@@ -14553,7 +15073,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 616150,
+            "V_ORDER": 716150,
             "RPSTUI_NM": null
           },
           {
@@ -14568,7 +15088,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 616151,
+            "V_ORDER": 716151,
             "RPSTUI_NM": null
           },
           {
@@ -14583,7 +15103,7 @@
             "DATA_END_YY": "2024",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 616152,
+            "V_ORDER": 716152,
             "RPSTUI_NM": null
           },
           {
@@ -14598,7 +15118,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 617153,
+            "V_ORDER": 717153,
             "RPSTUI_NM": null
           },
           {
@@ -14613,7 +15133,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 617154,
+            "V_ORDER": 717154,
             "RPSTUI_NM": null
           },
           {
@@ -14628,7 +15148,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 617155,
+            "V_ORDER": 717155,
             "RPSTUI_NM": null
           },
           {
@@ -14643,7 +15163,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 617156,
+            "V_ORDER": 717156,
             "RPSTUI_NM": null
           },
           {
@@ -14658,7 +15178,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 618157,
+            "V_ORDER": 718157,
             "RPSTUI_NM": null
           },
           {
@@ -14673,7 +15193,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 618158,
+            "V_ORDER": 718158,
             "RPSTUI_NM": null
           },
           {
@@ -14688,7 +15208,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 618159,
+            "V_ORDER": 718159,
             "RPSTUI_NM": null
           },
           {
@@ -14703,7 +15223,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 618160,
+            "V_ORDER": 718160,
             "RPSTUI_NM": null
           },
           {
@@ -14718,7 +15238,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 619161,
+            "V_ORDER": 719161,
             "RPSTUI_NM": null
           },
           {
@@ -14733,7 +15253,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 619162,
+            "V_ORDER": 719162,
             "RPSTUI_NM": null
           },
           {
@@ -14748,7 +15268,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 619163,
+            "V_ORDER": 719163,
             "RPSTUI_NM": null
           },
           {
@@ -14763,7 +15283,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 619164,
+            "V_ORDER": 719164,
             "RPSTUI_NM": null
           },
           {
@@ -14778,7 +15298,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 620165,
+            "V_ORDER": 720165,
             "RPSTUI_NM": null
           },
           {
@@ -14793,7 +15313,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 620166,
+            "V_ORDER": 720166,
             "RPSTUI_NM": null
           },
           {
@@ -14808,7 +15328,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 620167,
+            "V_ORDER": 720167,
             "RPSTUI_NM": null
           },
           {
@@ -14823,7 +15343,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 620168,
+            "V_ORDER": 720168,
             "RPSTUI_NM": null
           },
           {
@@ -14838,7 +15358,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621058,
+            "V_ORDER": 721058,
             "RPSTUI_NM": null
           },
           {
@@ -14853,7 +15373,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621059,
+            "V_ORDER": 721059,
             "RPSTUI_NM": null
           },
           {
@@ -14868,7 +15388,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621060,
+            "V_ORDER": 721060,
             "RPSTUI_NM": null
           },
           {
@@ -14883,7 +15403,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621090,
+            "V_ORDER": 721090,
             "RPSTUI_NM": null
           },
           {
@@ -14898,7 +15418,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621091,
+            "V_ORDER": 721091,
             "RPSTUI_NM": null
           },
           {
@@ -14913,7 +15433,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621092,
+            "V_ORDER": 721092,
             "RPSTUI_NM": null
           },
           {
@@ -14928,7 +15448,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621093,
+            "V_ORDER": 721093,
             "RPSTUI_NM": null
           },
           {
@@ -14943,7 +15463,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621169,
+            "V_ORDER": 721169,
             "RPSTUI_NM": null
           },
           {
@@ -14958,7 +15478,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621170,
+            "V_ORDER": 721170,
             "RPSTUI_NM": null
           },
           {
@@ -14973,7 +15493,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621171,
+            "V_ORDER": 721171,
             "RPSTUI_NM": null
           },
           {
@@ -14988,7 +15508,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 621172,
+            "V_ORDER": 721172,
             "RPSTUI_NM": null
           },
           {
@@ -15003,7 +15523,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 632164,
+            "V_ORDER": 732164,
             "RPSTUI_NM": null
           },
           {
@@ -15018,7 +15538,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 632165,
+            "V_ORDER": 732165,
             "RPSTUI_NM": null
           },
           {
@@ -15033,7 +15553,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 632166,
+            "V_ORDER": 732166,
             "RPSTUI_NM": null
           },
           {
@@ -15048,7 +15568,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 632167,
+            "V_ORDER": 732167,
             "RPSTUI_NM": null
           },
           {
@@ -15063,7 +15583,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 633168,
+            "V_ORDER": 733168,
             "RPSTUI_NM": null
           },
           {
@@ -15078,7 +15598,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 633169,
+            "V_ORDER": 733169,
             "RPSTUI_NM": null
           },
           {
@@ -15093,7 +15613,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 633170,
+            "V_ORDER": 733170,
             "RPSTUI_NM": null
           },
           {
@@ -15108,7 +15628,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 633171,
+            "V_ORDER": 733171,
             "RPSTUI_NM": null
           },
           {
@@ -15123,7 +15643,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 634172,
+            "V_ORDER": 734172,
             "RPSTUI_NM": null
           },
           {
@@ -15138,7 +15658,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 634173,
+            "V_ORDER": 734173,
             "RPSTUI_NM": null
           },
           {
@@ -15153,7 +15673,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 634174,
+            "V_ORDER": 734174,
             "RPSTUI_NM": null
           },
           {
@@ -15168,7 +15688,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 634175,
+            "V_ORDER": 734175,
             "RPSTUI_NM": null
           },
           {
@@ -15183,7 +15703,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 635176,
+            "V_ORDER": 735176,
             "RPSTUI_NM": null
           },
           {
@@ -15198,7 +15718,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 635177,
+            "V_ORDER": 735177,
             "RPSTUI_NM": null
           },
           {
@@ -15213,7 +15733,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 635178,
+            "V_ORDER": 735178,
             "RPSTUI_NM": null
           },
           {
@@ -15228,7 +15748,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 635179,
+            "V_ORDER": 735179,
             "RPSTUI_NM": null
           },
           {
@@ -15243,7 +15763,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 636180,
+            "V_ORDER": 736180,
             "RPSTUI_NM": null
           },
           {
@@ -15258,7 +15778,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 636181,
+            "V_ORDER": 736181,
             "RPSTUI_NM": null
           },
           {
@@ -15273,7 +15793,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 636182,
+            "V_ORDER": 736182,
             "RPSTUI_NM": null
           },
           {
@@ -15288,7 +15808,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 636183,
+            "V_ORDER": 736183,
             "RPSTUI_NM": null
           },
           {
@@ -15303,7 +15823,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 637184,
+            "V_ORDER": 737184,
             "RPSTUI_NM": null
           },
           {
@@ -15318,7 +15838,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 637185,
+            "V_ORDER": 737185,
             "RPSTUI_NM": null
           },
           {
@@ -15333,7 +15853,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 637186,
+            "V_ORDER": 737186,
             "RPSTUI_NM": null
           },
           {
@@ -15348,7 +15868,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 637187,
+            "V_ORDER": 737187,
             "RPSTUI_NM": null
           },
           {
@@ -15363,7 +15883,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 639190,
+            "V_ORDER": 739190,
             "RPSTUI_NM": null
           },
           {
@@ -15378,7 +15898,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 639191,
+            "V_ORDER": 739191,
             "RPSTUI_NM": null
           },
           {
@@ -15393,7 +15913,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 639192,
+            "V_ORDER": 739192,
             "RPSTUI_NM": null
           },
           {
@@ -15408,7 +15928,7 @@
             "DATA_END_YY": "2023",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 639193,
+            "V_ORDER": 739193,
             "RPSTUI_NM": null
           },
           {
@@ -15423,7 +15943,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 640194,
+            "V_ORDER": 740194,
             "RPSTUI_NM": null
           },
           {
@@ -15438,7 +15958,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 640195,
+            "V_ORDER": 740195,
             "RPSTUI_NM": null
           },
           {
@@ -15453,7 +15973,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 640196,
+            "V_ORDER": 740196,
             "RPSTUI_NM": null
           },
           {
@@ -15468,7 +15988,7 @@
             "DATA_END_YY": "2021",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 640197,
+            "V_ORDER": 740197,
             "RPSTUI_NM": null
           },
           {
@@ -15483,7 +16003,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 641198,
+            "V_ORDER": 741198,
             "RPSTUI_NM": null
           },
           {
@@ -15498,7 +16018,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 641199,
+            "V_ORDER": 741199,
             "RPSTUI_NM": null
           },
           {
@@ -15513,7 +16033,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 641200,
+            "V_ORDER": 741200,
             "RPSTUI_NM": null
           },
           {
@@ -15528,7 +16048,7 @@
             "DATA_END_YY": "2020",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 641201,
+            "V_ORDER": 741201,
             "RPSTUI_NM": null
           },
           {
@@ -15543,7 +16063,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 642202,
+            "V_ORDER": 742202,
             "RPSTUI_NM": null
           },
           {
@@ -15558,7 +16078,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 642203,
+            "V_ORDER": 742203,
             "RPSTUI_NM": null
           },
           {
@@ -15573,7 +16093,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 642204,
+            "V_ORDER": 742204,
             "RPSTUI_NM": null
           },
           {
@@ -15588,7 +16108,7 @@
             "DATA_END_YY": "2019",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 642205,
+            "V_ORDER": 742205,
             "RPSTUI_NM": null
           },
           {
@@ -15603,7 +16123,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 643206,
+            "V_ORDER": 743206,
             "RPSTUI_NM": null
           },
           {
@@ -15618,7 +16138,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 643207,
+            "V_ORDER": 743207,
             "RPSTUI_NM": null
           },
           {
@@ -15633,7 +16153,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 643208,
+            "V_ORDER": 743208,
             "RPSTUI_NM": null
           },
           {
@@ -15648,7 +16168,7 @@
             "DATA_END_YY": "2018",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 643209,
+            "V_ORDER": 743209,
             "RPSTUI_NM": null
           },
           {
@@ -15663,7 +16183,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 644210,
+            "V_ORDER": 744210,
             "RPSTUI_NM": null
           },
           {
@@ -15678,7 +16198,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 644211,
+            "V_ORDER": 744211,
             "RPSTUI_NM": null
           },
           {
@@ -15693,7 +16213,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 644212,
+            "V_ORDER": 744212,
             "RPSTUI_NM": null
           },
           {
@@ -15708,7 +16228,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 644213,
+            "V_ORDER": 744213,
             "RPSTUI_NM": null
           },
           {
@@ -15723,7 +16243,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653027,
+            "V_ORDER": 753027,
             "RPSTUI_NM": "기준시점 : 2016.4Q=100"
           },
           {
@@ -15738,7 +16258,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653028,
+            "V_ORDER": 753028,
             "RPSTUI_NM": "기준시점 : 2016.4Q=100"
           },
           {
@@ -15753,7 +16273,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653029,
+            "V_ORDER": 753029,
             "RPSTUI_NM": "기준시점 : 2016.4Q=100"
           },
           {
@@ -15768,7 +16288,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653030,
+            "V_ORDER": 753030,
             "RPSTUI_NM": "기준시점 : 2016.4Q=100"
           },
           {
@@ -15783,7 +16303,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653061,
+            "V_ORDER": 753061,
             "RPSTUI_NM": null
           },
           {
@@ -15798,7 +16318,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653062,
+            "V_ORDER": 753062,
             "RPSTUI_NM": null
           },
           {
@@ -15813,7 +16333,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653063,
+            "V_ORDER": 753063,
             "RPSTUI_NM": null
           },
           {
@@ -15828,7 +16348,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653094,
+            "V_ORDER": 753094,
             "RPSTUI_NM": null
           },
           {
@@ -15843,7 +16363,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653095,
+            "V_ORDER": 753095,
             "RPSTUI_NM": null
           },
           {
@@ -15858,7 +16378,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653096,
+            "V_ORDER": 753096,
             "RPSTUI_NM": null
           },
           {
@@ -15873,7 +16393,7 @@
             "DATA_END_YY": "2016",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653097,
+            "V_ORDER": 753097,
             "RPSTUI_NM": null
           },
           {
@@ -15888,7 +16408,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653142,
+            "V_ORDER": 753142,
             "RPSTUI_NM": null
           },
           {
@@ -15903,7 +16423,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653143,
+            "V_ORDER": 753143,
             "RPSTUI_NM": null
           },
           {
@@ -15918,7 +16438,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653144,
+            "V_ORDER": 753144,
             "RPSTUI_NM": null
           },
           {
@@ -15933,7 +16453,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653173,
+            "V_ORDER": 753173,
             "RPSTUI_NM": null
           },
           {
@@ -15948,7 +16468,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 653174,
+            "V_ORDER": 753174,
             "RPSTUI_NM": null
           },
           {
@@ -15963,7 +16483,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 653188,
+            "V_ORDER": 753188,
             "RPSTUI_NM": null
           },
           {
@@ -15978,7 +16498,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 653189,
+            "V_ORDER": 753189,
             "RPSTUI_NM": null
           },
           {
@@ -15993,7 +16513,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 653214,
+            "V_ORDER": 753214,
             "RPSTUI_NM": null
           },
           {
@@ -16008,7 +16528,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※ 조사·통계 문의: 부동산통계처 상업자산통계부(053-663-8534, 8538, 8535)",
-            "V_ORDER": 653215,
+            "V_ORDER": 753215,
             "RPSTUI_NM": null
           },
           {
@@ -16023,7 +16543,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 677064,
+            "V_ORDER": 777064,
             "RPSTUI_NM": null
           },
           {
@@ -16038,7 +16558,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 677065,
+            "V_ORDER": 777065,
             "RPSTUI_NM": null
           },
           {
@@ -16053,7 +16573,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 678098,
+            "V_ORDER": 778098,
             "RPSTUI_NM": null
           },
           {
@@ -16068,7 +16588,7 @@
             "DATA_END_YY": "2012",
             "STATBL_IDTFR": null,
             "STATBL_CMMT": "※조사ㆍ통계문의 : 부동산통계처 상업자산통계부(053-663-8536,8538,8535)",
-            "V_ORDER": 678099,
+            "V_ORDER": 778099,
             "RPSTUI_NM": null
           }
         ]
@@ -16076,5 +16596,5 @@
     ]
   },
   "blockers": [],
-  "collected_at": "2026-10-07T01:28:36.045733+00:00"
+  "collected_at": "2026-12-01T23:25:32.150422+00:00"
 }

@@ -2598,7 +2598,7 @@
       "trade_vs_prior3_pct": -36.708320633953065,
       "fwd_3m_pct": 2.852006846548716,
       "fwd_6m_pct": 5.630732106717251,
-      "fwd_12m_pct": null
+      "fwd_12m_pct": 11.544929696741391
     },
     {
       "ym": "202509",
@@ -2609,7 +2609,7 @@
       "trade_vs_prior3_pct": -17.66772261079572,
       "fwd_3m_pct": 3.141653979041692,
       "fwd_6m_pct": 5.376233678916176,
-      "fwd_12m_pct": null
+      "fwd_12m_pct": 11.720961408427621
     },
     {
       "ym": "202510",
@@ -2663,7 +2663,7 @@
       "price_mom_6m": 5.630732106717251,
       "trade_vs_prior3_pct": -5.881283850096331,
       "fwd_3m_pct": 1.9588154260710366,
-      "fwd_6m_pct": null,
+      "fwd_6m_pct": 5.59893647622276,
       "fwd_12m_pct": null
     },
     {
@@ -2674,7 +2674,7 @@
       "price_mom_6m": 5.376233678916176,
       "trade_vs_prior3_pct": -13.30239173559905,
       "fwd_3m_pct": 2.8413683036130344,
-      "fwd_6m_pct": null,
+      "fwd_6m_pct": 6.021023439539497,
       "fwd_12m_pct": null
     },
     {
@@ -2695,7 +2695,7 @@
       "price_mom_3m": 1.9588154260710366,
       "price_mom_6m": 4.7134095716571345,
       "trade_vs_prior3_pct": 41.520422425842504,
-      "fwd_3m_pct": null,
+      "fwd_3m_pct": 3.570187663460178,
       "fwd_6m_pct": null,
       "fwd_12m_pct": null
     },
@@ -2706,7 +2706,7 @@
       "price_mom_3m": 2.8413683036130344,
       "price_mom_6m": 5.069442268427138,
       "trade_vs_prior3_pct": 32.173504173033976,
-      "fwd_3m_pct": null,
+      "fwd_3m_pct": 3.091805552936,
       "fwd_6m_pct": null,
       "fwd_12m_pct": null
     },
@@ -2717,6 +2717,28 @@
       "price_mom_3m": 3.5782707079673237,
       "price_mom_6m": 5.272527046300279,
       "trade_vs_prior3_pct": 11.914709128172785,
+      "fwd_3m_pct": null,
+      "fwd_6m_pct": null,
+      "fwd_12m_pct": null
+    },
+    {
+      "ym": "202608",
+      "state": "recovery",
+      "price_mom_1m": 1.0518974933821479,
+      "price_mom_3m": 3.570187663460178,
+      "price_mom_6m": 5.59893647622276,
+      "trade_vs_prior3_pct": -28.912117960610573,
+      "fwd_3m_pct": null,
+      "fwd_6m_pct": null,
+      "fwd_12m_pct": null
+    },
+    {
+      "ym": "202609",
+      "state": "recovery",
+      "price_mom_1m": 0.7434266592673211,
+      "price_mom_3m": 3.091805552936,
+      "price_mom_6m": 6.021023439539497,
+      "trade_vs_prior3_pct": -31.557351761584496,
       "fwd_3m_pct": null,
       "fwd_6m_pct": null,
       "fwd_12m_pct": null
@@ -2748,16 +2770,16 @@
       "fwd_12m_positive_rate_pct": 88.9
     },
     "recovery": {
-      "months": 160,
-      "fwd_3m_mean_pct": 1.61,
+      "months": 162,
+      "fwd_3m_mean_pct": 1.64,
       "fwd_3m_median_pct": 1.38,
-      "fwd_3m_positive_rate_pct": 89.2,
-      "fwd_6m_mean_pct": 2.98,
-      "fwd_6m_median_pct": 2.59,
-      "fwd_6m_positive_rate_pct": 87.7,
-      "fwd_12m_mean_pct": 5.04,
-      "fwd_12m_median_pct": 4.66,
-      "fwd_12m_positive_rate_pct": 83.8
+      "fwd_3m_positive_rate_pct": 89.3,
+      "fwd_6m_mean_pct": 3.02,
+      "fwd_6m_median_pct": 2.65,
+      "fwd_6m_positive_rate_pct": 87.8,
+      "fwd_12m_mean_pct": 5.13,
+      "fwd_12m_median_pct": 4.72,
+      "fwd_12m_positive_rate_pct": 84.0
     },
     "observe": {
       "months": 69,

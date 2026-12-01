@@ -44,30 +44,30 @@
     "precision_price": {
       "path": "dist/garak_geumho_24a_history.json",
       "exists": true,
-      "rows": 273,
+      "rows": 275,
       "first": "200401",
-      "last": "202609"
+      "last": "202611"
     },
     "m2": {
       "path": "data_sources/ecos_m2.json",
       "exists": true,
-      "rows": 259,
+      "rows": 261,
       "first": "200501",
-      "last": "202607"
+      "last": "202609"
     },
     "kb_sentiment": {
       "path": "data_sources/kb_sentiment.json",
       "exists": true,
       "rows": 2016,
-      "first": "20211004",
-      "last": "20260928"
+      "first": "20211129",
+      "last": "20261123"
     },
     "precision_demand": {
       "path": "dist/molit_historical_backtest.json",
       "exists": true,
-      "rows": 49,
+      "rows": 50,
       "first": "202209",
-      "last": "202609"
+      "last": "202610"
     }
   },
   "guardrails": [
@@ -76,5 +76,5 @@
     "encode documented policy actions rather than party/person as directional score",
     "production 2022+ model remains unchanged until validation passes"
   ],
-  "generated_at": "2026-10-07T01:28:36.103777+00:00"
+  "generated_at": "2026-12-01T23:25:32.224623+00:00"
 }

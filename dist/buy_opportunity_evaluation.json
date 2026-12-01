@@ -266,7 +266,7 @@
       "state": "observe",
       "fwd_3m_pct": 6.9,
       "fwd_6m_pct": 25.17,
-      "fwd_12m_pct": null
+      "fwd_12m_pct": 25.17
     },
     {
       "ym": "202511",
@@ -307,7 +307,7 @@
       "ym": "202604",
       "state": "reaccel_candidate",
       "fwd_3m_pct": 0.0,
-      "fwd_6m_pct": null,
+      "fwd_6m_pct": 0.0,
       "fwd_12m_pct": null
     },
     {
@@ -327,7 +327,7 @@
     {
       "ym": "202607",
       "state": "observe",
-      "fwd_3m_pct": null,
+      "fwd_3m_pct": 0.0,
       "fwd_6m_pct": null,
       "fwd_12m_pct": null
     },
@@ -340,6 +340,13 @@
     },
     {
       "ym": "202609",
+      "state": "observe",
+      "fwd_3m_pct": null,
+      "fwd_6m_pct": null,
+      "fwd_12m_pct": null
+    },
+    {
+      "ym": "202610",
       "state": "observe",
       "fwd_3m_pct": null,
       "fwd_6m_pct": null,
@@ -364,23 +371,23 @@
       "fwd_3m_mean_pct": 8.26,
       "fwd_3m_median_pct": 6.3,
       "fwd_3m_positive_rate_pct": 90.9,
-      "fwd_6m_mean_pct": 15.78,
-      "fwd_6m_median_pct": 15.75,
-      "fwd_6m_positive_rate_pct": 100.0,
+      "fwd_6m_mean_pct": 14.35,
+      "fwd_6m_median_pct": 14.96,
+      "fwd_6m_positive_rate_pct": 90.9,
       "fwd_12m_mean_pct": 31.59,
       "fwd_12m_median_pct": 34.44,
       "fwd_12m_positive_rate_pct": 100.0
     },
     "observe": {
-      "months": 22,
-      "fwd_3m_mean_pct": 3.12,
-      "fwd_3m_median_pct": 2.03,
-      "fwd_3m_positive_rate_pct": 63.2,
+      "months": 23,
+      "fwd_3m_mean_pct": 2.96,
+      "fwd_3m_median_pct": 1.71,
+      "fwd_3m_positive_rate_pct": 60.0,
       "fwd_6m_mean_pct": 8.04,
       "fwd_6m_median_pct": 7.08,
       "fwd_6m_positive_rate_pct": 94.1,
-      "fwd_12m_mean_pct": 14.89,
-      "fwd_12m_median_pct": 7.61,
+      "fwd_12m_mean_pct": 15.57,
+      "fwd_12m_median_pct": 7.69,
       "fwd_12m_positive_rate_pct": 100.0
     }
   }

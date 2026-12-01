@@ -7461,9 +7461,69 @@
       },
       "m2": {
         "period": "202607",
-        "value": 4225608.6,
-        "mom_pct": 0.3,
-        "yoy_pct": 5.8
+        "value": 4227637.3,
+        "mom_pct": 0.35,
+        "yoy_pct": 5.85
+      },
+      "policy_events": []
+    },
+    {
+      "ym": "202608",
+      "price": {
+        "ym": "202608",
+        "value": 102.331049252088,
+        "statbl_id": "A_2024_00045",
+        "cls_id": 500008,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      "trade": {
+        "ym": "202608",
+        "value": 6846.0,
+        "statbl_id": "A_2024_00549",
+        "cls_id": 500002,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "동(호)수",
+        "unit": "동(호)수"
+      },
+      "m2": {
+        "period": "202608",
+        "value": 4266777.2,
+        "mom_pct": 0.93,
+        "yoy_pct": 5.65
+      },
+      "policy_events": []
+    },
+    {
+      "ym": "202609",
+      "price": {
+        "ym": "202609",
+        "value": 103.091805552936,
+        "statbl_id": "A_2024_00045",
+        "cls_id": 500008,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      "trade": {
+        "ym": "202609",
+        "value": 7395.0,
+        "statbl_id": "A_2024_00549",
+        "cls_id": 500002,
+        "cls_name": "서울",
+        "itm_id": 100001,
+        "itm_name": "동(호)수",
+        "unit": "동(호)수"
+      },
+      "m2": {
+        "period": "202609",
+        "value": 4283907.8,
+        "mom_pct": 0.4,
+        "yoy_pct": 5.52
       },
       "policy_events": []
     }
