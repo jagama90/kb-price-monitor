@@ -55,6 +55,19 @@
       "source": "REB weekly sale index",
       "model_version": "upside_probability_v1",
       "origin": "live_computation"
+    },
+    {
+      "source_as_of": "20261123",
+      "recorded_at": "2026-12-01T23:45:21.698101+00:00",
+      "generated_at": "2026-12-01T23:45:21.003413+00:00",
+      "probabilities": {
+        "up": 30.8,
+        "flat": 53.8,
+        "down": 15.4
+      },
+      "source": "REB weekly sale index",
+      "model_version": "upside_probability_v1",
+      "origin": "live_computation"
     }
   ],
   "daily": [
@@ -566,13 +579,13 @@
     },
     {
       "date": "2026-12-02",
-      "checked_at": "2026-12-01T23:26:01.787917+00:00",
-      "status": "source_unchanged",
-      "source_as_of": "20261019",
+      "checked_at": "2026-12-01T23:45:21.698101+00:00",
+      "status": "new_source_or_signal",
+      "source_as_of": "20261123",
       "probabilities": {
-        "up": 69.2,
-        "flat": 23.1,
-        "down": 7.7
+        "up": 30.8,
+        "flat": 53.8,
+        "down": 15.4
       }
     }
   ],
@@ -2655,7 +2668,7 @@
     },
     {
       "date": "2026-12-02",
-      "checked_at": "2026-12-01T23:26:01.787917+00:00",
+      "checked_at": "2026-12-01T23:45:21.698101+00:00",
       "status": "data_check",
       "probabilities": null,
       "source_price_as_of": null,

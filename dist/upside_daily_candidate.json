@@ -130,7 +130,7 @@
     "status": "data_check",
     "reason": "daily MOLIT matched-period signal unavailable"
   },
-  "generated_at": "2026-12-01T23:26:01.730925+00:00",
+  "generated_at": "2026-12-01T23:45:21.634023+00:00",
   "lineage": {
     "certified_model": "dist/upside_probability_engine.json",
     "monthly_history": "dist/long_cycle_master.json",
