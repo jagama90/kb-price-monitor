@@ -579,8 +579,8 @@
     },
     {
       "date": "2026-12-02",
-      "checked_at": "2026-12-01T23:45:21.698101+00:00",
-      "status": "new_source_or_signal",
+      "checked_at": "2026-12-01T23:48:13.078766+00:00",
+      "status": "source_unchanged",
       "source_as_of": "20261123",
       "probabilities": {
         "up": 30.8,
@@ -2668,7 +2668,7 @@
     },
     {
       "date": "2026-12-02",
-      "checked_at": "2026-12-01T23:45:21.698101+00:00",
+      "checked_at": "2026-12-01T23:48:13.078766+00:00",
       "status": "data_check",
       "probabilities": null,
       "source_price_as_of": null,
