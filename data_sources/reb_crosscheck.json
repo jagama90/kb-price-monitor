@@ -19,22 +19,22 @@
     }
   },
   "latest": {
-    "ym": "202608",
-    "sale_index": 102.331049252088,
-    "rent_index": 102.245120372979
+    "ym": "202610",
+    "sale_index": 103.643988269118,
+    "rent_index": 103.844517114802
   },
   "momentum": {
-    "sale_1m_pct": 1.05,
-    "sale_3m_pct": 3.57,
-    "rent_1m_pct": 0.95,
-    "rent_3m_pct": 3.64
+    "sale_1m_pct": 0.54,
+    "sale_3m_pct": 2.35,
+    "rent_1m_pct": 0.76,
+    "rent_3m_pct": 2.53
   },
   "accumulation": {
     "start_ym": "202502",
-    "end_ym": "202608",
-    "sale_pct": 16.87,
-    "rent_pct": 11.32,
-    "sale_minus_rent_pp": 5.55
+    "end_ym": "202610",
+    "sale_pct": 18.37,
+    "rent_pct": 13.07,
+    "sale_minus_rent_pp": 5.3
   },
   "series": {
     "sale": [
@@ -428,6 +428,24 @@
       {
         "ym": "202608",
         "value": 102.331049252088,
+        "cls_id": "500008",
+        "cls_name": "서울",
+        "itm_id": "100001",
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      {
+        "ym": "202609",
+        "value": 103.091805552936,
+        "cls_id": "500008",
+        "cls_name": "서울",
+        "itm_id": "100001",
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      {
+        "ym": "202610",
+        "value": 103.643988269118,
         "cls_id": "500008",
         "cls_name": "서울",
         "itm_id": "100001",
@@ -831,11 +849,29 @@
         "itm_id": "100001",
         "itm_name": "지수",
         "unit": "지수"
+      },
+      {
+        "ym": "202609",
+        "value": 103.06281698223,
+        "cls_id": "500008",
+        "cls_name": "서울",
+        "itm_id": "100001",
+        "itm_name": "지수",
+        "unit": "지수"
+      },
+      {
+        "ym": "202610",
+        "value": 103.844517114802,
+        "cls_id": "500008",
+        "cls_name": "서울",
+        "itm_id": "100001",
+        "itm_name": "지수",
+        "unit": "지수"
       }
     ]
   },
   "role": "crosscheck_context_only",
   "production_model_weight_changed": false,
   "weekly_exact_status": "not_connected_rone_weekly_tables_return_INFO-200",
-  "collected_at": "2026-10-09T12:30:45.765630+00:00"
+  "collected_at": "2026-12-01T23:37:19.852684+00:00"
 }
