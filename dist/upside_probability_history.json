@@ -587,6 +587,17 @@
         "flat": 53.8,
         "down": 15.4
       }
+    },
+    {
+      "date": "2026-12-03",
+      "checked_at": "2026-12-02T18:14:26.148432+00:00",
+      "status": "source_unchanged",
+      "source_as_of": "20261123",
+      "probabilities": {
+        "up": 30.8,
+        "flat": 53.8,
+        "down": 15.4
+      }
     }
   ],
   "research_daily": [
@@ -2669,6 +2680,21 @@
     {
       "date": "2026-12-02",
       "checked_at": "2026-12-01T23:48:13.078766+00:00",
+      "status": "data_check",
+      "probabilities": null,
+      "source_price_as_of": null,
+      "components": null,
+      "source_vintages": null,
+      "source_status": null,
+      "daily_signal": null,
+      "mature_reference": null,
+      "reference_probability_up_pct": null,
+      "candidate_version": "daily_multisignal_research_v2",
+      "changes_vs_previous": null
+    },
+    {
+      "date": "2026-12-03",
+      "checked_at": "2026-12-02T18:14:26.148432+00:00",
       "status": "data_check",
       "probabilities": null,
       "source_price_as_of": null,
