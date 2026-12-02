@@ -5022,17 +5022,17 @@
         "current": {
           "period": "2026-12",
           "range": "1~3일",
-          "total": 0,
+          "total": 11,
           "counts": {
-            "<=9eok": 0,
+            "<=9eok": 8,
             "9-15eok": 0,
-            "15-25eok": 0,
-            "25eok+": 0
+            "15-25eok": 2,
+            "25eok+": 1
           },
           "buckets3": {
-            "<=15eok": 0,
-            "15-25eok": 0,
-            "25eok+": 0
+            "<=15eok": 8,
+            "15-25eok": 2,
+            "25eok+": 1
           },
           "boundary_counts": {
             "13-15eok": 0,
@@ -5040,7 +5040,7 @@
             "23-25eok": 0,
             "25-27eok": 0
           },
-          "under15_share": null
+          "under15_share": 72.7
         },
         "previous": {
           "period": "2026-11",
@@ -5049,11 +5049,6 @@
           "counts": {
             "<=9eok": 162,
             "9-15eok": 92,
-            "15-25eok": 57,
-            "25eok+": 16
-          },
-          "buckets3": {
-            "<=15eok": 254,
             "15-25eok": 57,
             "25eok+": 16
           },
@@ -5066,24 +5061,24 @@
           "under15_share": 77.7
         },
         "changes": {
-          "trade_count_pct": -100.0,
-          "under15_share_pp": null
+          "trade_count_pct": -96.6,
+          "under15_share_pp": -5.0
         },
         "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
       },
       "current_month": {
         "period": "2026-12",
-        "total": 0,
+        "total": 11,
         "counts": {
-          "<=9eok": 0,
+          "<=9eok": 8,
           "9-15eok": 0,
-          "15-25eok": 0,
-          "25eok+": 0
+          "15-25eok": 2,
+          "25eok+": 1
         },
         "buckets3": {
-          "<=15eok": 0,
-          "15-25eok": 0,
-          "25eok+": 0
+          "<=15eok": 8,
+          "15-25eok": 2,
+          "25eok+": 1
         },
         "boundary_counts": {
           "13-15eok": 0,
@@ -5091,7 +5086,7 @@
           "23-25eok": 0,
           "25-27eok": 0
         },
-        "under15_share": null
+        "under15_share": 72.7
       }
     }
   ]
