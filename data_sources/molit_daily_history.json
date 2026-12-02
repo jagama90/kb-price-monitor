@@ -5012,6 +5012,87 @@
         },
         "under15_share": null
       }
+    },
+    {
+      "as_of": "2026-12-03",
+      "matched_period": {
+        "as_of": "2026-12-03",
+        "cutoff_day": 3,
+        "basis": "contract_date_equal_calendar_days",
+        "current": {
+          "period": "2026-12",
+          "range": "1~3일",
+          "total": 0,
+          "counts": {
+            "<=9eok": 0,
+            "9-15eok": 0,
+            "15-25eok": 0,
+            "25eok+": 0
+          },
+          "buckets3": {
+            "<=15eok": 0,
+            "15-25eok": 0,
+            "25eok+": 0
+          },
+          "boundary_counts": {
+            "13-15eok": 0,
+            "15-17eok": 0,
+            "23-25eok": 0,
+            "25-27eok": 0
+          },
+          "under15_share": null
+        },
+        "previous": {
+          "period": "2026-11",
+          "range": "1~3일",
+          "total": 327,
+          "counts": {
+            "<=9eok": 162,
+            "9-15eok": 92,
+            "15-25eok": 57,
+            "25eok+": 16
+          },
+          "buckets3": {
+            "<=15eok": 254,
+            "15-25eok": 57,
+            "25eok+": 16
+          },
+          "boundary_counts": {
+            "13-15eok": 30,
+            "15-17eok": 22,
+            "23-25eok": 9,
+            "25-27eok": 1
+          },
+          "under15_share": 77.7
+        },
+        "changes": {
+          "trade_count_pct": -100.0,
+          "under15_share_pp": null
+        },
+        "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
+      },
+      "current_month": {
+        "period": "2026-12",
+        "total": 0,
+        "counts": {
+          "<=9eok": 0,
+          "9-15eok": 0,
+          "15-25eok": 0,
+          "25eok+": 0
+        },
+        "buckets3": {
+          "<=15eok": 0,
+          "15-25eok": 0,
+          "25eok+": 0
+        },
+        "boundary_counts": {
+          "13-15eok": 0,
+          "15-17eok": 0,
+          "23-25eok": 0,
+          "25-27eok": 0
+        },
+        "under15_share": null
+      }
     }
   ]
 }

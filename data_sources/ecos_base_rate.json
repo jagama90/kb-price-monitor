@@ -5,11 +5,11 @@
   "item_code": "0101000",
   "frequency": "daily",
   "latest": {
-    "date": "20261129",
+    "date": "20261202",
     "rate_pct": 3.25,
     "item": "한국은행 기준금리"
   },
-  "latest_observation_date": "20261129",
+  "latest_observation_date": "20261202",
   "series": [
     {
       "date": "20160101",
@@ -137,5 +137,5 @@
       "item": "한국은행 기준금리"
     }
   ],
-  "collected_at": "2026-12-01T16:16:53.319547+00:00"
+  "collected_at": "2026-12-02T17:56:03.413192+00:00"
 }

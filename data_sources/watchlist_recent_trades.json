@@ -15,13 +15,13 @@
       "dong": "가락동",
       "exclusive_m2": 59.66,
       "type_label": "24C",
-      "recent_trade_manwon": 185000,
-      "recent_trade_date": "20261030",
+      "recent_trade_manwon": 182000,
+      "recent_trade_date": "20261113",
       "molit_apt_name": "가락금호아파트",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -33,13 +33,13 @@
       "dong": "가락동",
       "exclusive_m2": 59.91,
       "type_label": "24A",
-      "recent_trade_manwon": 185000,
-      "recent_trade_date": "20261030",
+      "recent_trade_manwon": 182000,
+      "recent_trade_date": "20261113",
       "molit_apt_name": "가락금호아파트",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -51,13 +51,13 @@
       "dong": "가락동",
       "exclusive_m2": 59.91,
       "type_label": "24B",
-      "recent_trade_manwon": 185000,
-      "recent_trade_date": "20261030",
+      "recent_trade_manwon": 182000,
+      "recent_trade_date": "20261113",
       "molit_apt_name": "가락금호아파트",
       "matched_exclusive_m2": 59.91,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -681,13 +681,13 @@
       "dong": "장지동",
       "exclusive_m2": 51.77,
       "type_label": "22A",
-      "recent_trade_manwon": 158500,
-      "recent_trade_date": "20261013",
+      "recent_trade_manwon": 153500,
+      "recent_trade_date": "20261104",
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -699,13 +699,13 @@
       "dong": "장지동",
       "exclusive_m2": 51.82,
       "type_label": "22A1",
-      "recent_trade_manwon": 158500,
-      "recent_trade_date": "20261013",
+      "recent_trade_manwon": 153500,
+      "recent_trade_date": "20261104",
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -717,13 +717,13 @@
       "dong": "장지동",
       "exclusive_m2": 51.82,
       "type_label": "22B",
-      "recent_trade_manwon": 158500,
-      "recent_trade_date": "20261013",
+      "recent_trade_manwon": 153500,
+      "recent_trade_date": "20261104",
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -735,13 +735,13 @@
       "dong": "장지동",
       "exclusive_m2": 51.82,
       "type_label": "22A1N",
-      "recent_trade_manwon": 158500,
-      "recent_trade_date": "20261013",
+      "recent_trade_manwon": 153500,
+      "recent_trade_date": "20261104",
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -753,13 +753,13 @@
       "dong": "장지동",
       "exclusive_m2": 51.96,
       "type_label": "22B1",
-      "recent_trade_manwon": 158500,
-      "recent_trade_date": "20261013",
+      "recent_trade_manwon": 153500,
+      "recent_trade_date": "20261104",
       "molit_apt_name": "송파더센트레",
       "matched_exclusive_m2": 51.77,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1383,13 +1383,13 @@
       "dong": "행당동",
       "exclusive_m2": 59.96,
       "type_label": "26",
-      "recent_trade_manwon": 169000,
-      "recent_trade_date": "20261020",
+      "recent_trade_manwon": 164000,
+      "recent_trade_date": "20261106",
       "molit_apt_name": "행당한진타운",
       "matched_exclusive_m2": 59.96,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1599,13 +1599,13 @@
       "dong": "응봉동",
       "exclusive_m2": 59.98,
       "type_label": "24",
-      "recent_trade_manwon": 163500,
-      "recent_trade_date": "20261018",
+      "recent_trade_manwon": 163000,
+      "recent_trade_date": "20261121",
       "molit_apt_name": "서울숲리버그린동아아파트",
       "matched_exclusive_m2": 59.98,
       "name_similarity": 1.0,
-      "match_method": "last_good_no_newer_trade",
-      "trade_refresh_status": "connected_no_newer_trade",
+      "match_method": "name_area",
+      "trade_refresh_status": "connected",
       "source": "MOLIT apartment trade OpenAPI"
     },
     {
@@ -1697,7 +1697,8 @@
       "exclusive_m2": 59.96,
       "candidate_names": [
         "대림e-편한세상",
-        "신동아"
+        "신동아",
+        "행당한진타운"
       ]
     },
     {
@@ -1725,5 +1726,5 @@
   "fetch_errors": [],
   "matched_count": 91,
   "target_area_count": 101,
-  "collected_at": "2026-12-01T16:16:52.786098+00:00"
+  "collected_at": "2026-12-02T17:55:58.998285+00:00"
 }
