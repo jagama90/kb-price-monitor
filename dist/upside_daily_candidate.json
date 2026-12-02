@@ -127,11 +127,62 @@
     "policy": "existing certified probability remains primary until true point-in-time plus independent prospective certification"
   },
   "current": {
-    "status": "data_check",
-    "reason": "daily MOLIT matched-period signal unavailable",
-    "as_of": "2026-12-03"
+    "status": "ok",
+    "values": [
+      35.5,
+      14.7,
+      8.690000000000005
+    ],
+    "components": {
+      "finance": 35.5,
+      "sentiment": 14.7,
+      "demand": 8.69
+    },
+    "vintages": {
+      "finance_mortgage_month": "202610",
+      "finance_base_rate_day": "20261202",
+      "sentiment_week": "20261123",
+      "trade_completed_month": "2026-10",
+      "trade_daily_as_of": "2026-12-03",
+      "trade_daily_period": "2026-12"
+    },
+    "source_status": {
+      "finance": "connected",
+      "sentiment": "connected",
+      "trade": "connected"
+    },
+    "daily_signal": {
+      "status": "provisional_reporting_window",
+      "as_of": "2026-12-03",
+      "period": "2026-12",
+      "range": "1~3일",
+      "trade_count_pct": -96.6,
+      "under15_share_pp": -5.0,
+      "current_total": 11,
+      "previous_total": 327,
+      "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
+    },
+    "mature_reference": {
+      "period": "2026-10",
+      "demand_score_0_100": 58.1
+    },
+    "as_of": "2026-12-03",
+    "probabilities": {
+      "up": 30.2,
+      "flat": 54.3,
+      "down": 15.5
+    },
+    "reference_probability_up_pct": 30.8,
+    "difference_pp": -0.6,
+    "log_odds_contributions": {
+      "finance": 0.0034,
+      "sentiment": 0.0084,
+      "demand": -0.0418
+    },
+    "meaning": "research-only probability candidate; not certified observed event frequency",
+    "source_price_as_of": "20261123"
   },
-  "generated_at": "2026-12-02T18:14:26.074733+00:00",
+  "generated_at": "2026-12-02T19:15:58.816136+00:00",
   "lineage": {
     "certified_model": "dist/upside_probability_engine.json",
     "monthly_history": "dist/long_cycle_master.json",
