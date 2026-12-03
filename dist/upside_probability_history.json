@@ -601,7 +601,7 @@
     },
     {
       "date": "2026-12-04",
-      "checked_at": "2026-12-03T21:55:17.033120+00:00",
+      "checked_at": "2026-12-03T22:49:31.877769+00:00",
       "status": "source_unchanged",
       "source_as_of": "20261123",
       "probabilities": {
@@ -2760,7 +2760,7 @@
     },
     {
       "date": "2026-12-04",
-      "checked_at": "2026-12-03T21:55:17.033120+00:00",
+      "checked_at": "2026-12-03T22:49:31.877769+00:00",
       "status": "research_only_not_certified",
       "probabilities": {
         "up": 30.6,
