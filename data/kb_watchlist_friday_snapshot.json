@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-28",
-  "source_kb_collected_at": "2026-11-27T21:13:21+00:00",
+  "as_of": "2026-12-05",
+  "source_kb_collected_at": "2026-12-04T20:49:09+00:00",
   "items": [
     {
       "complex_id": 1960,
@@ -42,35 +42,35 @@
       "area_id": 51171,
       "name": "올림픽훼밀리타운",
       "type_label": "31B",
-      "general_price_manwon": 250000.0
+      "general_price_manwon": 244500.0
     },
     {
       "complex_id": 1985,
       "area_id": 1871,
       "name": "올림픽훼밀리타운",
       "type_label": "31A",
-      "general_price_manwon": 253500.0
+      "general_price_manwon": 247500.0
     },
     {
       "complex_id": 1985,
       "area_id": 94789,
       "name": "올림픽훼밀리타운",
       "type_label": "41",
-      "general_price_manwon": 270000.0
+      "general_price_manwon": 267500.0
     },
     {
       "complex_id": 1985,
       "area_id": 128799,
       "name": "올림픽훼밀리타운",
       "type_label": "48",
-      "general_price_manwon": 288500.0
+      "general_price_manwon": 281500.0
     },
     {
       "complex_id": 1985,
       "area_id": 153774,
       "name": "올림픽훼밀리타운",
       "type_label": "55",
-      "general_price_manwon": 322500.0
+      "general_price_manwon": 320000.0
     },
     {
       "complex_id": 1985,
@@ -448,70 +448,70 @@
       "area_id": 177501,
       "name": "송파꿈에그린위례24단지",
       "type_label": "24A",
-      "general_price_manwon": 184250.0
+      "general_price_manwon": 184500.0
     },
     {
       "complex_id": 25769,
       "area_id": 225543,
       "name": "송파꿈에그린위례24단지",
       "type_label": "24C",
-      "general_price_manwon": 184250.0
+      "general_price_manwon": 184500.0
     },
     {
       "complex_id": 25769,
       "area_id": 197218,
       "name": "송파꿈에그린위례24단지",
       "type_label": "24C1",
-      "general_price_manwon": 184250.0
+      "general_price_manwon": 184500.0
     },
     {
       "complex_id": 25769,
       "area_id": 188914,
       "name": "송파꿈에그린위례24단지",
       "type_label": "24A1",
-      "general_price_manwon": 184250.0
+      "general_price_manwon": 184500.0
     },
     {
       "complex_id": 25769,
       "area_id": 203452,
       "name": "송파꿈에그린위례24단지",
       "type_label": "24A1N",
-      "general_price_manwon": 184250.0
+      "general_price_manwon": 184500.0
     },
     {
       "complex_id": 25769,
       "area_id": 214669,
       "name": "송파꿈에그린위례24단지",
       "type_label": "31B",
-      "general_price_manwon": 194500.0
+      "general_price_manwon": 200000.0
     },
     {
       "complex_id": 25769,
       "area_id": 208184,
       "name": "송파꿈에그린위례24단지",
       "type_label": "31A",
-      "general_price_manwon": 194500.0
+      "general_price_manwon": 200000.0
     },
     {
       "complex_id": 25769,
       "area_id": 211827,
       "name": "송파꿈에그린위례24단지",
       "type_label": "31A1",
-      "general_price_manwon": 194500.0
+      "general_price_manwon": 200000.0
     },
     {
       "complex_id": 25769,
       "area_id": 216946,
       "name": "송파꿈에그린위례24단지",
       "type_label": "31A1N",
-      "general_price_manwon": 194500.0
+      "general_price_manwon": 200000.0
     },
     {
       "complex_id": 25769,
       "area_id": 218818,
       "name": "송파꿈에그린위례24단지",
       "type_label": "32A",
-      "general_price_manwon": 194500.0
+      "general_price_manwon": 200000.0
     },
     {
       "complex_id": 25769,
@@ -616,28 +616,28 @@
       "area_id": 38911,
       "name": "E편한세상송파파크센트럴",
       "type_label": "24D",
-      "general_price_manwon": 172500.0
+      "general_price_manwon": 175000.0
     },
     {
       "complex_id": 40111,
       "area_id": 84160,
       "name": "E편한세상송파파크센트럴",
       "type_label": "24C",
-      "general_price_manwon": 172500.0
+      "general_price_manwon": 175000.0
     },
     {
       "complex_id": 40111,
       "area_id": 120514,
       "name": "E편한세상송파파크센트럴",
       "type_label": "25B",
-      "general_price_manwon": 172500.0
+      "general_price_manwon": 175000.0
     },
     {
       "complex_id": 40111,
       "area_id": 147705,
       "name": "E편한세상송파파크센트럴",
       "type_label": "25A",
-      "general_price_manwon": 172500.0
+      "general_price_manwon": 175000.0
     },
     {
       "complex_id": 40111,
@@ -700,14 +700,14 @@
       "area_id": 219350,
       "name": "E편한세상송파파크센트럴",
       "type_label": "41B",
-      "general_price_manwon": 218500.0
+      "general_price_manwon": 223000.0
     },
     {
       "complex_id": 40111,
       "area_id": 220795,
       "name": "E편한세상송파파크센트럴",
       "type_label": "42A",
-      "general_price_manwon": 218500.0
+      "general_price_manwon": 223000.0
     },
     {
       "complex_id": 1896,
@@ -931,7 +931,7 @@
       "area_id": 50958,
       "name": "행당대림",
       "type_label": "25",
-      "general_price_manwon": 159250.0
+      "general_price_manwon": 157250.0
     },
     {
       "complex_id": 1757,
@@ -1001,14 +1001,14 @@
       "area_id": 132922,
       "name": "왕십리금호어울림",
       "type_label": "32B",
-      "general_price_manwon": 157500.0
+      "general_price_manwon": 160000.0
     },
     {
       "complex_id": 12530,
       "area_id": 101346,
       "name": "왕십리금호어울림",
       "type_label": "32A",
-      "general_price_manwon": 157500.0
+      "general_price_manwon": 160000.0
     },
     {
       "complex_id": 12530,
@@ -1274,7 +1274,7 @@
       "area_id": 1068067,
       "name": "강남자곡아이파크",
       "type_label": "24A",
-      "general_price_manwon": 192500.0
+      "general_price_manwon": 195000.0
     },
     {
       "complex_id": 31944,

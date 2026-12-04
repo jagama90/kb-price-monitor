@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source": "KB부동산 + user purchase watchlist",
-  "kb_collected_at": "2026-11-27T21:13:21+00:00",
-  "generated_at": "2026-11-27T21:13:22+00:00",
+  "kb_collected_at": "2026-12-04T20:49:09+00:00",
+  "generated_at": "2026-12-04T20:49:10+00:00",
   "complex_count": 39,
   "matched_in_snapshot": 38,
   "priced_complex_count": 35,
@@ -90,7 +90,7 @@
           "supply_m2": 103.12,
           "exclusive_m2": 84.7,
           "type_households": 900,
-          "general_price_manwon": 250000.0,
+          "general_price_manwon": 244500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -100,7 +100,7 @@
           "supply_m2": 104.39,
           "exclusive_m2": 84.75,
           "type_households": 600,
-          "general_price_manwon": 253500.0,
+          "general_price_manwon": 247500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -110,7 +110,7 @@
           "supply_m2": 138.73,
           "exclusive_m2": 117.58,
           "type_households": 900,
-          "general_price_manwon": 270000.0,
+          "general_price_manwon": 267500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -120,7 +120,7 @@
           "supply_m2": 158.84,
           "exclusive_m2": 136.32,
           "type_households": 1416,
-          "general_price_manwon": 288500.0,
+          "general_price_manwon": 281500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -130,7 +130,7 @@
           "supply_m2": 182.8,
           "exclusive_m2": 158.7,
           "type_households": 558,
-          "general_price_manwon": 322500.0,
+          "general_price_manwon": 320000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1006,7 +1006,7 @@
           "supply_m2": 81.63,
           "exclusive_m2": 59.63,
           "type_households": 231,
-          "general_price_manwon": 184250.0,
+          "general_price_manwon": 184500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1016,7 +1016,7 @@
           "supply_m2": 81.67,
           "exclusive_m2": 59.66,
           "type_households": 103,
-          "general_price_manwon": 184250.0,
+          "general_price_manwon": 184500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1026,7 +1026,7 @@
           "supply_m2": 81.93,
           "exclusive_m2": 59.85,
           "type_households": 78,
-          "general_price_manwon": 184250.0,
+          "general_price_manwon": 184500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1036,7 +1036,7 @@
           "supply_m2": 82.08,
           "exclusive_m2": 59.96,
           "type_households": 63,
-          "general_price_manwon": 184250.0,
+          "general_price_manwon": 184500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1046,7 +1046,7 @@
           "supply_m2": 82.08,
           "exclusive_m2": 59.96,
           "type_households": 21,
-          "general_price_manwon": 184250.0,
+          "general_price_manwon": 184500.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1056,7 +1056,7 @@
           "supply_m2": 103.93,
           "exclusive_m2": 75.92,
           "type_households": 48,
-          "general_price_manwon": 194500.0,
+          "general_price_manwon": 200000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1066,7 +1066,7 @@
           "supply_m2": 103.99,
           "exclusive_m2": 75.97,
           "type_households": 71,
-          "general_price_manwon": 194500.0,
+          "general_price_manwon": 200000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1076,7 +1076,7 @@
           "supply_m2": 103.99,
           "exclusive_m2": 75.97,
           "type_households": 16,
-          "general_price_manwon": 194500.0,
+          "general_price_manwon": 200000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1086,7 +1086,7 @@
           "supply_m2": 103.99,
           "exclusive_m2": 75.97,
           "type_households": 16,
-          "general_price_manwon": 194500.0,
+          "general_price_manwon": 200000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1096,7 +1096,7 @@
           "supply_m2": 106.98,
           "exclusive_m2": 78.15,
           "type_households": 12,
-          "general_price_manwon": 194500.0,
+          "general_price_manwon": 200000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1284,7 +1284,7 @@
           "supply_m2": 81.42,
           "exclusive_m2": 59.94,
           "type_households": 32,
-          "general_price_manwon": 172500.0,
+          "general_price_manwon": 175000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1294,7 +1294,7 @@
           "supply_m2": 81.76,
           "exclusive_m2": 59.93,
           "type_households": 33,
-          "general_price_manwon": 172500.0,
+          "general_price_manwon": 175000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1304,7 +1304,7 @@
           "supply_m2": 82.65,
           "exclusive_m2": 59.94,
           "type_households": 56,
-          "general_price_manwon": 172500.0,
+          "general_price_manwon": 175000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1314,7 +1314,7 @@
           "supply_m2": 82.67,
           "exclusive_m2": 59.96,
           "type_households": 184,
-          "general_price_manwon": 172500.0,
+          "general_price_manwon": 175000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1414,7 +1414,7 @@
           "supply_m2": 137.68,
           "exclusive_m2": 113.18,
           "type_households": 59,
-          "general_price_manwon": 218500.0,
+          "general_price_manwon": 223000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -1424,7 +1424,7 @@
           "supply_m2": 139.21,
           "exclusive_m2": 113.63,
           "type_households": 60,
-          "general_price_manwon": 218500.0,
+          "general_price_manwon": 223000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -2156,7 +2156,7 @@
           "supply_m2": 83.76,
           "exclusive_m2": 59.96,
           "type_households": 705,
-          "general_price_manwon": 159250.0,
+          "general_price_manwon": 157250.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -2284,7 +2284,7 @@
           "supply_m2": 106.66,
           "exclusive_m2": 83.65,
           "type_households": 1,
-          "general_price_manwon": 157500.0,
+          "general_price_manwon": 160000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -2294,7 +2294,7 @@
           "supply_m2": 107.68,
           "exclusive_m2": 84.97,
           "type_households": 221,
-          "general_price_manwon": 157500.0,
+          "general_price_manwon": 160000.0,
           "price_status": "kb_general",
           "price_date": null
         },
@@ -2813,7 +2813,7 @@
           "supply_m2": 81.53,
           "exclusive_m2": 59.96,
           "type_households": 192,
-          "general_price_manwon": 192500.0,
+          "general_price_manwon": 195000.0,
           "price_status": "kb_general",
           "price_date": null
         },
