@@ -9,7 +9,7 @@
         "flat": 0,
         "down": 4,
         "up_share_pct": 84.0,
-        "median_change_pct": 0.12
+        "median_change_pct": 0.1
       },
       "gangnam3": {
         "count": 3,
@@ -17,7 +17,7 @@
         "flat": 0,
         "down": 3,
         "up_share_pct": 0.0,
-        "median_change_pct": -0.14
+        "median_change_pct": -0.07
       },
       "non_gangnam3": {
         "count": 22,
@@ -30,9 +30,9 @@
       "songpa": {
         "region": "송파구",
         "code": "1171000000",
-        "date": "20261123",
-        "index": 106.0619314156,
-        "change_pct": -0.17
+        "date": "20261130",
+        "index": 105.8670577339,
+        "change_pct": -0.18
       }
     },
     "affordability": {
@@ -94,5 +94,5 @@
     "production_price_turn_formula_changed": false,
     "reason": "breadth improves holdout discrimination but hard filtering leaves too few entry signals; affordability timing effect is inconsistent; Songpa relative strength is local rather than Seoul-wide."
   },
-  "generated_at": "2026-12-01T23:26:53.194307+00:00"
+  "generated_at": "2026-12-04T20:52:07.617546+00:00"
 }

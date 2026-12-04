@@ -5918,13 +5918,13 @@
       "non_songpa_breadth_up_pct": 100.0,
       "non_songpa_fwd_3m_median_pct": 4.035,
       "non_songpa_fwd_6m_median_pct": 11.5,
-      "non_songpa_fwd_12m_median_pct": 14.218,
+      "non_songpa_fwd_12m_median_pct": 15.12,
       "all_interest_n": 35,
       "all_interest_m3_median_pct": 12.628,
       "all_interest_breadth_up_pct": 100.0,
       "all_interest_fwd_3m_median_pct": 5.96,
       "all_interest_fwd_6m_median_pct": 11.667,
-      "all_interest_fwd_12m_median_pct": 15.789,
+      "all_interest_fwd_12m_median_pct": 15.894,
       "songpa_vs_seoul_gap_pp": 9.467,
       "non_songpa_vs_seoul_gap_pp": 10.041
     },
@@ -6073,7 +6073,7 @@
       "all_interest_m3_median_pct": 3.86,
       "all_interest_breadth_up_pct": 82.9,
       "all_interest_fwd_3m_median_pct": 1.618,
-      "all_interest_fwd_6m_median_pct": 3.093,
+      "all_interest_fwd_6m_median_pct": 3.03,
       "all_interest_fwd_12m_median_pct": null,
       "songpa_vs_seoul_gap_pp": 1.489,
       "non_songpa_vs_seoul_gap_pp": 2.657
@@ -6135,7 +6135,7 @@
       "songpa_n": 21,
       "songpa_m3_median_pct": 1.515,
       "songpa_breadth_up_pct": 76.2,
-      "songpa_fwd_3m_median_pct": 1.408,
+      "songpa_fwd_3m_median_pct": 1.449,
       "songpa_fwd_6m_median_pct": null,
       "songpa_fwd_12m_median_pct": null,
       "non_songpa_n": 14,
@@ -6147,7 +6147,7 @@
       "all_interest_n": 35,
       "all_interest_m3_median_pct": 1.618,
       "all_interest_breadth_up_pct": 80.0,
-      "all_interest_fwd_3m_median_pct": 0.276,
+      "all_interest_fwd_3m_median_pct": 0.563,
       "all_interest_fwd_6m_median_pct": null,
       "all_interest_fwd_12m_median_pct": null,
       "songpa_vs_seoul_gap_pp": -2.055,
@@ -6204,5 +6204,5 @@
       "non_songpa_vs_seoul_gap_pp": -1.6
     }
   ],
-  "generated_at": "2026-12-01T23:26:53.119178+00:00"
+  "generated_at": "2026-12-04T20:52:07.517995+00:00"
 }

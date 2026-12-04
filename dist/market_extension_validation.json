@@ -216,7 +216,7 @@
         },
         "low": {
           "n": 22,
-          "mean": 1.678,
+          "mean": 1.68,
           "median": 1.53,
           "positive_pct": 63.6
         }
@@ -5286,7 +5286,7 @@
       "breadth": 80.0,
       "songpa_breadth": 76.2,
       "songpa_gap": -2.055,
-      "songpa_fwd_3m": 1.408,
+      "songpa_fwd_3m": 1.449,
       "songpa_fwd_6m": null,
       "songpa_fwd_12m": null,
       "fwd_3m": null,
@@ -5338,5 +5338,5 @@
       "enhanced_both": false
     }
   ],
-  "generated_at": "2026-12-01T23:26:53.160084+00:00"
+  "generated_at": "2026-12-04T20:52:07.576719+00:00"
 }
