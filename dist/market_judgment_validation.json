@@ -178,7 +178,7 @@
     "no_future_leakage": true
   },
   "current_candidate": {
-    "snapshot_id": "2026-12-02|KB20261123|R202610",
+    "snapshot_id": "2026-12-04|KB20261123|R202610",
     "current_state": {
       "stage": 3,
       "label": "상승·보합",
@@ -187,7 +187,7 @@
       "was_rising": false,
       "next_gate": "시장 확산 45 이상 · 재가속 50 이상",
       "market_strength": {
-        "score_0_100": 41.1,
+        "score_0_100": 41.3,
         "label": "약함",
         "role": "current_state_quality"
       },
@@ -204,14 +204,14 @@
         "m3_pct": 4.85,
         "breadth": 41.9,
         "reaccel": 35.0,
-        "market_strength": 41.1,
+        "market_strength": 41.3,
         "turn": 39.0,
         "bottom_zone": false,
         "momentum_zone": false
       }
     },
     "buy_condition": {
-      "score_0_100": 36.3,
+      "score_0_100": 36.4,
       "tier": "제약 구간",
       "range": "30~44",
       "coverage_weight": 100,
@@ -225,7 +225,7 @@
       "components": {
         "finance": 35.5,
         "sentiment": 14.7,
-        "demand": 58.1,
+        "demand": 58.9,
         "value": 28.1,
         "supply": 48.2
       }
@@ -236,9 +236,9 @@
           "period": "2027H1",
           "label": "2027년 상반기",
           "weights": {
-            "consolidation": 36.8,
+            "consolidation": 36.9,
             "reacceleration": 28.2,
-            "downturn": 35.0
+            "downturn": 34.9
           },
           "base_case": "consolidation",
           "display": {
@@ -246,7 +246,7 @@
             "headline": "쉬어가기·하방 경계",
             "risk_range": "35~44%",
             "tone": "watch",
-            "downturn_weight": 35.0,
+            "downturn_weight": 34.9,
             "reacceleration_weight": 28.2,
             "secondary": "하방 위험 주의",
             "easing_hysteresis_pp": 2.0
@@ -325,14 +325,14 @@
         },
         "applied": true,
         "baseline_short_horizon": {
-          "consolidation": 40.5,
+          "consolidation": 40.6,
           "reacceleration": 27.7,
-          "downturn": 31.8
+          "downturn": 31.7
         },
         "applied_short_horizon": {
-          "consolidation": 36.8,
+          "consolidation": 36.9,
           "reacceleration": 28.2,
-          "downturn": 35.0
+          "downturn": 34.9
         }
       },
       "weights_are_not_calibrated_probabilities": true,
@@ -378,5 +378,5 @@
   "apply_recommended": true,
   "gate": "baseline unified gate plus validated engine-feature overlay gate; buy score weights unchanged",
   "no_future_leakage": true,
-  "generated_at": "2026-12-01T23:37:20.041676+00:00"
+  "generated_at": "2026-12-04T06:45:06.557034+00:00"
 }
