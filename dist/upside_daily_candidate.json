@@ -130,18 +130,18 @@
     "status": "ok",
     "values": [
       35.5,
-      14.7,
+      13.4,
       31.880000000000003
     ],
     "components": {
       "finance": 35.5,
-      "sentiment": 14.7,
+      "sentiment": 13.4,
       "demand": 31.88
     },
     "vintages": {
       "finance_mortgage_month": "202610",
       "finance_base_rate_day": "20261202",
-      "sentiment_week": "20261123",
+      "sentiment_week": "20261130",
       "trade_completed_month": "2026-10",
       "trade_daily_as_of": "2026-12-04",
       "trade_daily_period": "2026-12"
@@ -169,20 +169,20 @@
     "as_of": "2026-12-04",
     "probabilities": {
       "up": 30.6,
-      "flat": 53.9,
-      "down": 15.4
+      "flat": 54.0,
+      "down": 15.5
     },
     "reference_probability_up_pct": 30.8,
     "difference_pp": -0.2,
     "log_odds_contributions": {
       "finance": 0.0034,
-      "sentiment": 0.0084,
+      "sentiment": 0.005,
       "demand": -0.0198
     },
     "meaning": "research-only probability candidate; not certified observed event frequency",
     "source_price_as_of": "20261123"
   },
-  "generated_at": "2026-12-03T22:49:31.784784+00:00",
+  "generated_at": "2026-12-04T11:22:35.202975+00:00",
   "lineage": {
     "certified_model": "dist/upside_probability_engine.json",
     "monthly_history": "dist/long_cycle_master.json",

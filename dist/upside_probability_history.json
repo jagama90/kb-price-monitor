@@ -601,7 +601,7 @@
     },
     {
       "date": "2026-12-04",
-      "checked_at": "2026-12-03T22:49:31.877769+00:00",
+      "checked_at": "2026-12-04T11:22:35.315757+00:00",
       "status": "source_unchanged",
       "source_as_of": "20261123",
       "probabilities": {
@@ -2760,23 +2760,23 @@
     },
     {
       "date": "2026-12-04",
-      "checked_at": "2026-12-03T22:49:31.877769+00:00",
+      "checked_at": "2026-12-04T11:22:35.315757+00:00",
       "status": "research_only_not_certified",
       "probabilities": {
         "up": 30.6,
-        "flat": 53.9,
-        "down": 15.4
+        "flat": 54.0,
+        "down": 15.5
       },
       "source_price_as_of": "20261123",
       "components": {
         "finance": 35.5,
-        "sentiment": 14.7,
+        "sentiment": 13.4,
         "demand": 31.88
       },
       "source_vintages": {
         "finance_mortgage_month": "202610",
         "finance_base_rate_day": "20261202",
-        "sentiment_week": "20261123",
+        "sentiment_week": "20261130",
         "trade_completed_month": "2026-10",
         "trade_daily_as_of": "2026-12-04",
         "trade_daily_period": "2026-12"
@@ -2807,7 +2807,7 @@
         "probability_up_pp": 0.4,
         "components": {
           "finance": 0.0,
-          "sentiment": 0.0,
+          "sentiment": -1.3,
           "demand": 23.19
         },
         "input_changed": true
