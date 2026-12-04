@@ -1,18 +1,18 @@
 {
   "source": "MOLIT apartment trade OpenAPI",
-  "collected_at": "2026-12-04T07:48:26.490818+09:00",
+  "collected_at": "2026-12-04T20:21:41.727021+09:00",
   "refresh_meta": {
     "mode": "weekly_correction_sweep",
     "queried_pairs": 60,
     "reused_watchlist_pairs": 25,
     "reused_previous_matched_vintage": false,
     "retried_pairs": [
-      "11290:202611",
-      "11470:202612",
-      "11500:202612"
+      "11320:202611",
+      "11440:202610",
+      "11440:202612"
     ],
     "cache_fallback_pairs": [],
-    "elapsed_sec": 15.4
+    "elapsed_sec": 13.6
   },
   "pair_cache": {
     "11680:202610": [

@@ -9,17 +9,17 @@
   },
   "components": {
     "finance": 61.480000000000004,
-    "sentiment": 14.7,
+    "sentiment": 13.4,
     "demand": 58.879999999999995,
     "value": 28.1,
-    "supply": 48.2
+    "supply": 47.4
   },
   "contribution_vs_neutral": {
     "finance": 2.87,
-    "sentiment": -7.06,
+    "sentiment": -7.32,
     "demand": 1.78,
     "value": -4.38,
-    "supply": -0.27
+    "supply": -0.39
   },
   "coverage_weight": 100,
   "freshness_score": 100,
