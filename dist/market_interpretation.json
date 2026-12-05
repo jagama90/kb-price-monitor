@@ -4,8 +4,8 @@
   "production_formula_changed": false,
   "new_score_created": false,
   "current": {
-    "as_of": "2026-12-04",
-    "snapshot_id": "2026-12-04|KB20261130|R202610",
+    "as_of": "2026-12-05",
+    "snapshot_id": "2026-12-05|KB20261130|R202610",
     "flow": "상승 유지",
     "strength": "약함",
     "turn_sign": "둔화 쪽 조짐 있음",
@@ -69,5 +69,5 @@
     "certified_through": "202609",
     "note": "과거검증 참고값이며 실제 발생확률이 아님"
   },
-  "generated_at": "2026-12-04T12:01:00.890886+00:00"
+  "generated_at": "2026-12-05T03:33:41.532021+00:00"
 }
