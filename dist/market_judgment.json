@@ -45,7 +45,7 @@
         "m1_fit_r2": 0.458,
         "m3_fit_r2": 0.657,
         "validation_apply_recommended": true,
-        "validation_generated_at": "2026-12-01T23:22:40.637090+00:00"
+        "validation_generated_at": "2026-12-05T04:45:11.069753+00:00"
       }
     },
     "signals": {
@@ -538,5 +538,5 @@
       }
     }
   },
-  "generated_at": "2026-12-05T04:25:32.319901+00:00"
+  "generated_at": "2026-12-05T04:49:56.109522+00:00"
 }
