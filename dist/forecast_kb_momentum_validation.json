@@ -1,6 +1,6 @@
 {
   "status": "research_validation",
-  "weekly_points": 231,
+  "weekly_points": 232,
   "paired_months": 50,
   "certified_paired_months": 49,
   "scale_fit": {
@@ -46,10 +46,10 @@
     "auc_tolerance": -0.02
   },
   "current_mapping": {
-    "kb4": 0.44,
-    "kb13": 2.06,
-    "mapped_legacy_m1": 1.0398355142290354,
-    "mapped_legacy_m3": 4.848067881013586
+    "kb4": 0.41,
+    "kb13": 1.92,
+    "mapped_legacy_m1": 0.9748778844538862,
+    "mapped_legacy_m3": 4.543817866362752
   },
   "apply_recommended": true,
   "apply_gate": "R2>=0.35 both; 2026 holdout direction agreement>=60% both; 3m downturn AUC no worse than original by >0.02",
@@ -805,5 +805,5 @@
       "fwd_6m_pct": null
     }
   ],
-  "generated_at": "2026-12-01T23:22:40.637090+00:00"
+  "generated_at": "2026-12-05T04:45:11.069753+00:00"
 }
