@@ -10,7 +10,7 @@
     "change_pct": 0.09
   },
   "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptPrcIndx",
-  "collected_at": "2026-12-04T11:21:24.659825+00:00",
+  "collected_at": "2026-12-05T03:57:41.856086+00:00",
   "history": [
     {
       "date": "20260817",

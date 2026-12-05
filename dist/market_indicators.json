@@ -43,7 +43,7 @@
     ],
     [
       "2026-12",
-      28,
+      47,
       true
     ]
   ],
@@ -198,25 +198,25 @@
       },
       {
         "period": "2026-12",
-        "total": 28,
+        "total": 47,
         "counts": {
-          "<=9eok": 23,
-          "9-15eok": 1,
+          "<=9eok": 38,
+          "9-15eok": 5,
           "15-25eok": 3,
           "25eok+": 1
         },
         "buckets3": {
-          "<=15eok": 24,
+          "<=15eok": 43,
           "15-25eok": 3,
           "25eok+": 1
         },
         "boundary_counts": {
-          "13-15eok": 0,
+          "13-15eok": 1,
           "15-17eok": 1,
           "23-25eok": 0,
           "25-27eok": 0
         },
-        "under15_share": 85.7
+        "under15_share": 91.5
       }
     ]
   },
@@ -300,7 +300,7 @@
     "jeonse_score_change": -0.8,
     "method": "mean(KB buyer superiority, transaction activity) / 2",
     "source": "KB부동산 데이터허브",
-    "generated_at": "2026-12-04T11:21:52.793911+00:00"
+    "generated_at": "2026-12-05T03:58:03.930682+00:00"
   },
   "kb_value": {
     "status": "connected",
@@ -339,61 +339,61 @@
       "rows_compared": 47,
       "generated_at": "2026-09-29T17:15:55.829488+00:00"
     },
-    "generated_at": "2026-12-04T11:21:52.744749+00:00"
+    "generated_at": "2026-12-05T03:58:03.896851+00:00"
   },
   "matched_period": {
-    "as_of": "2026-12-04",
-    "cutoff_day": 4,
+    "as_of": "2026-12-05",
+    "cutoff_day": 5,
     "basis": "contract_date_equal_calendar_days",
     "current": {
       "period": "2026-12",
-      "range": "1~4일",
-      "total": 28,
+      "range": "1~5일",
+      "total": 47,
       "counts": {
-        "<=9eok": 23,
-        "9-15eok": 1,
+        "<=9eok": 38,
+        "9-15eok": 5,
         "15-25eok": 3,
         "25eok+": 1
       },
       "buckets3": {
-        "<=15eok": 24,
+        "<=15eok": 43,
         "15-25eok": 3,
         "25eok+": 1
       },
       "boundary_counts": {
-        "13-15eok": 0,
+        "13-15eok": 1,
         "15-17eok": 1,
         "23-25eok": 0,
         "25-27eok": 0
       },
-      "under15_share": 85.7
+      "under15_share": 91.5
     },
     "previous": {
       "period": "2026-11",
-      "range": "1~4일",
-      "total": 484,
+      "range": "1~5일",
+      "total": 642,
       "counts": {
-        "<=9eok": 217,
-        "9-15eok": 150,
-        "15-25eok": 88,
-        "25eok+": 29
+        "<=9eok": 299,
+        "9-15eok": 198,
+        "15-25eok": 102,
+        "25eok+": 43
       },
       "buckets3": {
-        "<=15eok": 367,
-        "15-25eok": 88,
-        "25eok+": 29
+        "<=15eok": 497,
+        "15-25eok": 102,
+        "25eok+": 43
       },
       "boundary_counts": {
-        "13-15eok": 46,
-        "15-17eok": 33,
+        "13-15eok": 60,
+        "15-17eok": 37,
         "23-25eok": 10,
-        "25-27eok": 5
+        "25-27eok": 6
       },
-      "under15_share": 75.8
+      "under15_share": 77.4
     },
     "changes": {
-      "trade_count_pct": -94.2,
-      "under15_share_pp": 9.9
+      "trade_count_pct": -92.7,
+      "under15_share_pp": 14.1
     },
     "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
   },
@@ -437,7 +437,7 @@
       "change_pct": 0.09
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptPrcIndx",
-    "collected_at": "2026-12-04T11:21:24.659825+00:00",
+    "collected_at": "2026-12-05T03:57:41.856086+00:00",
     "history": [
       {
         "date": "20260817",
@@ -561,7 +561,7 @@
       "change_pct": 0.14
     },
     "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptYrpayPrcIndx",
-    "collected_at": "2026-12-04T11:21:25.149388+00:00"
+    "collected_at": "2026-12-05T03:57:42.520505+00:00"
   },
   "base_rate_official": {
     "status": "connected",
@@ -702,10 +702,10 @@
         "item": "한국은행 기준금리"
       }
     ],
-    "collected_at": "2026-12-04T11:21:25.879878+00:00"
+    "collected_at": "2026-12-05T03:57:43.979863+00:00"
   },
   "refresh_run": {
-    "attempted_at": "2026-12-04T11:21:52.631794+00:00",
+    "attempted_at": "2026-12-05T03:58:03.505621+00:00",
     "sources": {
       "molit": "connected",
       "ecos": "connected",
@@ -737,7 +737,7 @@
     "note": "국토교통부 2026년 7월 주택통계 공표값"
   },
   "signal_matched_period": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "basis": "completed_month_after_statutory_reporting_window",
     "reporting_window_days": 30,
     "current": {
@@ -799,7 +799,7 @@
     "provisional": false,
     "basis": "statutory_reporting_window",
     "reporting_window_days": 30,
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "reason": "latest_full_month_reporting_window_elapsed",
     "signal_period": "2026-10",
     "previous_period": "2026-09",
@@ -981,7 +981,7 @@
     ],
     [
       "2026-12",
-      28,
+      47,
       true
     ]
   ],
