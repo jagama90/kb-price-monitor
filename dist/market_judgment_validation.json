@@ -10,9 +10,9 @@
   },
   "unified_forecast": {
     "n": 47,
-    "down_corr_negative_fwd3": 0.49175364410104794,
+    "down_corr_negative_fwd3": 0.49175364410104805,
     "down_auc_negative_fwd3": 0.9392857142857143,
-    "reaccel_corr_fwd3": 0.5425284131944218,
+    "reaccel_corr_fwd3": 0.5425284131944217,
     "reaccel_auc_positive_fwd3": 0.686491935483871
   },
   "buy_condition_certified_metrics": {
@@ -27,7 +27,7 @@
     "apply_recommended": true,
     "forecast": {
       "n": 47,
-      "down_corr_negative_fwd3": 0.5676063470244124,
+      "down_corr_negative_fwd3": 0.5676063470244125,
       "down_auc_negative_fwd3": 0.9642857142857143,
       "reaccel_corr_fwd3": 0.5942367428205816,
       "reaccel_auc_positive_fwd3": 0.7167338709677419
@@ -36,9 +36,9 @@
       "n": 47,
       "corr_fwd_1m": 0.5034685995791236,
       "n_fwd_1m": 47,
-      "corr_fwd_3m": 0.527877110943397,
+      "corr_fwd_3m": 0.5278771109433966,
       "n_fwd_3m": 47,
-      "corr_fwd_6m": 0.6558593169129981,
+      "corr_fwd_6m": 0.6558593169129983,
       "n_fwd_6m": 44,
       "corr_fwd_12m": 0.8070497503432995,
       "n_fwd_12m": 38
@@ -57,7 +57,7 @@
   },
   "rejected_live_recompute": {
     "n": 47,
-    "down_corr_negative_fwd3": 0.469018257527992,
+    "down_corr_negative_fwd3": 0.4690182575279919,
     "down_auc_negative_fwd3": 0.9196428571428571,
     "reaccel_corr_fwd3": 0.4988186679361344,
     "reaccel_auc_positive_fwd3": 0.5776209677419355
@@ -79,7 +79,7 @@
       }
     },
     "baseline_stage": {
-      "corr_fwd3": 0.5230340395197233,
+      "corr_fwd3": 0.5230340395197232,
       "auc_positive_fwd3": 0.6360887096774194,
       "stage3plus": {
         "n": 30,
@@ -88,7 +88,7 @@
       }
     },
     "demotion_candidate": {
-      "corr_fwd3": 0.5168158677287971,
+      "corr_fwd3": 0.5168158677287968,
       "auc_positive_fwd3": 0.6602822580645161,
       "stage3plus": {
         "n": 12,
@@ -178,7 +178,7 @@
     "no_future_leakage": true
   },
   "current_candidate": {
-    "snapshot_id": "2026-12-05|KB20261130|R202610",
+    "snapshot_id": "2026-12-06|KB20261130|R202610",
     "current_state": {
       "stage": 3,
       "label": "상승·보합",
@@ -378,5 +378,5 @@
   "apply_recommended": true,
   "gate": "baseline unified gate plus validated engine-feature overlay gate; buy score weights unchanged",
   "no_future_leakage": true,
-  "generated_at": "2026-12-05T04:45:11.187858+00:00"
+  "generated_at": "2026-12-06T03:09:59.790761+00:00"
 }

@@ -3,8 +3,8 @@
   "version": "market_strength_index_v2",
   "production_formula_changed": true,
   "index_role": "current_state_quality_and_short_horizon_forecast_support",
-  "as_of": "2026-12-05",
-  "snapshot_id": "2026-12-05|KB20261130|R202610",
+  "as_of": "2026-12-06",
+  "snapshot_id": "2026-12-06|KB20261130|R202610",
   "current": {
     "score_0_100": 41.1,
     "display_score": 41,
@@ -149,5 +149,5 @@
     },
     "note": "과거 구간의 평균 관계이며 미래 수익률이나 확률을 보장하지 않음"
   },
-  "generated_at": "2026-12-05T05:11:02.276379+00:00"
+  "generated_at": "2026-12-06T03:09:59.891414+00:00"
 }
