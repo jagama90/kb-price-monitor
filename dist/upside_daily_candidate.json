@@ -182,7 +182,7 @@
     "meaning": "research-only probability candidate; not certified observed event frequency",
     "source_price_as_of": "20261123"
   },
-  "generated_at": "2026-12-07T03:54:09.420456+00:00",
+  "generated_at": "2026-12-07T05:10:16.263117+00:00",
   "lineage": {
     "certified_model": "dist/upside_probability_engine.json",
     "monthly_history": "dist/long_cycle_master.json",
