@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "sources": [
     {
       "name": "서울특별시/국토교통부 실거래가",
@@ -7980,6 +7980,6 @@
     "role": "crosscheck_context_only",
     "production_model_weight_changed": false,
     "collection_method": "public_reb_timeseries_workbook",
-    "collected_at": "2026-12-06T03:09:59.366076+00:00"
+    "collected_at": "2026-12-07T03:19:33.672905+00:00"
   }
 }
