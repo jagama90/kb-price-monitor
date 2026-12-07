@@ -6,7 +6,7 @@
   },
   "targets": {
     "sale": {
-      "date": "20261130",
+      "date": "20261207",
       "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptPrcIndx",
       "numeric_fields": 5,
       "payload": {
@@ -42,12 +42,6 @@
         }
       },
       "history": [
-        {
-          "date": "20260817",
-          "value": 108.3763656274,
-          "display_value": "108.4",
-          "change_pct": 0.22
-        },
         {
           "date": "20260824",
           "value": 108.649640611,
@@ -141,7 +135,7 @@
       ]
     },
     "rent": {
-      "date": "20261130",
+      "date": "20261207",
       "endpoint": "https://data-api.kbland.kr/bfmstat/statusBoard/weeklyAptYrpayPrcIndx",
       "numeric_fields": 5,
       "payload": {
@@ -178,12 +172,6 @@
       },
       "history": [
         {
-          "date": "20261116",
-          "value": 109.5357001726,
-          "display_value": "109.5",
-          "change_pct": 0.15
-        },
-        {
           "date": "20261123",
           "value": 109.7096798339,
           "display_value": "109.7",
@@ -198,5 +186,5 @@
       ]
     }
   },
-  "collected_at": "2026-12-06T03:36:52.859942+00:00"
+  "collected_at": "2026-12-07T03:53:11.589762+00:00"
 }
