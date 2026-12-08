@@ -642,6 +642,17 @@
         "flat": 53.8,
         "down": 15.4
       }
+    },
+    {
+      "date": "2026-12-08",
+      "checked_at": "2026-12-08T07:58:33.224211+00:00",
+      "status": "source_unchanged",
+      "source_as_of": "20261123",
+      "probabilities": {
+        "up": 30.8,
+        "flat": 53.8,
+        "down": 15.4
+      }
     }
   ],
   "research_daily": [
@@ -3007,6 +3018,61 @@
           "finance": 0.0,
           "sentiment": 0.0,
           "demand": -0.6
+        },
+        "input_changed": true
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "checked_at": "2026-12-08T07:58:33.224211+00:00",
+      "status": "research_only_not_certified",
+      "probabilities": {
+        "up": 30.7,
+        "flat": 53.9,
+        "down": 15.4
+      },
+      "source_price_as_of": "20261123",
+      "components": {
+        "finance": 35.5,
+        "sentiment": 13.4,
+        "demand": 36.93
+      },
+      "source_vintages": {
+        "finance_mortgage_month": "202610",
+        "finance_base_rate_day": "20261206",
+        "sentiment_week": "20261130",
+        "trade_completed_month": "2026-10",
+        "trade_daily_as_of": "2026-12-08",
+        "trade_daily_period": "2026-12"
+      },
+      "source_status": {
+        "finance": "connected",
+        "sentiment": "connected",
+        "trade": "connected"
+      },
+      "daily_signal": {
+        "status": "provisional_reporting_window",
+        "as_of": "2026-12-08",
+        "period": "2026-12",
+        "range": "1~8일",
+        "trade_count_pct": -90.5,
+        "under15_share_pp": 12.4,
+        "current_total": 98,
+        "previous_total": 1032,
+        "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
+      },
+      "mature_reference": {
+        "period": "2026-10",
+        "demand_score_0_100": 58.9
+      },
+      "reference_probability_up_pct": 30.8,
+      "candidate_version": "daily_multisignal_research_v2",
+      "changes_vs_previous": {
+        "probability_up_pp": 0.0,
+        "components": {
+          "finance": 0.0,
+          "sentiment": 0.0,
+          "demand": -2.47
         },
         "input_changed": true
       }

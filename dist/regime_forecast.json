@@ -2,7 +2,7 @@
   "status": "research_only",
   "weights_are_not_calibrated_probabilities": true,
   "method": "unified market judgment engine; all live heads consume one common feature snapshot",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "latest_research_month": "202610",
   "latest_research_provisional": true,
   "latest_certified_backtest_month": "202609",
@@ -141,7 +141,7 @@
       "trade_count_pct": 28.8,
       "m2_yoy_pct": 5.52,
       "mortgage_rate_pct": 4.98,
-      "snapshot_id": "2026-12-07|KB20261130|R202610"
+      "snapshot_id": "2026-12-08|KB20261130|R202610"
     }
   },
   "price_momentum_overlay": {
@@ -283,6 +283,6 @@
     },
     "sample_is_small": true
   },
-  "unified_snapshot_id": "2026-12-07|KB20261130|R202610",
-  "generated_at": "2026-12-07T05:10:06.778958+00:00"
+  "unified_snapshot_id": "2026-12-08|KB20261130|R202610",
+  "generated_at": "2026-12-08T07:58:24.549485+00:00"
 }
