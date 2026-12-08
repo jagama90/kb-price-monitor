@@ -5412,6 +5412,87 @@
         },
         "under15_share": 91.8
       }
+    },
+    {
+      "as_of": "2026-12-08",
+      "matched_period": {
+        "as_of": "2026-12-08",
+        "cutoff_day": 8,
+        "basis": "contract_date_equal_calendar_days",
+        "current": {
+          "period": "2026-12",
+          "range": "1~8일",
+          "total": 98,
+          "counts": {
+            "<=9eok": 71,
+            "9-15eok": 16,
+            "15-25eok": 7,
+            "25eok+": 4
+          },
+          "buckets3": {
+            "<=15eok": 87,
+            "15-25eok": 7,
+            "25eok+": 4
+          },
+          "boundary_counts": {
+            "13-15eok": 3,
+            "15-17eok": 4,
+            "23-25eok": 1,
+            "25-27eok": 0
+          },
+          "under15_share": 88.8
+        },
+        "previous": {
+          "period": "2026-11",
+          "range": "1~8일",
+          "total": 1032,
+          "counts": {
+            "<=9eok": 470,
+            "9-15eok": 318,
+            "15-25eok": 176,
+            "25eok+": 68
+          },
+          "buckets3": {
+            "<=15eok": 788,
+            "15-25eok": 176,
+            "25eok+": 68
+          },
+          "boundary_counts": {
+            "13-15eok": 83,
+            "15-17eok": 67,
+            "23-25eok": 16,
+            "25-27eok": 10
+          },
+          "under15_share": 76.4
+        },
+        "changes": {
+          "trade_count_pct": -90.5,
+          "under15_share_pp": 12.4
+        },
+        "warning": "당월은 계약 후 신고가 추가될 수 있어 조기신호로 사용"
+      },
+      "current_month": {
+        "period": "2026-12",
+        "total": 98,
+        "counts": {
+          "<=9eok": 71,
+          "9-15eok": 16,
+          "15-25eok": 7,
+          "25eok+": 4
+        },
+        "buckets3": {
+          "<=15eok": 87,
+          "15-25eok": 7,
+          "25eok+": 4
+        },
+        "boundary_counts": {
+          "13-15eok": 3,
+          "15-17eok": 4,
+          "23-25eok": 1,
+          "25-27eok": 0
+        },
+        "under15_share": 88.8
+      }
     }
   ]
 }

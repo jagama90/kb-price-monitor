@@ -2701,5 +2701,5 @@
     "definition": "KB 서울 아파트 평균 매매가격",
     "endpoint": "https://data-api.kbland.kr/bfmstat/weekMnthlyHuseTrnd/avgPrc"
   },
-  "collected_at": "2026-12-07T03:53:19.189549+00:00"
+  "collected_at": "2026-12-08T07:57:42.420258+00:00"
 }
